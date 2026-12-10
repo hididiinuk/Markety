@@ -1,7 +1,7 @@
 // Markety daily robot.
 // 1. Downloads the government's register of licensed sponsors.
 // 2. Reads open jobs from each company's public careers page (Greenhouse, Ashby, Lever, Workable,
-//    SmartRecruiters, Teamtailor, Pinpoint, Recruitee, Personio).
+//    SmartRecruiters, Teamtailor, Pinpoint, Recruitee, Personio, Workday, Oracle).
 // 3. Keeps UK marketing jobs, works out the likely job code, checks the salary threshold.
 // 4. Writes data/jobs.json (for the website) and data/run-log.json (what worked, what didn't).
 // Runs on GitHub every morning. No keys or accounts needed.
@@ -259,6 +259,49 @@ export const xmlTag = (block, tag) => {
 export const xmlBlocks = (text, tag) => text.match(new RegExp(`<${tag}(?:\\s[^>]*)?>[\\s\\S]*?</${tag}>`, 'g')) || [];
 const yearly = (freq = '') => /year|annual|annum/i.test(freq);
 
+// Big-company systems (Workday, Oracle) hold thousands of jobs, so Markety searches them by keyword
+// and only opens adverts whose title looks like marketing.
+const SEARCH_WORDS = ['marketing', 'brand', 'communications', 'content', 'social media', 'PR', 'public relations', 'campaign',
+  'growth', 'events', 'copywriter', 'designer', 'editor', 'SEO', 'CRM', 'digital', 'creative', 'media'];
+const LOOKS_MARKETING = /market|brand|communica|comms|content|social|\bpr\b|public relations|press|campaign|growth|event|copy|writer|design|editor|seo|ppc|crm|digital|media|creative|journalis|influencer|partnership|acquisition|lifecycle|advertis|insight/i;
+
+// "Posted 3 Days Ago" -> an ISO date (Workday's job lists only give text like this).
+export function workdayPosted(text = '', now = Date.now()) {
+  const t = String(text).toLowerCase();
+  if (/today/.test(t)) return new Date(now).toISOString();
+  if (/yesterday/.test(t)) return new Date(now - 864e5).toISOString();
+  const m = t.match(/(\d+)\+?\s*days?/);
+  return m ? new Date(now - (Number(m[1]) + (t.includes('+') ? 1 : 0)) * 864e5).toISOString() : null;
+}
+
+export function parseWorkdayUrl(url) {
+  const u = new URL(url);
+  const tenant = u.hostname.split('.')[0];
+  const parts = u.pathname.split('/').filter(Boolean).filter(p => !/^[a-z]{2}(-[A-Z]{2})?$/.test(p));
+  return { origin: u.origin, tenant, site: parts[0] };
+}
+
+export function parseOracleUrl(url) {
+  const u = new URL(url);
+  const m = u.pathname.match(/\/sites\/([^/]+)/);
+  return { origin: u.origin, site: m ? m[1] : 'CX' };
+}
+
+async function postJson(url, body) {
+  for (let i = 0; i < 3; i++) {
+    const ctrl = new AbortController();
+    const t = setTimeout(() => ctrl.abort(), 20000);
+    try {
+      const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': UA, Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctrl.signal });
+      if (res.ok) return await res.json();
+      if (!(res.status === 429 || res.status >= 500)) throw new Error(`HTTP ${res.status}`);
+    } catch (e) { if (i === 2 || !/HTTP (429|5)|abort/i.test(e.message || 'abort')) throw e; }
+    finally { clearTimeout(t); }
+    await sleep(3000 * (i + 1));
+  }
+  throw new Error('No response');
+}
+
 export const BOARDS = {
   async greenhouse(slug) {
     const d = await getJson(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs?content=true`);
@@ -355,6 +398,68 @@ export const BOARDS = {
       };
     });
   },
+  async workday(url) {
+    const { origin, tenant, site } = parseWorkdayUrl(url);
+    const base = `${origin}/wday/cxs/${tenant}/${site}`;
+    const found = new Map();
+    for (const word of SEARCH_WORDS) {
+      for (let offset = 0; offset < 100; offset += 20) {
+        const d = await postJson(`${base}/jobs`, { appliedFacets: {}, limit: 20, offset, searchText: word });
+        const list = d.jobPostings || [];
+        for (const j of list) if (j.externalPath && LOOKS_MARKETING.test(j.title || '')) found.set(j.externalPath, j);
+        if (list.length < 20 || offset + 20 >= (d.total || 0)) break;
+      }
+    }
+    const jobs = [];
+    for (const [p, j] of found) {
+      // Skip opening adverts that are clearly abroad; "2 Locations" etc. are checked on the advert itself.
+      if (j.locationsText && !/locations?$/i.test(j.locationsText) && !isUk(j.locationsText)) continue;
+      try {
+        const info = (await getJson(base + p)).jobPostingInfo || {};
+        jobs.push({
+          title: info.title || j.title,
+          location: [info.location, ...(info.additionalLocations || []), info.country?.descriptor].filter(Boolean).join(' · '),
+          url: info.externalUrl || `${origin}/${site}${p}`,
+          posted: info.startDate ? new Date(info.startDate + 'T00:00:00Z').toISOString() : workdayPosted(j.postedOn),
+          text: stripHtml(info.jobDescription || ''),
+        });
+      } catch { /* advert closed between search and fetch */ }
+      await sleep(150);
+    }
+    return jobs;
+  },
+  async oracle(url) {
+    const { origin, site } = parseOracleUrl(url);
+    const api = `${origin}/hcmRestApi/resources/latest`;
+    const found = new Map();
+    for (const word of SEARCH_WORDS) {
+      for (let offset = 0; offset < 100; offset += 25) {
+        const d = await getJson(`${api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations`
+          + `&finder=findReqs;siteNumber=${site},keyword=%22${encodeURIComponent(word)}%22,limit=25,offset=${offset},sortBy=POSTING_DATES_DESC`);
+        const list = d.items?.[0]?.requisitionList || [];
+        for (const j of list) {
+          const countries = [j.PrimaryLocationCountry, ...(j.secondaryLocations || []).map(l => l.CountryCode)];
+          if (LOOKS_MARKETING.test(j.Title || '') && countries.includes('GB')) found.set(j.Id, j);
+        }
+        if (list.length < 25) break;
+      }
+    }
+    const jobs = [];
+    for (const [id, j] of found) {
+      let text = stripHtml([j.ShortDescriptionStr, j.ExternalResponsibilitiesStr, j.ExternalQualificationsStr].filter(Boolean).join(' '));
+      try {
+        const it = (await getJson(`${api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${id}%22,siteNumber=${site}`)).items?.[0] || {};
+        text = stripHtml([it.ExternalDescriptionStr, it.ExternalResponsibilitiesStr, it.ExternalQualificationsStr].filter(Boolean).join(' ')) || text;
+      } catch {}
+      jobs.push({
+        title: j.Title, location: [j.PrimaryLocation, ...(j.secondaryLocations || []).map(l => l.Name)].filter(Boolean).join(' · '),
+        url: `${origin}/hcmUI/CandidateExperience/en/sites/${site}/job/${id}`, posted: j.PostedDate ? new Date(j.PostedDate + 'T00:00:00Z').toISOString() : null,
+        text,
+      });
+      await sleep(150);
+    }
+    return jobs;
+  },
 };
 
 export const ALL_ATS = ['greenhouse', 'ashby', 'lever', 'lever-eu', 'workable', 'smartrecruiters', 'teamtailor', 'pinpoint', 'recruitee', 'personio'];
@@ -364,7 +469,7 @@ async function fetchCompanyJobs(company) {
   const errors = [];
   for (const ats of order) {
     try {
-      const jobs = await BOARDS[ats](company.slug);
+      const jobs = await BOARDS[ats](company.url || company.slug);
       if (jobs.length || company.ats) return { ats, jobs };
       errors.push(`${ats}: no jobs`);
     } catch (e) { errors.push(`${ats}: ${e.message}`); }
@@ -378,7 +483,10 @@ async function main() {
   const rules = JSON.parse(await readFile(path.join(DATA, 'rules.json'), 'utf8'));
   const { companies: allCompanies } = JSON.parse(await readFile(path.join(DATA, 'companies.json'), 'utf8'));
   // Skip automatic finds that fail the stricter name check (the discovery robot removes them from the list).
-  const companies = allCompanies.filter(c => !(c.auto && NAME_CHECKED.has(c.ats) && !strictNamesMatch(c.name, c.registerName || '')));
+  // Big employers on Workday/Oracle live in their own file, which the robots never rewrite.
+  let big = [];
+  try { big = JSON.parse(await readFile(path.join(DATA, 'big-companies.json'), 'utf8')).companies || []; } catch {}
+  const companies = [...big, ...allCompanies].filter(c => !(c.auto && NAME_CHECKED.has(c.ats) && !strictNamesMatch(c.name, c.registerName || '')));
   const log = { startedAt: new Date().toISOString(), companies: [], skipped: {} };
   const skip = (why) => { log.skipped[why] = (log.skipped[why] || 0) + 1; };
 
