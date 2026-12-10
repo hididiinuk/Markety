@@ -1,135 +1,15 @@
 {
- "generatedAt": "2026-12-10T00:05:16.847Z",
+ "generatedAt": "2026-12-10T00:49:03.651Z",
  "rulesChecked": "2026-12-10",
- "demo": true,
+ "demo": false,
  "jobs": [
   {
-   "id": "sample-Content Marketing Manager",
-   "title": "Content Marketing Manager",
-   "company": "Sample Fintech",
-   "location": "London, UK",
-   "url": "https://example.com",
-   "posted": "2026-12-10T00:05:16.839Z",
-   "salaryMin": 55000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "SAMPLE FINTECH LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "sample"
-  },
-  {
-   "id": "sample-Social Media Manager",
-   "title": "Social Media Manager",
-   "company": "Sample Studio",
-   "location": "Manchester, UK",
-   "url": "https://example.com",
-   "posted": "2026-12-09T00:05:16.847Z",
-   "salaryMin": 42000,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "SAMPLE STUDIO LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "sample"
-  },
-  {
-   "id": "sample-Product Marketing Manager",
-   "title": "Product Marketing Manager",
-   "company": "Sample Software",
-   "location": "London · Remote (UK)",
-   "url": "https://example.com",
-   "posted": "2026-12-08T00:05:16.847Z",
-   "salaryMin": 38000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "new_entrant",
-   "sponsor": {
-    "name": "SAMPLE SOFTWARE LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "sample"
-  },
-  {
-   "id": "sample-Marketing Executive",
-   "title": "Marketing Executive",
-   "company": "Sample Retail",
-   "location": "Birmingham, UK",
-   "url": "https://example.com",
-   "posted": "2026-12-07T00:05:16.847Z",
-   "salaryMin": 42500,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "SAMPLE RETAIL LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "sample"
-  },
-  {
-   "id": "sample-PR & Communications Manager",
-   "title": "PR & Communications Manager",
-   "company": "Sample Health",
-   "location": "London, UK",
-   "url": "https://example.com",
-   "posted": "2026-12-06T00:05:16.847Z",
-   "salaryMin": 35000,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "new_entrant",
-   "sponsor": {
-    "name": "SAMPLE HEALTH LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "sample"
-  },
-  {
-   "id": "sample-Growth Marketing Lead",
-   "title": "Growth Marketing Lead",
-   "company": "Sample AI",
-   "location": "London, UK",
-   "url": "https://example.com",
-   "posted": "2026-12-09T00:05:16.847Z",
+   "id": "greenhouse:tide:zLzgyMTkyMDUwMDM",
+   "title": "CRM Lead - Payment Services",
+   "company": "Tide",
+   "location": "United Kingdom",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8219205003",
+   "posted": "2026-12-04T09:14:09-05:00",
    "salaryMin": null,
    "code": "2432",
    "codeName": "Marketing and commercial managers",
@@ -141,19 +21,211 @@
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "SAMPLE AI LIMITED",
+    "name": "Tide Energy Ltd",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODQzNzEyNw",
+   "title": "Growth Strategy & Operations Manager, New Verticals",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8437127",
+   "posted": "2026-12-02T10:26:43-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "sample"
+   "source": "greenhouse"
   },
   {
-   "id": "sample-Brand Designer",
-   "title": "Brand Designer",
-   "company": "Sample Agency",
-   "location": "Bristol, UK",
-   "url": "https://example.com",
-   "posted": "2026-12-05T00:05:16.847Z",
+   "id": "greenhouse:deliveroo:pvYnMvODQyMDk1Mw",
+   "title": "Senior Marketing Manager, Grocery & Retail, UK and Ireland",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8420953",
+   "posted": "2026-11-27T11:16:34-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODQyMDk0MQ",
+   "title": "Partner Marketing Associate, Restaurants",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8420941",
+   "posted": "2026-11-27T11:07:44-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODQxOTM1OQ",
+   "title": "Senior Partner Marketing Manager, Retail",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8419359",
+   "posted": "2026-11-26T11:06:52-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODQxODk2NA",
+   "title": "Marketing Executive",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8418964",
+   "posted": "2026-11-26T06:02:54-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODQxMjAyNw",
+   "title": "UKI Value & Promotions Marketing Executive",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8412027",
+   "posted": "2026-11-26T06:00:22-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
+   "title": "Senior Marketing Manager, Retail",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8412039",
+   "posted": "2026-11-24T07:01:01-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:monzo:am9icy84Mzk2MTM2",
+   "title": "Staff Brand Designer",
+   "company": "Monzo",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8396136",
+   "posted": "2026-11-18T08:08:57-05:00",
+   "salaryMin": 98000,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODM5NDM2OA",
+   "title": "Staff Motion Designer- Studio Central",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8394368",
+   "posted": "2026-11-17T16:29:50-05:00",
    "salaryMin": null,
    "code": "2142",
    "codeName": "Graphic and multimedia designers",
@@ -165,11 +237,443 @@
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "SAMPLE AGENCY LIMITED",
+    "name": "Roofoods Ltd t/a Deliveroo",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "sample"
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODM5MjkyOQ",
+   "title": "Restaurant Marketing Associate",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8392929",
+   "posted": "2026-11-17T04:42:52-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "lever:moonpig:NGI0YzQxMDZmNjgw",
+   "title": "Gift Cards Partnerships Manager",
+   "company": "Moonpig",
+   "location": "London · London",
+   "url": "https://jobs.lever.co/moonpig/1b71a9dc-ecd9-4d9c-8283-4b4c4106f680",
+   "posted": "2026-11-13T14:48:28.543Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Moonpig.com Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "lever"
+  },
+  {
+   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
+   "title": "Internal Communications Manager",
+   "company": "Multiverse",
+   "location": "London · UK",
+   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
+   "posted": "2026-11-12T14:05:59.575+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Multiverse Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "ashby:synthesia:lMDhiMmI3Y2Y1Yzg",
+   "title": "Senior Brand Designer, Web",
+   "company": "Synthesia",
+   "location": "London · Munich",
+   "url": "https://jobs.ashbyhq.com/synthesia/02f7ad9c-a596-4fd0-91e3-e08b2b7cf5c8",
+   "posted": "2026-11-06T14:46:15.059+00:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "ashby:synthesia:yZDQyZDM3NzZlYWY",
+   "title": "Lead Brand Designer, Experiential",
+   "company": "Synthesia",
+   "location": "London · Munich",
+   "url": "https://jobs.ashbyhq.com/synthesia/621e1d72-ed10-437a-8906-2d42d3776eaf",
+   "posted": "2026-11-06T14:45:52.708+00:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "greenhouse:monzo:am9icy84MzM2NzI2",
+   "title": "Data Director, Growth and Marketing",
+   "company": "Monzo",
+   "location": "Cardiff, London or Remote (UK)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8336726",
+   "posted": "2026-11-05T11:20:00-05:00",
+   "salaryMin": 150900,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "ashby:synthesia:zNzEwZTYwYjJmNDI",
+   "title": "Senior Lifecycle Manager",
+   "company": "Synthesia",
+   "location": "London · UK Remote",
+   "url": "https://jobs.ashbyhq.com/synthesia/8b61e1bc-0125-4ccb-8952-3710e60b2f42",
+   "posted": "2026-11-04T19:34:42.319+00:00",
+   "salaryMin": 70000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "ashby:paddle:iMTg5M2M0NTVmMWI",
+   "title": "Director of Demand Generation",
+   "company": "Paddle",
+   "location": "UK · Toronto",
+   "url": "https://jobs.ashbyhq.com/paddle/c2d94c17-9f67-4dc5-a8db-b1893c455f1b",
+   "posted": "2026-11-03T16:41:20.360+00:00",
+   "salaryMin": null,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Paddle.com Market Limited",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODM0OTczNQ",
+   "title": "Senior Marketing Manager, Commercial Marketing (Restaurants)",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8349735",
+   "posted": "2026-11-03T10:18:15-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODM0OTczMA",
+   "title": "Senior Marketing Manager, Commercial Marketing (Grocery & Retail)",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8349730",
+   "posted": "2026-11-03T10:11:41-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:tide:zLzgwNDU4NTEwMDM",
+   "title": "Senior Paid Social Manager",
+   "company": "Tide",
+   "location": "United Kingdom",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8045851003",
+   "posted": "2026-10-27T06:14:10-04:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Tide Energy Ltd",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:deliveroo:pvYnMvODMwMDMzMA",
+   "title": "Senior Marketing Manager, Integrated Marketing",
+   "company": "Deliveroo",
+   "location": "London, United Kingdom - Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8300330",
+   "posted": "2026-10-19T05:58:18-04:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "ashby:synthesia:2N2MzNzg3OTgzY2M",
+   "title": "Principal Product Marketing Manager, API",
+   "company": "Synthesia",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/synthesia/9126e40f-ff2c-4cf7-b696-67c3787983cc",
+   "posted": "2026-08-26T21:33:17.295+00:00",
+   "salaryMin": 100000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "greenhouse:monzo:am9icy84MTIxMjUz",
+   "title": "Senior Product Marketing Manager, Business Banking",
+   "company": "Monzo",
+   "location": "Cardiff, London or Remote (UK)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8121253",
+   "posted": "2026-08-12T03:54:42-04:00",
+   "salaryMin": 80000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "ashby:synthesia:0NTI4OThmNDllYmU",
+   "title": "Principal Product Marketing Manager",
+   "company": "Synthesia",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/synthesia/848ccd2d-a001-436a-953f-452898f49ebe",
+   "posted": "2026-06-22T13:27:37.664+00:00",
+   "salaryMin": 100000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "ashby:synthesia:zNjk2OTU2Mjk1OTA",
+   "title": "SEO Manager",
+   "company": "Synthesia",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590",
+   "posted": "2026-06-10T12:22:54.287+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby"
+  },
+  {
+   "id": "greenhouse:monzo:am9icy83OTY2ODIw",
+   "title": "Product Marketing Lead",
+   "company": "Monzo",
+   "location": "Cardiff, London or Remote (UK)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/7966820",
+   "posted": "2026-05-29T11:19:46-04:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
+  },
+  {
+   "id": "greenhouse:monzo:am9icy83ODYxOTkx",
+   "title": "Senior Product Marketing Manager",
+   "company": "Monzo",
+   "location": "Cardiff, London or Remote (UK)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/7861991",
+   "posted": "2026-04-29T08:33:47-04:00",
+   "salaryMin": 70000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse"
   }
  ]
 }
