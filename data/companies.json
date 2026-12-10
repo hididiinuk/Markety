@@ -2505,6 +2505,300 @@
       "ats": "teamtailor",
       "registerName": "73 Strings Ltd",
       "auto": true
+    },
+    {
+      "name": "AB Agri",
+      "slug": "abagri",
+      "ats": "pinpoint",
+      "registerName": "AB Agri Limited",
+      "auto": true
+    },
+    {
+      "name": "Abbott Lyon",
+      "slug": "abbottlyon",
+      "ats": "pinpoint",
+      "registerName": "Abbott Lyon Ltd",
+      "auto": true
+    },
+    {
+      "name": "AbbVie",
+      "slug": "AbbVie",
+      "ats": "smartrecruiters",
+      "registerName": "Abbvie Limited",
+      "auto": true
+    },
+    {
+      "name": "Abel & Cole",
+      "slug": "abelandcole",
+      "ats": "pinpoint",
+      "registerName": "Abel & Cole Ltd",
+      "auto": true
+    },
+    {
+      "name": "ABL1 Touch",
+      "slug": "abl1touch",
+      "ats": "pinpoint",
+      "registerName": "ABL1 Touch Ltd",
+      "auto": true
+    },
+    {
+      "name": "Able",
+      "slug": "able",
+      "ats": "greenhouse",
+      "registerName": "Able Systems Limited",
+      "auto": true
+    },
+    {
+      "name": "ACCA",
+      "slug": "acca",
+      "ats": "greenhouse",
+      "registerName": "ACCA LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Accelercomm",
+      "slug": "accelercomm",
+      "ats": "pinpoint",
+      "registerName": "Accelercomm Limited",
+      "auto": true
+    },
+    {
+      "name": "Accenture (UK)",
+      "slug": "accenture",
+      "ats": "pinpoint",
+      "registerName": "Accenture (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "ACI UK Learning",
+      "slug": "acilearning",
+      "ats": "pinpoint",
+      "registerName": "ACI UK Learning Limited",
+      "auto": true
+    },
+    {
+      "name": "Acora",
+      "slug": "acora",
+      "ats": "pinpoint",
+      "registerName": "Acora Limited",
+      "auto": true
+    },
+    {
+      "name": "activpayroll",
+      "slug": "activpayroll",
+      "ats": "pinpoint",
+      "registerName": "activpayroll Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Acturis",
+      "slug": "acturis",
+      "ats": "recruitee",
+      "registerName": "Acturis Ltd",
+      "auto": true
+    },
+    {
+      "name": "Acumatica",
+      "slug": "Acumatica",
+      "ats": "smartrecruiters",
+      "registerName": "Acumatica UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Adalvo",
+      "slug": "adalvo",
+      "ats": "recruitee",
+      "registerName": "Adalvo UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "ADAM Architecture",
+      "slug": "adamarchitecture",
+      "ats": "pinpoint",
+      "registerName": "ADAM Architecture Ltd",
+      "auto": true
+    },
+    {
+      "name": "Adaptix",
+      "slug": "adaptix",
+      "ats": "pinpoint",
+      "registerName": "Adaptix Limited",
+      "auto": true
+    },
+    {
+      "name": "Adevinta UK",
+      "slug": "adevinta",
+      "ats": "pinpoint",
+      "registerName": "Adevinta UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Advanz Pharma Services (UK)",
+      "slug": "advanzpharma",
+      "ats": "pinpoint",
+      "registerName": "Advanz Pharma Services (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Adzuna",
+      "slug": "adzuna",
+      "ats": "pinpoint",
+      "registerName": "Adzuna Limited",
+      "auto": true
+    },
+    {
+      "name": "Age UK",
+      "slug": "ageuk",
+      "ats": "pinpoint",
+      "registerName": "Age UK",
+      "auto": true
+    },
+    {
+      "name": "Agincare UK",
+      "slug": "agincare",
+      "ats": "pinpoint",
+      "registerName": "Agincare UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Aion Silicon",
+      "slug": "aionsilicon",
+      "ats": "pinpoint",
+      "registerName": "Aion Silicon Ltd",
+      "auto": true
+    },
+    {
+      "name": "Air Partner",
+      "slug": "airpartner",
+      "ats": "pinpoint",
+      "registerName": "Air Partner Limited",
+      "auto": true
+    },
+    {
+      "name": "Aire Logic",
+      "slug": "airelogic",
+      "ats": "pinpoint",
+      "registerName": "Aire Logic Limited",
+      "auto": true
+    },
+    {
+      "name": "AJ Bell",
+      "slug": "ajbell",
+      "ats": "pinpoint",
+      "registerName": "AJ Bell Plc",
+      "auto": true
+    },
+    {
+      "name": "AKQA",
+      "slug": "akqa",
+      "ats": "greenhouse",
+      "registerName": "AKQA Ltd",
+      "auto": true
+    },
+    {
+      "name": "Aksia",
+      "slug": "aksia",
+      "ats": "greenhouse",
+      "registerName": "Aksia Europe Ltd",
+      "auto": true
+    },
+    {
+      "name": "Alcumus Holdings",
+      "slug": "alcumus",
+      "ats": "pinpoint",
+      "registerName": "Alcumus Holdings Ltd",
+      "auto": true
+    },
+    {
+      "name": "Aldelia",
+      "slug": "Aldelia",
+      "ats": "smartrecruiters",
+      "registerName": "ALDELIA LTD",
+      "auto": true
+    },
+    {
+      "name": "Alfanar",
+      "slug": "alfanar",
+      "ats": "pinpoint",
+      "registerName": "Alfanar",
+      "auto": true
+    },
+    {
+      "name": "Algolia",
+      "slug": "algolia",
+      "ats": "greenhouse",
+      "registerName": "Algolia Limited",
+      "auto": true
+    },
+    {
+      "name": "Algomarketing",
+      "slug": "algomarketing",
+      "ats": "pinpoint",
+      "registerName": "Algomarketing Ltd",
+      "auto": true
+    },
+    {
+      "name": "AlixPartners UK",
+      "slug": "alixpartners",
+      "ats": "pinpoint",
+      "registerName": "AlixPartners UK LLP",
+      "auto": true
+    },
+    {
+      "name": "Alliants",
+      "slug": "alliants",
+      "ats": "pinpoint",
+      "registerName": "Alliants Limited",
+      "auto": true
+    },
+    {
+      "name": "Alloyed",
+      "slug": "alloyed",
+      "ats": "pinpoint",
+      "registerName": "Alloyed Limited",
+      "auto": true
+    },
+    {
+      "name": "Alnylam",
+      "slug": "Alnylam",
+      "ats": "smartrecruiters",
+      "registerName": "Alnylam UK Limited",
+      "auto": true
+    },
+    {
+      "name": "ALTEN",
+      "slug": "ALTEN",
+      "ats": "smartrecruiters",
+      "registerName": "ALTEN LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Alternative Heat",
+      "slug": "alternativeheat",
+      "ats": "pinpoint",
+      "registerName": "Alternative Heat Ltd",
+      "auto": true
+    },
+    {
+      "name": "Altro",
+      "slug": "altro",
+      "ats": "pinpoint",
+      "registerName": "Altro Limited",
+      "auto": true
+    },
+    {
+      "name": "Amelco UK",
+      "slug": "AmelcoUK",
+      "ats": "smartrecruiters",
+      "registerName": "Amelco UK LTD",
+      "auto": true
+    },
+    {
+      "name": "AMICA HOLDINGS",
+      "slug": "amica",
+      "ats": "pinpoint",
+      "registerName": "AMICA HOLDINGS LIMITED",
+      "auto": true
     }
   ]
 }
