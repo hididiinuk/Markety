@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T01:45:57.809Z",
+ "generatedAt": "2026-12-10T01:57:21.672Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -52,6 +52,31 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-10T01:45:55.105Z"
+  },
+  {
+   "id": "greenhouse:alphasense:zLzg5NjkzNzAwMDI",
+   "title": "Strategic Account Director, Financial Services",
+   "company": "AlphaSense",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8969370002",
+   "posted": "2026-12-03T13:27:56-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "AlphaSense Technology Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T01:57:16.089Z"
   },
   {
    "id": "ashby:airwallex:iZDU4ZmMxNGJiMGM",
@@ -277,6 +302,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-11-24T07:01:01-05:00"
+  },
+  {
+   "id": "ashby:alternativepayments:MmM2MTg3MTAyOTkz",
+   "title": "Senior Product Marketing Manager",
+   "company": "Alternative Payments",
+   "location": "New York · United States",
+   "url": "https://jobs.ashbyhq.com/alternativepayments/c70f3545-ac98-4e29-8130-2c6187102993",
+   "posted": "2026-11-20T00:23:01.775+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Alternative Payments Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:57:16.089Z"
   },
   {
    "id": "greenhouse:monzo:am9icy84Mzk2MTM2",

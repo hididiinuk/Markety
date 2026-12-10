@@ -300,6 +300,447 @@
       "ats": "ashby",
       "registerName": "Alternative Payments Ltd",
       "auto": true
+    },
+    {
+      "name": "1001 AI",
+      "slug": "1001-ai",
+      "ats": "workable",
+      "registerName": "1001 AI Limited",
+      "auto": true
+    },
+    {
+      "name": "spar",
+      "slug": "spar",
+      "ats": "workable",
+      "registerName": "108 RETAIL LIMITED T/A SPAR",
+      "auto": true
+    },
+    {
+      "name": "2 Sisters Food Group",
+      "slug": "2SistersFoodGroup",
+      "ats": "smartrecruiters",
+      "registerName": "2 Sisters Food Group Limited",
+      "auto": true
+    },
+    {
+      "name": "3 Heads Agency",
+      "slug": "3headsagency",
+      "ats": "pinpoint",
+      "registerName": "3 Heads Agency",
+      "auto": true
+    },
+    {
+      "name": "4site consulting",
+      "slug": "4siteConsulting",
+      "ats": "smartrecruiters",
+      "registerName": "4site Consulting Limited",
+      "auto": true
+    },
+    {
+      "name": "Aplus Consulting",
+      "slug": "AplusConsulting",
+      "ats": "smartrecruiters",
+      "registerName": "A Plus Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Accelerate",
+      "slug": "accelerate",
+      "ats": "teamtailor",
+      "registerName": "Accelerate Ventures",
+      "auto": true
+    },
+    {
+      "name": "Achilles Group",
+      "slug": "AchillesGroup",
+      "ats": "smartrecruiters",
+      "registerName": "Achilles Group Limited",
+      "auto": true
+    },
+    {
+      "name": "ACI Group",
+      "slug": "ACIGroup",
+      "ats": "smartrecruiters",
+      "registerName": "ACI Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Adage",
+      "slug": "adage",
+      "ats": "teamtailor",
+      "registerName": "Adage Digital Ltd",
+      "auto": true
+    },
+    {
+      "name": "Adaptive Financial Consulting",
+      "slug": "adaptivefinancialconsulting",
+      "ats": "greenhouse",
+      "registerName": "Adaptive Financial Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Adjust",
+      "slug": "adjust",
+      "ats": "recruitee",
+      "registerName": "Adjust Software Limited",
+      "auto": true
+    },
+    {
+      "name": "Agency",
+      "slug": "Agency",
+      "ats": "smartrecruiters",
+      "registerName": "Agency Inc Ltd",
+      "auto": true
+    },
+    {
+      "name": "AI TECH",
+      "slug": "AITECH",
+      "ats": "smartrecruiters",
+      "registerName": "AI Tech Ltd",
+      "auto": true
+    },
+    {
+      "name": "AIM Marketing",
+      "slug": "AIMMarketing",
+      "ats": "smartrecruiters",
+      "registerName": "AIM MARKETING LTD",
+      "auto": true
+    },
+    {
+      "name": "Akhter Group",
+      "slug": "akhter",
+      "ats": "pinpoint",
+      "registerName": "Akhter Group plc",
+      "auto": true
+    },
+    {
+      "name": "Aldermore Group",
+      "slug": "aldermore",
+      "ats": "pinpoint",
+      "registerName": "Aldermore Group PLC",
+      "auto": true
+    },
+    {
+      "name": "Aligned",
+      "slug": "aligned",
+      "ats": "greenhouse",
+      "registerName": "Aligned AI Limited",
+      "auto": true
+    },
+    {
+      "name": "Altrix",
+      "slug": "Altrix",
+      "ats": "smartrecruiters",
+      "registerName": "Altrix Technology Ltd",
+      "auto": true
+    },
+    {
+      "name": "Amber Labs",
+      "slug": "amberlabs",
+      "ats": "pinpoint",
+      "registerName": "Amber Labs",
+      "auto": true
+    },
+    {
+      "name": "AMR Group",
+      "slug": "AMRGroup",
+      "ats": "smartrecruiters",
+      "registerName": "AMR Group Ltd T/A Sofra Turkish Cuisine",
+      "auto": true
+    },
+    {
+      "name": "Angelina",
+      "slug": "Angelina",
+      "ats": "smartrecruiters",
+      "registerName": "Angelina Studio Limited",
+      "auto": true
+    },
+    {
+      "name": "Animoca Brands UK",
+      "slug": "animocabrands",
+      "ats": "lever",
+      "registerName": "Animoca Brands UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Ansatz Capital UK",
+      "slug": "ansatzcapital",
+      "ats": "lever",
+      "registerName": "Ansatz Capital UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "LINK",
+      "slug": "link",
+      "ats": "greenhouse",
+      "registerName": "Apex Group MCR Ltd T/A The Link",
+      "auto": true
+    },
+    {
+      "name": "Apolitical Group",
+      "slug": "apolitical",
+      "ats": "pinpoint",
+      "registerName": "Apolitical Group Limited",
+      "auto": true
+    },
+    {
+      "name": "APP SAMURAI",
+      "slug": "appsamurai",
+      "ats": "lever",
+      "registerName": "APP SAMURAI LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Applied Group",
+      "slug": "applied",
+      "ats": "ashby",
+      "registerName": "Applied Poultry Ltd T/A Applied Group",
+      "auto": true
+    },
+    {
+      "name": "Apply Digital UK",
+      "slug": "applydigital",
+      "ats": "lever",
+      "registerName": "Apply Digital UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Arini Capital Management",
+      "slug": "arinicapitalmanagement",
+      "ats": "greenhouse",
+      "registerName": "Arini Capital Management Limited",
+      "auto": true
+    },
+    {
+      "name": "Armada",
+      "slug": "armada",
+      "ats": "greenhouse",
+      "registerName": "Armada Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Ashcourt Group",
+      "slug": "ashcourt",
+      "ats": "pinpoint",
+      "registerName": "Ashcourt Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Aspire Technology Solutions",
+      "slug": "AspireTechnologySolutions",
+      "ats": "smartrecruiters",
+      "registerName": "Aspire technology solutions",
+      "auto": true
+    },
+    {
+      "name": "Atticus)",
+      "slug": "atticus",
+      "ats": "ashby",
+      "registerName": "Assemble Technologies UK Ltd (t/a Atticus)",
+      "auto": true
+    },
+    {
+      "name": "Assured Group",
+      "slug": "assured",
+      "ats": "ashby",
+      "registerName": "Assured Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Domino's",
+      "slug": "Dominos",
+      "ats": "smartrecruiters",
+      "registerName": "ASTORIA FOODS LIMITED T/A DOMINOS",
+      "auto": true
+    },
+    {
+      "name": "ASTRA HOLDING GROUP",
+      "slug": "astra",
+      "ats": "ashby",
+      "registerName": "ASTRA HOLDING GROUP LTD",
+      "auto": true
+    },
+    {
+      "name": "Asymptote Labs",
+      "slug": "asymptotelabs",
+      "ats": "ashby",
+      "registerName": "Asymptote Labs",
+      "auto": true
+    },
+    {
+      "name": "Atrato Group",
+      "slug": "atrato",
+      "ats": "ashby",
+      "registerName": "Atrato Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Axiom",
+      "slug": "axiom",
+      "ats": "greenhouse",
+      "registerName": "Axiom Software Solutions Limited",
+      "auto": true
+    },
+    {
+      "name": "Basis Technologies International",
+      "slug": "basistechnologies",
+      "ats": "pinpoint",
+      "registerName": "Basis Technologies International Ltd",
+      "auto": true
+    },
+    {
+      "name": "Beacon Platform",
+      "slug": "beaconplatform",
+      "ats": "greenhouse",
+      "registerName": "Beacon Platform Limited",
+      "auto": true
+    },
+    {
+      "name": "ADCLEAR",
+      "slug": "adclear",
+      "ats": "ashby",
+      "registerName": "BILBERRY TECHNOLOGIES LTD T/A ADCLEAR",
+      "auto": true
+    },
+    {
+      "name": "Black Kite Studios",
+      "slug": "BlackKiteStudios",
+      "ats": "smartrecruiters",
+      "registerName": "Black Kite Studios Ltd",
+      "auto": true
+    },
+    {
+      "name": "Blend Media",
+      "slug": "BlendMedia",
+      "ats": "smartrecruiters",
+      "registerName": "Blend Media Ltd",
+      "auto": true
+    },
+    {
+      "name": "Blockchain.com",
+      "slug": "blockchain",
+      "ats": "greenhouse",
+      "registerName": "BLOCKCHAIN TECH LTD",
+      "auto": true
+    },
+    {
+      "name": "Bloom Group Holding",
+      "slug": "bloom",
+      "ats": "lever",
+      "registerName": "Bloom Group Holding Ltd",
+      "auto": true
+    },
+    {
+      "name": "BLUE CROSS GROUP",
+      "slug": "bluecross",
+      "ats": "pinpoint",
+      "registerName": "BLUE CROSS GROUP LTD",
+      "auto": true
+    },
+    {
+      "name": "Boku",
+      "slug": "boku",
+      "ats": "greenhouse",
+      "registerName": "Boku Labs Ltd",
+      "auto": true
+    },
+    {
+      "name": "Boost.ai",
+      "slug": "Boostai",
+      "ats": "smartrecruiters",
+      "registerName": "Boost AI LTD",
+      "auto": true
+    },
+    {
+      "name": "Bottomline",
+      "slug": "bottomlinetechnologies",
+      "ats": "greenhouse",
+      "registerName": "Bottomline Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Brave",
+      "slug": "brave",
+      "ats": "greenhouse",
+      "registerName": "Brave Software Europe Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cosine",
+      "slug": "cosine",
+      "ats": "ashby",
+      "registerName": "Buildt AI Limited t/a Cosine",
+      "auto": true
+    },
+    {
+      "name": "The One World",
+      "slug": "oneworld",
+      "ats": "pinpoint",
+      "registerName": "C for Consultancy T/A The One World",
+      "auto": true
+    },
+    {
+      "name": "Capital.Com",
+      "slug": "capital",
+      "ats": "lever",
+      "registerName": "Capital Com (UK) Limited T/A Capital.Com",
+      "auto": true
+    },
+    {
+      "name": "Central technology",
+      "slug": "CentralTechnology",
+      "ats": "smartrecruiters",
+      "registerName": "Central Technology Ltd",
+      "auto": true
+    },
+    {
+      "name": "Chief AI",
+      "slug": "chiefai",
+      "ats": "ashby",
+      "registerName": "Chief AI Ltd",
+      "auto": true
+    },
+    {
+      "name": "CIRCLE UK GROUP",
+      "slug": "circle",
+      "ats": "ashby",
+      "registerName": "CIRCLE UK GROUP LTD",
+      "auto": true
+    },
+    {
+      "name": "City Football Group",
+      "slug": "cityfootball",
+      "ats": "pinpoint",
+      "registerName": "City Football Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Clarion Events",
+      "slug": "clarionevents",
+      "ats": "pinpoint",
+      "registerName": "Clarion Events Ltd",
+      "auto": true
+    },
+    {
+      "name": "Clay Labs UK",
+      "slug": "claylabs",
+      "ats": "ashby",
+      "registerName": "Clay Labs UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "ClearBank Group Holdings",
+      "slug": "clearbank",
+      "ats": "ashby",
+      "registerName": "ClearBank Group Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Clearly",
+      "slug": "clearly",
+      "ats": "recruitee",
+      "registerName": "Clearly Technologies Limited",
+      "auto": true
     }
   ]
 }

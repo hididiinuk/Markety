@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-10T01:45:52.212Z",
+ "startedAt": "2026-12-10T01:57:11.267Z",
  "companies": [
   {
    "name": "GoCardless",
@@ -32,34 +32,6 @@
    "jobsFound": 18
   },
   {
-   "name": "Cleo",
-   "slug": "cleo",
-   "sponsor": {
-    "name": "Cleo AI Ltd",
-    "match": "partial"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 12
-  },
-  {
-   "name": "ElevenLabs",
-   "slug": "elevenlabs",
-   "sponsor": null,
-   "ats": "ashby",
-   "jobsFound": 87,
-   "problem": "Not found on the sponsor register (add registerName if it should be)"
-  },
-  {
-   "name": "Paddle",
-   "slug": "paddle",
-   "sponsor": {
-    "name": "Paddle.com Market Limited",
-    "match": "partial"
-   },
-   "ats": "ashby",
-   "jobsFound": 12
-  },
-  {
    "name": "Synthesia",
    "slug": "synthesia",
    "sponsor": {
@@ -68,6 +40,16 @@
    },
    "ats": "ashby",
    "jobsFound": 19
+  },
+  {
+   "name": "Cleo",
+   "slug": "cleo",
+   "sponsor": {
+    "name": "Cleo AI Ltd",
+    "match": "partial"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 12
   },
   {
    "name": "Multiverse",
@@ -80,14 +62,14 @@
    "jobsFound": 18
   },
   {
-   "name": "Deliveroo",
-   "slug": "deliveroo",
+   "name": "Paddle",
+   "slug": "paddle",
    "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "match": "exact"
+    "name": "Paddle.com Market Limited",
+    "match": "partial"
    },
-   "ats": "greenhouse",
-   "jobsFound": 186
+   "ats": "ashby",
+   "jobsFound": 12
   },
   {
    "name": "Marshmallow",
@@ -98,6 +80,24 @@
    },
    "ats": "ashby",
    "jobsFound": 5
+  },
+  {
+   "name": "ElevenLabs",
+   "slug": "elevenlabs",
+   "sponsor": null,
+   "ats": "ashby",
+   "jobsFound": 87,
+   "problem": "Not found on the sponsor register (add registerName if it should be)"
+  },
+  {
+   "name": "Deliveroo",
+   "slug": "deliveroo",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 186
   },
   {
    "name": "Zilch",
@@ -130,26 +130,14 @@
    "jobsFound": 89
   },
   {
-   "name": "Checkout.com",
-   "slug": "checkoutcom",
+   "name": "Moonpig",
+   "slug": "moonpig",
    "sponsor": {
-    "name": "CHECKOUT LTD",
+    "name": "Moonpig.com Limited",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
-  },
-  {
-   "name": "Thought Machine",
-   "slug": "thoughtmachine",
-   "sponsor": {
-    "name": "Thought Machine Group Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "ats": "lever",
+   "jobsFound": 10
   },
   {
    "name": "Snyk",
@@ -162,36 +150,14 @@
    "jobsFound": 36
   },
   {
-   "name": "Unmind",
-   "slug": "unmind",
+   "name": "Gousto",
+   "slug": "gousto",
    "sponsor": {
-    "name": "Unmind Limited",
+    "name": "SCA Investments t/a Gousto",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: no jobs; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
-  },
-  {
-   "name": "Depop",
-   "slug": "depop",
-   "sponsor": {
-    "name": "Depop Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
-  },
-  {
-   "name": "101 Ways",
-   "slug": "101ways",
-   "sponsor": {
-    "name": "101 Ways Limited",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 0
+   "ats": "smartrecruiters",
+   "jobsFound": 7
   },
   {
    "name": "@ Architect UK",
@@ -214,14 +180,14 @@
    "jobsFound": 0
   },
   {
-   "name": "Little Things",
-   "slug": "aboon",
+   "name": "101 Ways",
+   "slug": "101ways",
    "sponsor": {
-    "name": "Aboon Ltd T/A Little Things",
+    "name": "101 Ways Limited",
     "match": "exact"
    },
-   "ats": "ashby",
-   "jobsFound": 5
+   "ats": "greenhouse",
+   "jobsFound": 0
   },
   {
    "name": "Premier",
@@ -232,6 +198,16 @@
    },
    "ats": "workable",
    "jobsFound": 0
+  },
+  {
+   "name": "Little Things",
+   "slug": "aboon",
+   "sponsor": {
+    "name": "Aboon Ltd T/A Little Things",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 5
   },
   {
    "name": "Academia",
@@ -254,17 +230,6 @@
    "jobsFound": 22
   },
   {
-   "name": "Onfido",
-   "slug": "onfido",
-   "sponsor": {
-    "name": "Onfido Ltd",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
-  },
-  {
    "name": "AccuRx",
    "slug": "accurx",
    "sponsor": {
@@ -275,16 +240,6 @@
    "jobsFound": 12
   },
   {
-   "name": "Acquia",
-   "slug": "acquia",
-   "sponsor": {
-    "name": "Acquia Ltd",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 2
-  },
-  {
    "name": "ACORD Corporation",
    "slug": "acord",
    "sponsor": {
@@ -293,6 +248,16 @@
    },
    "ats": "lever",
    "jobsFound": 3
+  },
+  {
+   "name": "Acquia",
+   "slug": "acquia",
+   "sponsor": {
+    "name": "Acquia Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 2
   },
   {
    "name": "WellTech",
@@ -335,15 +300,14 @@
    "jobsFound": 9
   },
   {
-   "name": "Beauty Pie",
-   "slug": "beautypie",
+   "name": "Unmind",
+   "slug": "unmind",
    "sponsor": {
-    "name": "Beauty Pie Ltd",
+    "name": "Unmind Limited",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "ats": "pinpoint",
+   "jobsFound": 5
   },
   {
    "name": "ADVOCATE GROUP",
@@ -354,6 +318,26 @@
    },
    "ats": "lever",
    "jobsFound": 2
+  },
+  {
+   "name": "Aera Technology",
+   "slug": "aeratechnology",
+   "sponsor": {
+    "name": "Aera Technology Limited",
+    "match": "exact"
+   },
+   "ats": "lever",
+   "jobsFound": 19
+  },
+  {
+   "name": "Thought Machine",
+   "slug": "thoughtmachine",
+   "sponsor": {
+    "name": "Thought Machine Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
   },
   {
    "name": "1Password",
@@ -386,14 +370,34 @@
    "jobsFound": 15
   },
   {
-   "name": "Aera Technology",
-   "slug": "aeratechnology",
+   "name": "Alaro",
+   "slug": "alaro",
    "sponsor": {
-    "name": "Aera Technology Limited",
+    "name": "Alaro Ltd",
     "match": "exact"
    },
-   "ats": "lever",
-   "jobsFound": 19
+   "ats": "ashby",
+   "jobsFound": 2
+  },
+  {
+   "name": "Algo1",
+   "slug": "algo1",
+   "sponsor": {
+    "name": "Algo1 Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 5
+  },
+  {
+   "name": "Allium UK Holding",
+   "slug": "allium",
+   "sponsor": {
+    "name": "Allium UK Holding Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 9
   },
   {
    "name": "Airwallex (UK)",
@@ -406,36 +410,34 @@
    "jobsFound": 523
   },
   {
-   "name": "Moonpig",
-   "slug": "moonpig",
+   "name": "Alloy",
+   "slug": "alloy",
    "sponsor": {
-    "name": "Moonpig.com Limited",
+    "name": "Alloy Inc Limited",
     "match": "exact"
    },
-   "ats": "lever",
-   "jobsFound": 10
+   "ats": "greenhouse",
+   "jobsFound": 30
   },
   {
-   "name": "Bloom & Wild",
-   "slug": "bloomandwild",
+   "name": "AlphaSights",
+   "slug": "alphasights",
    "sponsor": {
-    "name": "Bloom and Wild Limited",
+    "name": "AlphaSights Ltd",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "ats": "greenhouse",
+   "jobsFound": 67
   },
   {
-   "name": "Gousto",
-   "slug": "gousto",
+   "name": "AlphaSense",
+   "slug": "alphasense",
    "sponsor": {
-    "name": "SCA Investments t/a Gousto",
+    "name": "AlphaSense Technology Limited",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
+   "ats": "greenhouse",
+   "jobsFound": 165
   },
   {
    "name": "AGICAP UK",
@@ -446,18 +448,93 @@
    },
    "ats": "lever",
    "jobsFound": 21
+  },
+  {
+   "name": "Alternative Payments",
+   "slug": "alternativepayments",
+   "sponsor": {
+    "name": "Alternative Payments Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 11
+  },
+  {
+   "name": "Checkout.com",
+   "slug": "checkoutcom",
+   "sponsor": {
+    "name": "CHECKOUT LTD",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Infinit",
+   "slug": "infinit",
+   "sponsor": {
+    "name": "Alternative Loans Experience Technologies UK Limited, trading as Infinit",
+    "match": "exact"
+   },
+   "ats": "lever",
+   "jobsFound": 12
+  },
+  {
+   "name": "Depop",
+   "slug": "depop",
+   "sponsor": {
+    "name": "Depop Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Onfido",
+   "slug": "onfido",
+   "sponsor": {
+    "name": "Onfido Ltd",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Beauty Pie",
+   "slug": "beautypie",
+   "sponsor": {
+    "name": "Beauty Pie Ltd",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Bloom & Wild",
+   "slug": "bloomandwild",
+   "sponsor": {
+    "name": "Bloom and Wild Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
   }
  ],
  "skipped": {
-  "not a marketing role": 162,
-  "posted too long ago": 742,
-  "not UK-based": 364,
+  "not a marketing role": 203,
+  "posted too long ago": 969,
+  "not UK-based": 410,
   "company not a Skilled Worker sponsor": 87
  },
  "register": {
   "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
   "organisations": 142654
  },
- "finishedAt": "2026-12-10T01:45:57.809Z",
- "kept": 17
+ "finishedAt": "2026-12-10T01:57:21.672Z",
+ "kept": 19
 }
