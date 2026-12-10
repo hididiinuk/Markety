@@ -134,7 +134,7 @@ export function buildRegister(csv) {
 
 // Words a company's legal name often adds to its brand name (e.g. Monzo -> Monzo Bank).
 const SAFE_EXTRA = new Set(['bank', 'technology', 'technologies', 'tech', 'platform', 'payments', 'ai', 'labs', 'digital', 'software',
-  'systems', 'solutions', 'global', 'europe', 'operations', 'ventures', 'health', 'learning', 'finance', 'financial', 'media', 'studio', 'studios']);
+  'systems', 'solutions', 'global', 'europe', 'operations', 'ventures', 'health', 'learning', 'finance', 'financial', 'media', 'studio', 'studios', 'market']);
 
 export function findSponsor(company, register) {
   // If registerName is set, trust only that exact name.
@@ -213,7 +213,15 @@ async function writeCheckerFiles(csv, url) {
 
 // ---------- careers pages ----------
 
-const getJson = async (url) => {
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+const getJson = async (url, tries = 3) => {
+  for (let i = 0; i < tries - 1; i++) {
+    try { return await getJsonOnce(url); }
+    catch (e) { if (!/HTTP (429|5\d\d)|abort/i.test(e.message)) throw e; await sleep(3000 * (i + 1)); }
+  }
+  return getJsonOnce(url);
+};
+const getJsonOnce = async (url) => {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 15000);
   try {

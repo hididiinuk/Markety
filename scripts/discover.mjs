@@ -14,7 +14,7 @@ const DATA = path.join(ROOT, 'data');
 const REGISTER_PAGE = 'https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers';
 const UA = 'MarketyBot/1.0 (free UK sponsorship job board; links back to original ads)';
 const BATCH = Number(process.env.DISCOVERY_BATCH || 1500);
-const CONCURRENCY = 16;
+const CONCURRENCY = 8;
 
 // Sponsors very unlikely to advertise marketing roles go to the back of the queue.
 const LOW_PRIORITY = /\b(care|carers|nursing|homecare|healthcare|dental|surgery|pharmacy|medical practice|gp|restaurant|takeaway|kebab|pizza|curry|nhs|trust|church|mosque|temple|gurdwara|school|academy|nursery|farm|farms|construction|builders|plumbing|mechanics|garage|cleaning|security services|transport|haulage|taxi|barber|salon)\b/;
