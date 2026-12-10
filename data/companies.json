@@ -2239,6 +2239,272 @@
       "ats": "pinpoint",
       "registerName": "The Investigo Group Ltd",
       "auto": true
+    },
+    {
+      "name": "Kantar Group",
+      "slug": "kantar-group",
+      "ats": "workable",
+      "registerName": "The Kantar Group Limited",
+      "auto": true
+    },
+    {
+      "name": "LADbible Group",
+      "slug": "ladbiblegroup",
+      "ats": "teamtailor",
+      "registerName": "The LADbible Group Limited",
+      "auto": true
+    },
+    {
+      "name": "The Marble Group",
+      "slug": "marble",
+      "ats": "ashby",
+      "registerName": "The Marble Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "The McAvoy Group",
+      "slug": "mcavoygroup",
+      "ats": "pinpoint",
+      "registerName": "The McAvoy Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "The Mission Group",
+      "slug": "mission",
+      "ats": "pinpoint",
+      "registerName": "The Mission Group plc",
+      "auto": true
+    },
+    {
+      "name": "Workshop",
+      "slug": "workshop",
+      "ats": "greenhouse",
+      "registerName": "The Workshop Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Thought Machine Group",
+      "slug": "thoughtmachine",
+      "ats": "pinpoint",
+      "registerName": "Thought Machine Group Limited",
+      "auto": true
+    },
+    {
+      "name": "THRIVE",
+      "slug": "thrive",
+      "ats": "greenhouse",
+      "registerName": "THRIVE TECHNOLOGY LTD",
+      "auto": true
+    },
+    {
+      "name": "Tigerbond Group",
+      "slug": "tigerbond",
+      "ats": "pinpoint",
+      "registerName": "Tigerbond Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Trace Group",
+      "slug": "trace",
+      "ats": "pinpoint",
+      "registerName": "Trace Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Trading Technologies  UK",
+      "slug": "tradingtechnologies",
+      "ats": "pinpoint",
+      "registerName": "Trading Technologies  UK Limited",
+      "auto": true
+    },
+    {
+      "name": "TradingHub Group",
+      "slug": "tradinghub",
+      "ats": "ashby",
+      "registerName": "TradingHub Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Trevonix Technologies",
+      "slug": "TrevonixTechnologies",
+      "ats": "smartrecruiters",
+      "registerName": "TREVONIX TECHNOLOGIES LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Triad Group",
+      "slug": "triad",
+      "ats": "ashby",
+      "registerName": "Triad Group Plc",
+      "auto": true
+    },
+    {
+      "name": "Tripledot Studios",
+      "slug": "tripledotstudios",
+      "ats": "greenhouse",
+      "registerName": "Tripledot Studios Limited",
+      "auto": true
+    },
+    {
+      "name": "syzygy",
+      "slug": "syzygy",
+      "ats": "ashby",
+      "registerName": "Unique Digital Marketing Limited T/A syzygy",
+      "auto": true
+    },
+    {
+      "name": "UNIS Group",
+      "slug": "unis",
+      "ats": "recruitee",
+      "registerName": "UNIS Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Varnish Software",
+      "slug": "varnish-software",
+      "ats": "teamtailor",
+      "registerName": "Varnish Software Limited",
+      "auto": true
+    },
+    {
+      "name": "Vida Bank Limited",
+      "slug": "vidabank",
+      "ats": "teamtailor",
+      "registerName": "Vida Bank Limited",
+      "auto": true
+    },
+    {
+      "name": "Vivacity Labs",
+      "slug": "vivacitylabs",
+      "ats": "pinpoint",
+      "registerName": "Vivacity Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Vix Technology",
+      "slug": "VixTechnology",
+      "ats": "smartrecruiters",
+      "registerName": "VIX TECHNOLOGY UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Western Digital",
+      "slug": "WesternDigital",
+      "ats": "smartrecruiters",
+      "registerName": "Western Digital (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Wheely",
+      "slug": "wheely",
+      "ats": "greenhouse",
+      "registerName": "Wheely Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Wilton Group",
+      "slug": "wilton",
+      "ats": "pinpoint",
+      "registerName": "Wilton Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Xantium",
+      "slug": "xantium",
+      "ats": "greenhouse",
+      "registerName": "Xantium Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Yonder",
+      "slug": "yonder",
+      "ats": "teamtailor",
+      "registerName": "YONDER TECHNOLOGY LTD",
+      "auto": true
+    },
+    {
+      "name": "Yondr Group",
+      "slug": "yondrgroup",
+      "ats": "greenhouse",
+      "registerName": "Yondr Group Limited",
+      "auto": true
+    },
+    {
+      "name": "18 WEEK SUPPORT",
+      "slug": "18weeksupport",
+      "ats": "pinpoint",
+      "registerName": "18 WEEK SUPPORT LIMITED",
+      "auto": true
+    },
+    {
+      "name": "1st Enable",
+      "slug": "1st-enable",
+      "ats": "workable",
+      "registerName": "1st Enable Ltd",
+      "auto": true
+    },
+    {
+      "name": "1st Staff",
+      "slug": "1st-staff",
+      "ats": "workable",
+      "registerName": "1st Staff Limited",
+      "auto": true
+    },
+    {
+      "name": "200Ok Solutions",
+      "slug": "200ok-solutions",
+      "ats": "workable",
+      "registerName": "200OK Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "3 SIDED CUBE",
+      "slug": "3sidedcube",
+      "ats": "recruitee",
+      "registerName": "3 Sided Cube (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "33n",
+      "slug": "33n",
+      "ats": "workable",
+      "registerName": "33n Ltd",
+      "auto": true
+    },
+    {
+      "name": "360Leaders",
+      "slug": "360leaders",
+      "ats": "workable",
+      "registerName": "360 Leaders Ltd",
+      "auto": true
+    },
+    {
+      "name": "3Search",
+      "slug": "3Search",
+      "ats": "smartrecruiters",
+      "registerName": "3Search Limited",
+      "auto": true
+    },
+    {
+      "name": "4basebio",
+      "slug": "4basebio",
+      "ats": "pinpoint",
+      "registerName": "4basebio",
+      "auto": true
+    },
+    {
+      "name": "60 Decibels, Inc",
+      "slug": "60decibels",
+      "ats": "pinpoint",
+      "registerName": "60 Decibels, Inc",
+      "auto": true
+    },
+    {
+      "name": "73 Strings",
+      "slug": "73strings",
+      "ats": "teamtailor",
+      "registerName": "73 Strings Ltd",
+      "auto": true
     }
   ]
 }

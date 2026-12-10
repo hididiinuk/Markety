@@ -1,8 +1,58 @@
 {
- "generatedAt": "2026-12-10T03:53:09.785Z",
+ "generatedAt": "2026-12-10T18:04:42.241Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "lever:moonpig:NmI1MDY2NzE5YTQ1",
+   "title": "Content Executive",
+   "company": "Moonpig",
+   "location": "London · London",
+   "url": "https://jobs.lever.co/moonpig/adf8c072-e535-4bb0-8d7a-6b5066719a45",
+   "posted": "2026-12-10T14:13:10.703Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Moonpig.com Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "lever",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "greenhouse:proton:MvNTA3MjM0MjEwMQ",
+   "title": "Head of Marketing Technology",
+   "company": "Proton",
+   "location": "London, UK",
+   "url": "https://job-boards.eu.greenhouse.io/proton/jobs/5072342101",
+   "posted": "2026-12-08T07:20:31-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Proton Payments Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
   {
    "id": "smartrecruiters:FrasersGroup:AwMDE2NTk0MDQwOQ",
    "title": "Digital Personalisation Specialist",
@@ -129,31 +179,6 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
-   "id": "workday:salesforce:yX0pSMzY5NTgwLTE",
-   "title": "Regulated Content Management Lead, Senior Director: Global Life Sciences Acceleration Hub.",
-   "company": "Salesforce",
-   "location": "United Kingdom - London · United Kingdom",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Regulated-Content-Management--Practice-Director_JR369580-1",
-   "posted": "2026-12-04T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Salesforce UK Limited",
-    "rating": "Temporary Worker (A rating), Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "workday",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
    "id": "oracle:sainsburys:b2IvNDAwMTAxNDQ1",
    "title": "SEO Lead - 12m FTC",
    "company": "Sainsbury's",
@@ -177,6 +202,81 @@
    },
    "source": "oracle",
    "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "smartrecruiters:TelefonicaTech:MDAwMTY1MDYzNDE5",
+   "title": "Marketing Manager - Technology - Cyber Security",
+   "company": "Telefonica Tech",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/TelefonicaTech/744000165063419",
+   "posted": "2026-12-03T14:55:55.810Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Telefonica Tech UK Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "teamtailor:ocadoretail:F0aWMteW91dHViZQ",
+   "title": "Digital Marketing Manager - Programmatic & YouTube",
+   "company": "Ocado Retail",
+   "location": "Hatfield, United Kingdom",
+   "url": "https://ocadoretail.teamtailor.com/jobs/8837175-digital-marketing-manager-programmatic-youtube",
+   "posted": "2026-12-03T12:29:21.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ocado Retail Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "teamtailor:ocadoretail:FsLWV4ZWN1dGl2ZQ",
+   "title": "Senior Paid Social Executive",
+   "company": "Ocado Retail",
+   "location": "Hatfield, United Kingdom",
+   "url": "https://ocadoretail.teamtailor.com/jobs/8837119-senior-paid-social-executive",
+   "posted": "2026-12-03T12:24:18.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ocado Retail Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
    "id": "ashby:airwallex:iZDU4ZmMxNGJiMGM",
@@ -279,6 +379,31 @@
    "firstSeen": "2026-11-27T14:00:53-05:00"
   },
   {
+   "id": "ashby:slingshotai:E2Yjc1ZWM5YzAxYg",
+   "title": "Growth Generalist",
+   "company": "Slingshot AI",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/SlingshotAI/f46131a5-7fae-4c32-a345-16b75ec9c01b",
+   "posted": "2026-11-27T16:30:05.687+00:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Slingshot AI Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
    "id": "greenhouse:deliveroo:pvYnMvODQyMDk1Mw",
    "title": "Senior Marketing Manager, Grocery & Retail, UK and Ireland",
    "company": "Deliveroo",
@@ -304,29 +429,29 @@
    "firstSeen": "2026-11-27T11:16:34-05:00"
   },
   {
-   "id": "greenhouse:deliveroo:pvYnMvODQyMDk0MQ",
-   "title": "Partner Marketing Associate, Restaurants",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8420941",
-   "posted": "2026-11-27T11:07:44-05:00",
+   "id": "smartrecruiters:TelefonicaTech:MDAwMTY0MDYwNTA3",
+   "title": "Account Director - Data & AI",
+   "company": "Telefonica Tech",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/TelefonicaTech/744000164060507",
+   "posted": "2026-11-27T15:32:51.620Z",
    "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
    "bars": {
-    "standard": 41700,
+    "standard": 46000,
     "newEntrant": 33400
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
+    "name": "Telefonica Tech UK Limited",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse",
-   "firstSeen": "2026-11-27T11:07:44-05:00"
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxOTM1OQ",
@@ -404,6 +529,56 @@
    "firstSeen": "2026-11-26T06:00:22-05:00"
   },
   {
+   "id": "smartrecruiters:Shawbrook:AwMDE2Mzg0NjEzNw",
+   "title": "PR & Newsroom Executive",
+   "company": "Shawbrook",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/Shawbrook/744000163846137",
+   "posted": "2026-11-26T10:42:40.507Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SHAWBROOK BANK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "greenhouse:sumup:Q9ODk2MjE1MTAwMg",
+   "title": "Marketing Designer",
+   "company": "SumUp",
+   "location": "London, England, United Kingdom",
+   "url": "https://sumup.com/careers/positions/8962151002?gh_jid=8962151002",
+   "posted": "2026-11-25T11:11:45-05:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SumUp Payments Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
    "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
    "title": "Senior Marketing Manager, Retail",
    "company": "Deliveroo",
@@ -427,6 +602,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-11-24T07:01:01-05:00"
+  },
+  {
+   "id": "smartrecruiters:Shawbrook:AwMDE2MzE3NTkwMQ",
+   "title": "PR & Communications Manager",
+   "company": "Shawbrook",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/Shawbrook/744000163175901",
+   "posted": "2026-11-23T10:02:58.203Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SHAWBROOK BANK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
    "id": "smartrecruiters:FrasersGroup:AwMDE2MjMxNzUyMw",
@@ -502,31 +702,6 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-11-17T16:29:50-05:00"
-  },
-  {
-   "id": "greenhouse:deliveroo:pvYnMvODM5MjkyOQ",
-   "title": "Restaurant Marketing Associate",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8392929",
-   "posted": "2026-11-17T04:42:52-05:00",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-11-17T04:42:52-05:00"
   },
   {
    "id": "lever:moonpig:NGI0YzQxMDZmNjgw",
@@ -727,6 +902,131 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "pinpoint:refybeauty:ZjNGFjMmRkODQ0Zg",
+   "title": "Paid Media Manager",
+   "company": "REFY BEAUTY",
+   "location": "Manchester",
+   "url": "https://careers.refybeauty.com/en/postings/d546d39a-880b-4ff5-8c80-6c4ac2dd844f",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "REFY BEAUTY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "pinpoint:refybeauty:YyOWRiMTNkY2JiNQ",
+   "title": "Senior Graphic Designer (Maternity Cover)",
+   "company": "REFY BEAUTY",
+   "location": "Manchester",
+   "url": "https://careers.refybeauty.com/en/postings/83a8c36a-52e4-4639-a146-629db13dcbb5",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "REFY BEAUTY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "pinpoint:refybeauty:RiMjc5M2FlYTY2ZA",
+   "title": "Mid-Weight Graphic Designer",
+   "company": "REFY BEAUTY",
+   "location": "Manchester",
+   "url": "https://careers.refybeauty.com/en/postings/65c40fd3-0407-4a9b-8841-4b2793aea66d",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "REFY BEAUTY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "pinpoint:refybeauty:FhNTgxYWIwMDI4Zg",
+   "title": "Videographer and Editor",
+   "company": "REFY BEAUTY",
+   "location": "Manchester",
+   "url": "https://careers.refybeauty.com/en/postings/85a3d640-b7a2-417b-9425-1a581ab0028f",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2491",
+   "codeName": "Newspaper, periodical and broadcast editors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "REFY BEAUTY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "pinpoint:refybeauty:czN2Q5MTVlZTJmNg",
+   "title": "Paid Social Executive",
+   "company": "REFY BEAUTY",
+   "location": "Manchester",
+   "url": "https://careers.refybeauty.com/en/postings/728ad92a-a414-4a9b-bdf1-737d915ee2f6",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "REFY BEAUTY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
    "id": "pinpoint:crisis:YWYxMjkzN2U3ZmFh",
