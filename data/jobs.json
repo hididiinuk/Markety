@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T01:12:12.512Z",
+ "generatedAt": "2026-12-10T01:30:29.459Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -25,7 +25,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-12-04T09:14:09-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQzNzEyNw",
@@ -49,7 +50,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-12-02T10:26:43-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQyMDk1Mw",
@@ -73,7 +75,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-27T11:16:34-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQyMDk0MQ",
@@ -97,7 +100,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-27T11:07:44-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxOTM1OQ",
@@ -121,7 +125,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-26T11:06:52-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxODk2NA",
@@ -145,7 +150,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-26T06:02:54-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxMjAyNw",
@@ -169,7 +175,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-26T06:00:22-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
@@ -193,7 +200,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-24T07:01:01-05:00"
   },
   {
    "id": "greenhouse:monzo:am9icy84Mzk2MTM2",
@@ -217,7 +225,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-18T08:08:57-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODM5NDM2OA",
@@ -241,7 +250,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-17T16:29:50-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODM5MjkyOQ",
@@ -265,7 +275,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-17T04:42:52-05:00"
   },
   {
    "id": "lever:moonpig:NGI0YzQxMDZmNjgw",
@@ -289,127 +300,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "lever"
-  },
-  {
-   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
-   "title": "Internal Communications Manager",
-   "company": "Multiverse",
-   "location": "London · UK",
-   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
-   "posted": "2026-11-12T14:05:59.575+00:00",
-   "salaryMin": null,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Multiverse Group Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
-  },
-  {
-   "id": "ashby:synthesia:lMDhiMmI3Y2Y1Yzg",
-   "title": "Senior Brand Designer, Web",
-   "company": "Synthesia",
-   "location": "London · Munich",
-   "url": "https://jobs.ashbyhq.com/synthesia/02f7ad9c-a596-4fd0-91e3-e08b2b7cf5c8",
-   "posted": "2026-11-06T14:46:15.059+00:00",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
-  },
-  {
-   "id": "ashby:synthesia:yZDQyZDM3NzZlYWY",
-   "title": "Lead Brand Designer, Experiential",
-   "company": "Synthesia",
-   "location": "London · Munich",
-   "url": "https://jobs.ashbyhq.com/synthesia/621e1d72-ed10-437a-8906-2d42d3776eaf",
-   "posted": "2026-11-06T14:45:52.708+00:00",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
-  },
-  {
-   "id": "greenhouse:monzo:am9icy84MzM2NzI2",
-   "title": "Data Director, Growth and Marketing",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/8336726",
-   "posted": "2026-11-05T11:20:00-05:00",
-   "salaryMin": 150900,
-   "code": "1132",
-   "codeName": "Marketing, sales and advertising directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 87300,
-    "newEntrant": 61100
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Monzo Bank Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse"
-  },
-  {
-   "id": "ashby:synthesia:zNzEwZTYwYjJmNDI",
-   "title": "Senior Lifecycle Manager",
-   "company": "Synthesia",
-   "location": "London · UK Remote",
-   "url": "https://jobs.ashbyhq.com/synthesia/8b61e1bc-0125-4ccb-8952-3710e60b2f42",
-   "posted": "2026-11-04T19:34:42.319+00:00",
-   "salaryMin": 70000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
+   "source": "lever",
+   "firstSeen": "2026-11-13T14:48:28.543Z"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODM0OTczNQ",
@@ -433,7 +325,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-03T10:18:15-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODM0OTczMA",
@@ -457,7 +350,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-11-03T10:11:41-05:00"
   },
   {
    "id": "greenhouse:tide:zLzgwNDU4NTEwMDM",
@@ -481,7 +375,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-10-27T06:14:10-04:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODMwMDMzMA",
@@ -505,31 +400,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
-  },
-  {
-   "id": "ashby:synthesia:2N2MzNzg3OTgzY2M",
-   "title": "Principal Product Marketing Manager, API",
-   "company": "Synthesia",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/synthesia/9126e40f-ff2c-4cf7-b696-67c3787983cc",
-   "posted": "2026-08-26T21:33:17.295+00:00",
-   "salaryMin": 100000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
+   "source": "greenhouse",
+   "firstSeen": "2026-10-19T05:58:18-04:00"
   },
   {
    "id": "greenhouse:monzo:am9icy84MTIxMjUz",
@@ -553,55 +425,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
-  },
-  {
-   "id": "ashby:synthesia:0NTI4OThmNDllYmU",
-   "title": "Principal Product Marketing Manager",
-   "company": "Synthesia",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/synthesia/848ccd2d-a001-436a-953f-452898f49ebe",
-   "posted": "2026-06-22T13:27:37.664+00:00",
-   "salaryMin": 100000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
-  },
-  {
-   "id": "ashby:synthesia:zNjk2OTU2Mjk1OTA",
-   "title": "SEO Manager",
-   "company": "Synthesia",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590",
-   "posted": "2026-06-10T12:22:54.287+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby"
+   "source": "greenhouse",
+   "firstSeen": "2026-08-12T03:54:42-04:00"
   },
   {
    "id": "greenhouse:monzo:am9icy83OTY2ODIw",
@@ -625,7 +450,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-05-29T11:19:46-04:00"
   },
   {
    "id": "greenhouse:monzo:am9icy83ODYxOTkx",
@@ -649,7 +475,8 @@
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse"
+   "source": "greenhouse",
+   "firstSeen": "2026-04-29T08:33:47-04:00"
   }
  ]
 }
