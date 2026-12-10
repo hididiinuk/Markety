@@ -505,8 +505,11 @@ async function fetchCompanyJobs(company) {
 // ---------- Adzuna (job-search service) ----------
 // Used only when ADZUNA_APP_ID and ADZUNA_APP_KEY are set as GitHub secrets.
 // Adzuna is asked at most once a day (its limits are small); in between, the saved copy is re-checked.
-const ADZUNA_CATEGORIES = [['pr-advertising-marketing-jobs', 30], ['creative-design-jobs', 6]]; // [category, max pages of 50]
+const ADZUNA_CATEGORIES = [['pr-advertising-marketing-jobs', 30], ['creative-design-jobs', 6]];
+// (With a 20-call cap: about 18 pages of marketing ads, then the rest on creative/design.) // [category, max pages of 50]
 const ADZUNA_EVERY_HOURS = 20;
+// Most Adzuna calls per fetch. 20 keeps a free test account (25 calls) safe; raise to 40 on a paid plan.
+const ADZUNA_MAX_CALLS = Number(process.env.ADZUNA_MAX_CALLS || 20);
 // Recruitment agencies advertise for clients, so their own sponsor licence says nothing about the job.
 const AGENCY_NAMES = new Set(['hays', 'michael page', 'page personnel', 'page executive', 'page group', 'robert half', 'robert walters',
   'reed', 'reed specialist recruitment', 'adecco', 'randstad', 'morgan mckinley', 'harvey nash', 'hudson', 'manpowergroup', 'manpower',
@@ -541,6 +544,8 @@ export async function loadAdzuna({ register, rules, log }) {
     try {
       for (const [category, maxPages] of ADZUNA_CATEGORIES) {
         for (let page = 1; page <= maxPages; page++) {
+          const reserve = category === ADZUNA_CATEGORIES[0][0] ? 2 : 0; // leave a couple of calls for creative/design
+          if (info.calls >= ADZUNA_MAX_CALLS - reserve) break;
           const url = `https://api.adzuna.com/v1/api/jobs/gb/search/${page}?app_id=${encodeURIComponent(id)}&app_key=${encodeURIComponent(key)}`
             + `&results_per_page=50&category=${category}&max_days_old=${rules.maxAgeDays || 30}&sort_by=date&content-type=application/json`;
           info.calls++;
