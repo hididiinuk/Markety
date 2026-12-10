@@ -339,7 +339,7 @@
   }
   function locMatch(j) { return !state.loc || places(j).includes(state.loc); }
   function freshMatch(j) { return !state.fresh || (j.posted && (Date.now() - new Date(j.posted)) <= state.fresh * 864e5); }
-  const isNew = (j) => j.posted && (Date.now() - new Date(j.posted)) <= 2 * 864e5;
+  const isNew = (j) => { const d = j.firstSeen || j.posted; return d && (Date.now() - new Date(d)) <= 2 * 864e5; };
 
   function jobCard(j) {
     const tslNote = j.codeStatus === 'tsl' && j.tslUntil
@@ -365,7 +365,7 @@
         </div>
         <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
-      <div class="chips">${isNew(j) ? '<span class="pill new">New</span>' : ''}${pill}${salaryChip}<span class="chip">${esc(ago(j.posted))}</span></div>
+      <div class="chips">${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}${pill}${salaryChip}<span class="chip">${esc(ago(j.posted))}</span></div>
       <details class="why">
         <summary>Why it's here</summary>
         <div class="checks">
