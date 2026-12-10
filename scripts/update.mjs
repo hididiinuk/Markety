@@ -104,6 +104,7 @@ async function loadRegister(log) {
   const csv = await (await fetch(link[0], { headers: { 'User-Agent': UA } })).text();
   const { map, count } = buildRegister(csv);
   log.register = { url: link[0], organisations: count };
+  await writeCheckerFiles(csv, link[0]);
   return map;
 }
 
@@ -151,6 +152,63 @@ export function findSponsor(company, register) {
     }
   }
   return null;
+}
+
+// ---------- files for the "Check a company" page ----------
+// Splits the register into small files by first letter, one organisation per line.
+
+export function chunkKey(norm) {
+  const c = (norm || '').charAt(0);
+  return /[a-z]/.test(c) ? c : '0';
+}
+
+export function buildCheckerChunks(csv) {
+  const rows = parseCsv(csv);
+  const header = rows[0].map(h => h.trim().toLowerCase());
+  const iName = header.findIndex(h => h.startsWith('organisation'));
+  const iTown = header.findIndex(h => h.startsWith('town'));
+  const iRate = header.findIndex(h => h.includes('rating'));
+  const iRoute = header.findIndex(h => h === 'route');
+  const routes = [];
+  const orgs = new Map(); // name|town -> {name, town, pairs:Set}
+  for (const r of rows.slice(1)) {
+    const name = (r[iName] || '').trim();
+    if (!name) continue;
+    const town = (r[iTown] || '').trim();
+    const route = (r[iRoute] || '').trim();
+    const m = (r[iRate] || '').match(/\b([AB])\b\s*rating/i) || (r[iRate] || '').match(/\(([AB])/);
+    const rating = m ? m[1].toUpperCase() : '';
+    let ri = routes.indexOf(route); if (ri < 0) { routes.push(route); ri = routes.length - 1; }
+    const key = name + '|' + town;
+    const o = orgs.get(key) || { name, town, pairs: new Map() };
+    o.pairs.set(ri, rating);
+    orgs.set(key, o);
+  }
+  const chunks = {};
+  const add = (k, rec) => (chunks[k] = chunks[k] || []).push(rec);
+  for (const o of orgs.values()) {
+    const pairs = [...o.pairs].map(([ri, rt]) => [ri, rt]);
+    const rec = [o.name, o.town, pairs];
+    add(chunkKey(normName(o.name)), rec);
+    for (const alias of o.name.split(/\bt\/a\b|\btrading as\b/i).slice(1)) {
+      const k = chunkKey(normName(alias));
+      if (k !== chunkKey(normName(o.name))) add(k, [o.name, o.town, pairs, alias.trim()]);
+    }
+  }
+  return { routes, chunks, organisations: orgs.size };
+}
+
+async function writeCheckerFiles(csv, url) {
+  const { mkdir } = await import('node:fs/promises');
+  const dir = path.join(DATA, 'register');
+  await mkdir(dir, { recursive: true });
+  const { routes, chunks, organisations } = buildCheckerChunks(csv);
+  for (const [k, recs] of Object.entries(chunks)) {
+    recs.sort((a, b) => a[0].localeCompare(b[0]));
+    await writeFile(path.join(dir, `${k}.json`), '[\n' + recs.map(r => JSON.stringify(r)).join(',\n') + '\n]\n');
+  }
+  const date = (url.match(/(\d{4}-\d{2}-\d{2})\.csv$/) || [])[1] || new Date().toISOString().slice(0, 10);
+  await writeFile(path.join(dir, 'meta.json'), JSON.stringify({ registerDate: date, sourceUrl: url, organisations, routes }, null, 1));
 }
 
 // ---------- careers pages ----------
