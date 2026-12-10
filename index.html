@@ -145,6 +145,28 @@
   .about a { text-underline-offset: 3px; }
   .about .signoff { margin-top: 28px; font-weight: 600; }
   .about .signoff .closing { font-weight: 400; }
+  .big-search { display: block; max-width: 640px; }
+  .big-search input { height: 56px; font-size: 17px; padding-left: 46px; border-radius: 14px; }
+  .big-search svg { top: 19px; left: 16px; }
+  .check-source { font-size: 13.5px; color: var(--faint); margin: 10px 0 24px; }
+  .check-source a { color: inherit; }
+  .check-results { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px; }
+  .org { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+  .org h3 { margin: 0 0 2px; font-size: 17px; line-height: 1.35; }
+  .org .sub { color: var(--muted); font-size: 14.5px; }
+  .org .verdict { margin: 14px 0 12px; font-weight: 650; font-size: 14.5px; display: flex; gap: 8px; align-items: center; }
+  .org .verdict.yes { color: var(--green); }
+  .org .verdict.no { color: #8a3a00; }
+  .org .routes { display: flex; flex-wrap: wrap; gap: 6px; }
+  .org .routes .chip { white-space: normal; line-height: 1.4; }
+  .org .routes .chip.sw { background: var(--green-bg); color: var(--green); font-weight: 600; }
+  .org .routes .chip.b { background: var(--amber-bg); color: var(--amber); }
+  .org small { display: block; margin-top: 10px; color: var(--muted); font-size: 13px; }
+  .check-hint { color: var(--muted); font-size: 15px; padding: 8px 0 0; }
+  .check-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin-top: 36px; }
+  .check-notes > div { background: #f1f0ea; border-radius: var(--radius); padding: 18px 20px; font-size: 14.5px; color: #3d424b; }
+  .check-notes b { display: block; color: var(--ink); margin-bottom: 4px; }
+  .why-link { display: inline-block; margin-top: 4px; font-size: 13.5px; color: var(--blue); text-underline-offset: 3px; }
   footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--faint); font-size: 13.5px; }
   footer p { margin: 0 0 6px; max-width: 680px; }
   footer .fine { font-size: 12px; line-height: 1.5; }
@@ -178,6 +200,7 @@
     <a class="brand" href="#jobs"><span class="brand-dot"></span><span id="site-name">Markety</span></a>
     <nav class="tabs" aria-label="Sections">
       <a href="#jobs" data-tab="jobs">Jobs<span class="count" id="n-all"></span></a>
+      <a href="#check" data-tab="check">Check a company</a>
       <a href="#resources" data-tab="resources">Resources</a>
       <a href="#about" data-tab="about">About</a>
     </nav>
@@ -216,6 +239,21 @@
     <p class="result-line" id="result-line"></p>
     <div class="list" id="list"></div>
     <div id="newsletter-slot"></div>
+  </section>
+
+  <section id="view-check" class="page" hidden>
+    <h1>Check a company</h1>
+    <p class="lede">See whether a company holds a UK visa sponsor licence, straight from the Home Office register of licensed sponsors.</p>
+    <label class="search big-search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="cq" type="search" placeholder="Start typing a company name, e.g. Monzo" autocomplete="off" aria-label="Company name">
+    </label>
+    <p class="check-source" id="check-source"></p>
+    <div id="check-results" class="check-results"></div>
+    <div class="check-notes">
+      <div><b>Licensed doesn't mean every role is sponsored.</b> A licence means the company <em>can</em> sponsor. The specific role still needs an eligible job type and a high enough salary, so ask the employer before you apply.</div>
+      <div><b>Can't find a company?</b> Try its legal name. Brands often register under a different name, for example Deliveroo is listed as Roofoods Ltd. You can also search the official register yourself on <a id="check-gov" href="https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers" target="_blank" rel="noopener">GOV.UK</a>.</div>
+    </div>
   </section>
 
   <section id="view-resources" class="page" hidden>
@@ -331,7 +369,7 @@
       <details class="why">
         <summary>Why it's here</summary>
         <div class="checks">
-          <div class="check"><span class="ic">✓</span><span class="lbl">Company</span><span class="val">Licensed sponsor: ${esc(j.sponsor.name)}${ratingText(j.sponsor.rating)}${match}</span></div>
+          <div class="check"><span class="ic">✓</span><span class="lbl">Company</span><span class="val">Licensed sponsor: ${esc(j.sponsor.name)}${ratingText(j.sponsor.rating)}${match}<br><a class="why-link" href="#check/${encodeURIComponent(j.sponsor.name)}">Check it on the register →</a></span></div>
           <div class="check"><span class="ic">✓</span><span class="lbl">Job code</span><span class="val">Likely ${esc(j.code)}, ${esc(j.codeName)}<small>Ads don't state the job code, so we estimate it from the title. The employer makes the final decision.</small>${tslNote}</span></div>
           <div class="check">${salaryLine}</div>
         </div>
@@ -404,11 +442,65 @@
       </div></div>`).join('');
   }
 
+  // ----- Check a company -----
+  const SUFFIXES = /\b(limited|ltd|plc|llp|lp|inc|incorporated|llc|uk|gb|group|holdings|holding|international|services|the|co|company|corporation|corp)\b/g;
+  const normName = (x) => String(x || '').toLowerCase().replace(/&/g, ' and ').replace(/\.com\b/g, '').replace(/['\u2019`.]/g, '')
+    .replace(/[^a-z0-9 ]+/g, ' ').replace(SUFFIXES, ' ').replace(/\s+/g, ' ').trim();
+  const chunkKey = (n) => /[a-z]/.test(n.charAt(0)) ? n.charAt(0) : '0';
+  const regCache = {};
+  async function regFetch(name) {
+    const pre = window.__MARKETY_PREVIEW && window.__MARKETY_PREVIEW.register;
+    if (pre) return name === 'meta' ? pre.meta : (pre.chunks[name] || []);
+    if (!regCache[name]) regCache[name] = fetch(`data/register/${name}.json`).then(r => r.ok ? r.json() : (name === 'meta' ? null : []));
+    return regCache[name];
+  }
+  let checkToken = 0;
+  async function runCheck(raw) {
+    const token = ++checkToken;
+    const box = $('#check-results');
+    const q = normName(raw);
+    if (q.length < 2) { box.innerHTML = '<p class="check-hint">Type at least two letters of the company name.</p>'; return; }
+    box.innerHTML = '<p class="check-hint">Searching the register…</p>';
+    const [meta, recs] = await Promise.all([regFetch('meta'), regFetch(chunkKey(q))]);
+    if (token !== checkToken) return;
+    if (!meta) { box.innerHTML = '<p class="check-hint">The register copy isn\u2019t ready yet. It\u2019s added during the next daily update.</p>'; return; }
+    const exact = (r) => normName(r[3] || r[0]) === q;
+    const hits = recs.filter(r => normName(r[3] || r[0]).startsWith(q) || normName(r[0]).startsWith(q))
+      .sort((a, b) => (exact(b) - exact(a)) || a[0].localeCompare(b[0]));
+    if (!hits.length) {
+      box.innerHTML = `<div class="empty" style="grid-column:1/-1"><b>No licensed sponsor found for \u201c${esc(raw)}\u201d</b>Try the company's legal name, or check the spelling. If it's still not there, the company doesn't currently hold a sponsor licence.</div>`;
+      return;
+    }
+    const shown = hits.slice(0, 30);
+    box.innerHTML = shown.map(([name, town, pairs, alias]) => {
+      const sw = pairs.find(([ri]) => /skilled worker/i.test(meta.routes[ri] || ''));
+      const verdict = sw
+        ? (sw[1] === 'B' ? '<div class="verdict no">⚠ Licensed for Skilled Worker, but B-rated</div>'
+                         : '<div class="verdict yes">✓ Can sponsor Skilled Worker visas</div>')
+        : '<div class="verdict no">✕ Not licensed for Skilled Worker visas</div>';
+      const chips = pairs.map(([ri, rt]) => {
+        const r = meta.routes[ri] || 'Other route';
+        return `<span class="chip ${/skilled worker/i.test(r) ? (rt === 'B' ? 'b' : 'sw') : (rt === 'B' ? 'b' : '')}">${esc(r)}${rt ? ' · ' + rt + '-rated' : ''}</span>`;
+      }).join('');
+      const bNote = pairs.some(([, rt]) => rt === 'B') ? '<small>B-rated: the licence is under an action plan, so the company usually can\u2019t sponsor new workers until it\u2019s back to A.</small>' : '';
+      return `<article class="org"><h3>${esc(name)}</h3><div class="sub">${esc(town || 'Town not listed')}${alias ? ' · trading as ' + esc(alias) : ''}</div>${verdict}<div class="routes">${chips}</div>${bNote}</article>`;
+    }).join('') + (hits.length > shown.length ? `<p class="check-hint" style="grid-column:1/-1">Showing the first ${shown.length} of ${hits.length} matches. Type more of the name to narrow it down.</p>` : '');
+  }
+  async function showCheckSource() {
+    const meta = await regFetch('meta');
+    if (!meta) { $('#check-source').textContent = ''; return; }
+    $('#check-source').innerHTML = `Searching ${Number(meta.organisations).toLocaleString('en-GB')} organisations on the Home Office register, published ${esc(fmtDate(meta.registerDate))}. <a href="https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers" target="_blank" rel="noopener">View the official register</a>`;
+  }
+  let checkTimer;
+  $('#cq').addEventListener('input', e => { clearTimeout(checkTimer); checkTimer = setTimeout(() => runCheck(e.target.value), 180); });
+
   function route() {
     let h = (location.hash || '#jobs').slice(1);
+    let checkQuery = null;
+    if (h.startsWith('check/')) { checkQuery = decodeURIComponent(h.slice(6)); h = 'check'; }
     if (h === 'newsletter') { h = 'jobs'; setTimeout(goNewsletter, 60); }
     if (h === 'salary-not-listed') { h = 'jobs'; state.sub = 'nosal'; }
-    state.tab = ['jobs', 'resources', 'about'].includes(h) ? h : 'jobs';
+    state.tab = ['jobs', 'check', 'resources', 'about'].includes(h) ? h : 'jobs';
     document.querySelectorAll('nav.tabs a').forEach(a => {
       if (a.dataset.tab === state.tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
@@ -416,6 +508,13 @@
     $('#view-board').hidden = !board;
     $('#view-resources').hidden = state.tab !== 'resources';
     $('#view-about').hidden = state.tab !== 'about';
+    $('#view-check').hidden = state.tab !== 'check';
+    if (state.tab === 'check') {
+      showCheckSource();
+      if (checkQuery !== null) { $('#cq').value = checkQuery; runCheck(checkQuery); }
+      else if (!$('#cq').value) $('#check-results').innerHTML = '';
+      setTimeout(() => $('#cq').focus(), 50);
+    }
     if (board && state.data) renderBoard();
     window.scrollTo({ top: 0 });
   }
