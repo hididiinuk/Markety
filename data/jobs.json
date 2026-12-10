@@ -1,233 +1,8 @@
 {
- "generatedAt": "2026-12-10T01:38:43.729Z",
+ "generatedAt": "2026-12-10T01:45:57.809Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
-  {
-   "id": "greenhouse:acumen:MvODk2NDMwNTAwMg",
-   "title": "Development & Partnerships Associate, Europe (UK)",
-   "company": "Acumen",
-   "location": "London ",
-   "url": "https://job-boards.greenhouse.io/acumen/jobs/8964305002",
-   "posted": "2026-11-27T14:00:53-05:00",
-   "salaryMin": 46000,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "ACER ACCOUNTANCY SERVICES LIMITED trading as Acumen+",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T01:38:41.708Z"
-  },
-  {
-   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
-   "title": "Internal Communications Manager",
-   "company": "Multiverse",
-   "location": "London · UK",
-   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
-   "posted": "2026-11-12T14:05:59.575+00:00",
-   "salaryMin": null,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Multiverse Group Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:synthesia:lMDhiMmI3Y2Y1Yzg",
-   "title": "Senior Brand Designer, Web",
-   "company": "Synthesia",
-   "location": "London · Munich",
-   "url": "https://jobs.ashbyhq.com/synthesia/02f7ad9c-a596-4fd0-91e3-e08b2b7cf5c8",
-   "posted": "2026-11-06T14:46:15.059+00:00",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:synthesia:yZDQyZDM3NzZlYWY",
-   "title": "Lead Brand Designer, Experiential",
-   "company": "Synthesia",
-   "location": "London · Munich",
-   "url": "https://jobs.ashbyhq.com/synthesia/621e1d72-ed10-437a-8906-2d42d3776eaf",
-   "posted": "2026-11-06T14:45:52.708+00:00",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:synthesia:zNzEwZTYwYjJmNDI",
-   "title": "Senior Lifecycle Manager",
-   "company": "Synthesia",
-   "location": "London · UK Remote",
-   "url": "https://jobs.ashbyhq.com/synthesia/8b61e1bc-0125-4ccb-8952-3710e60b2f42",
-   "posted": "2026-11-04T19:34:42.319+00:00",
-   "salaryMin": 70000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:paddle:iMTg5M2M0NTVmMWI",
-   "title": "Director of Demand Generation",
-   "company": "Paddle",
-   "location": "UK · Toronto",
-   "url": "https://jobs.ashbyhq.com/paddle/c2d94c17-9f67-4dc5-a8db-b1893c455f1b",
-   "posted": "2026-11-03T16:41:20.360+00:00",
-   "salaryMin": null,
-   "code": "1132",
-   "codeName": "Marketing, sales and advertising directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 87300,
-    "newEntrant": 61100
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Paddle.com Market Limited",
-    "rating": "Worker (A rating)",
-    "match": "partial"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:synthesia:2N2MzNzg3OTgzY2M",
-   "title": "Principal Product Marketing Manager, API",
-   "company": "Synthesia",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/synthesia/9126e40f-ff2c-4cf7-b696-67c3787983cc",
-   "posted": "2026-08-26T21:33:17.295+00:00",
-   "salaryMin": 100000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:synthesia:0NTI4OThmNDllYmU",
-   "title": "Principal Product Marketing Manager",
-   "company": "Synthesia",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/synthesia/848ccd2d-a001-436a-953f-452898f49ebe",
-   "posted": "2026-06-22T13:27:37.664+00:00",
-   "salaryMin": 100000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
-  {
-   "id": "ashby:synthesia:zNjk2OTU2Mjk1OTA",
-   "title": "SEO Manager",
-   "company": "Synthesia",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590",
-   "posted": "2026-06-10T12:22:54.287+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:33:56.347Z"
-  },
   {
    "id": "greenhouse:tide:zLzgyMTkyMDUwMDM",
    "title": "CRM Lead - Payment Services",
@@ -254,6 +29,56 @@
    "firstSeen": "2026-12-04T09:14:09-05:00"
   },
   {
+   "id": "ashby:airwallex:wNTJlOTBlOTYxNTc",
+   "title": "Financial Partnerships Operations Manager, Americas",
+   "company": "Airwallex (UK)",
+   "location": "US - San Francisco · US - New York",
+   "url": "https://jobs.ashbyhq.com/airwallex/67137690-437f-4945-8e72-052e90e96157",
+   "posted": "2026-12-03T21:24:48.572+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Airwallex (UK) Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:45:55.105Z"
+  },
+  {
+   "id": "ashby:airwallex:iZDU4ZmMxNGJiMGM",
+   "title": "Content Marketing Manager, EMEA",
+   "company": "Airwallex (UK)",
+   "location": "UK - London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/airwallex/bbb19a34-34a9-40ec-8cd8-bd58fc14bb0c",
+   "posted": "2026-12-02T18:21:03.438+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Airwallex (UK) Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:45:55.105Z"
+  },
+  {
    "id": "greenhouse:deliveroo:pvYnMvODQzNzEyNw",
    "title": "Growth Strategy & Operations Manager, New Verticals",
    "company": "Deliveroo",
@@ -277,6 +102,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-02T10:26:43-05:00"
+  },
+  {
+   "id": "greenhouse:acumen:MvODk2NDMwNTAwMg",
+   "title": "Development & Partnerships Associate, Europe (UK)",
+   "company": "Acumen",
+   "location": "London ",
+   "url": "https://job-boards.greenhouse.io/acumen/jobs/8964305002",
+   "posted": "2026-11-27T14:00:53-05:00",
+   "salaryMin": 46000,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "ACER ACCOUNTANCY SERVICES LIMITED trading as Acumen+",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-11-27T14:00:53-05:00"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQyMDk1Mw",
@@ -504,6 +354,31 @@
    "firstSeen": "2026-11-17T04:42:52-05:00"
   },
   {
+   "id": "ashby:airwallex:wZGY5MmZhZTg2MmE",
+   "title": "Financial Partnerships Operations Manager, Americas",
+   "company": "Airwallex (UK)",
+   "location": "US - New York · US - San Francisco",
+   "url": "https://jobs.ashbyhq.com/airwallex/00e0dc1c-53ea-4e5b-8a8d-0df92fae862a",
+   "posted": "2026-11-13T20:51:43.530+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Airwallex (UK) Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:45:55.105Z"
+  },
+  {
    "id": "lever:moonpig:NGI0YzQxMDZmNjgw",
    "title": "Gift Cards Partnerships Manager",
    "company": "Moonpig",
@@ -529,179 +404,29 @@
    "firstSeen": "2026-11-13T14:48:28.543Z"
   },
   {
-   "id": "greenhouse:deliveroo:pvYnMvODM0OTczNQ",
-   "title": "Senior Marketing Manager, Commercial Marketing (Restaurants)",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8349735",
-   "posted": "2026-11-03T10:18:15-05:00",
+   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
+   "title": "Internal Communications Manager",
+   "company": "Multiverse",
+   "location": "London · UK",
+   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
+   "posted": "2026-11-12T14:05:59.575+00:00",
    "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
    "codeStatus": "eligible",
    "tslUntil": null,
    "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
+    "standard": 41700,
+    "newEntrant": 33400
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
+    "name": "Multiverse Group Limited",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse",
-   "firstSeen": "2026-11-03T10:18:15-05:00"
-  },
-  {
-   "id": "greenhouse:deliveroo:pvYnMvODM0OTczMA",
-   "title": "Senior Marketing Manager, Commercial Marketing (Grocery & Retail)",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8349730",
-   "posted": "2026-11-03T10:11:41-05:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-11-03T10:11:41-05:00"
-  },
-  {
-   "id": "greenhouse:tide:zLzgwNDU4NTEwMDM",
-   "title": "Senior Paid Social Manager",
-   "company": "Tide",
-   "location": "United Kingdom",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8045851003",
-   "posted": "2026-10-27T06:14:10-04:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Tide Platform Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-10-27T06:14:10-04:00"
-  },
-  {
-   "id": "greenhouse:deliveroo:pvYnMvODMwMDMzMA",
-   "title": "Senior Marketing Manager, Integrated Marketing",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8300330",
-   "posted": "2026-10-19T05:58:18-04:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-10-19T05:58:18-04:00"
-  },
-  {
-   "id": "greenhouse:monzo:am9icy84MTIxMjUz",
-   "title": "Senior Product Marketing Manager, Business Banking",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/8121253",
-   "posted": "2026-08-12T03:54:42-04:00",
-   "salaryMin": 80000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Monzo Bank Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-08-12T03:54:42-04:00"
-  },
-  {
-   "id": "greenhouse:monzo:am9icy83OTY2ODIw",
-   "title": "Product Marketing Lead",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/7966820",
-   "posted": "2026-05-29T11:19:46-04:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Monzo Bank Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-05-29T11:19:46-04:00"
-  },
-  {
-   "id": "greenhouse:monzo:am9icy83ODYxOTkx",
-   "title": "Senior Product Marketing Manager",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/7861991",
-   "posted": "2026-04-29T08:33:47-04:00",
-   "salaryMin": 70000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Monzo Bank Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-04-29T08:33:47-04:00"
+   "source": "ashby",
+   "firstSeen": "2026-11-12T14:05:59.575+00:00"
   }
  ]
 }

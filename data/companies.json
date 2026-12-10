@@ -244,6 +244,62 @@
       "ats": "ashby",
       "registerName": "Akur8 Ltd",
       "auto": true
+    },
+    {
+      "name": "Alaro",
+      "slug": "alaro",
+      "ats": "ashby",
+      "registerName": "Alaro Ltd",
+      "auto": true
+    },
+    {
+      "name": "Algo1",
+      "slug": "algo1",
+      "ats": "ashby",
+      "registerName": "Algo1 Limited",
+      "auto": true
+    },
+    {
+      "name": "Allium UK Holding",
+      "slug": "allium",
+      "ats": "ashby",
+      "registerName": "Allium UK Holding Limited",
+      "auto": true
+    },
+    {
+      "name": "Alloy",
+      "slug": "alloy",
+      "ats": "greenhouse",
+      "registerName": "Alloy Inc Limited",
+      "auto": true
+    },
+    {
+      "name": "AlphaSense",
+      "slug": "alphasense",
+      "ats": "greenhouse",
+      "registerName": "AlphaSense Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "AlphaSights",
+      "slug": "alphasights",
+      "ats": "greenhouse",
+      "registerName": "AlphaSights Ltd",
+      "auto": true
+    },
+    {
+      "name": "Infinit",
+      "slug": "infinit",
+      "ats": "lever",
+      "registerName": "Alternative Loans Experience Technologies UK Limited, trading as Infinit",
+      "auto": true
+    },
+    {
+      "name": "Alternative Payments",
+      "slug": "alternativepayments",
+      "ats": "ashby",
+      "registerName": "Alternative Payments Ltd",
+      "auto": true
     }
   ]
 }
