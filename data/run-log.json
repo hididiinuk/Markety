@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-10T01:30:24.607Z",
+ "startedAt": "2026-12-10T01:33:53.059Z",
  "companies": [
   {
    "name": "GoCardless",
@@ -42,33 +42,24 @@
    "jobsFound": 12
   },
   {
-   "name": "Deliveroo",
-   "slug": "deliveroo",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 186
-  },
-  {
-   "name": "ElevenLabs",
-   "slug": "elevenlabs",
-   "sponsor": null,
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
    "name": "Synthesia",
    "slug": "synthesia",
    "sponsor": {
     "name": "Synthesia Limited",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "ats": "ashby",
+   "jobsFound": 19
+  },
+  {
+   "name": "Paddle",
+   "slug": "paddle",
+   "sponsor": {
+    "name": "Paddle.com Market Limited",
+    "match": "partial"
+   },
+   "ats": "ashby",
+   "jobsFound": 12
   },
   {
    "name": "Multiverse",
@@ -77,28 +68,56 @@
     "name": "Multiverse Group Limited",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "ats": "ashby",
+   "jobsFound": 18
   },
   {
-   "name": "Thought Machine",
-   "slug": "thoughtmachine",
+   "name": "ElevenLabs",
+   "slug": "elevenlabs",
+   "sponsor": null,
+   "ats": "ashby",
+   "jobsFound": 87,
+   "problem": "Not found on the sponsor register (add registerName if it should be)"
+  },
+  {
+   "name": "Marshmallow",
+   "slug": "marshmallow",
    "sponsor": {
-    "name": "Thought Machine Group Limited",
+    "name": "Marshmallow Technology Ltd",
+    "match": "partial"
+   },
+   "ats": "ashby",
+   "jobsFound": 5
+  },
+  {
+   "name": "Zilch",
+   "slug": "zilch",
+   "sponsor": {
+    "name": "Zilch Technology Limited",
+    "match": "partial"
+   },
+   "ats": "ashby",
+   "jobsFound": 17
+  },
+  {
+   "name": "Pleo",
+   "slug": "pleo",
+   "sponsor": {
+    "name": "Pleo Technologies Limited",
+    "match": "partial"
+   },
+   "ats": "ashby",
+   "jobsFound": 22
+  },
+  {
+   "name": "Deliveroo",
+   "slug": "deliveroo",
+   "sponsor": {
+    "name": "Roofoods Ltd t/a Deliveroo",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
-   "name": "Paddle",
-   "slug": "paddle",
-   "sponsor": null,
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "ats": "greenhouse",
+   "jobsFound": 186
   },
   {
    "name": "Tide",
@@ -111,39 +130,6 @@
    "jobsFound": 89
   },
   {
-   "name": "Checkout.com",
-   "slug": "checkoutcom",
-   "sponsor": {
-    "name": "CHECKOUT LTD",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
-   "name": "Zilch",
-   "slug": "zilch",
-   "sponsor": {
-    "name": "Zilch Technology Limited",
-    "match": "partial"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
-   "name": "Marshmallow",
-   "slug": "marshmallow",
-   "sponsor": {
-    "name": "Marshmallow Technology Ltd",
-    "match": "partial"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
    "name": "Moonpig",
    "slug": "moonpig",
    "sponsor": {
@@ -154,6 +140,37 @@
    "jobsFound": 10
   },
   {
+   "name": "Snyk",
+   "slug": "snyk",
+   "sponsor": {
+    "name": "Snyk Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 36
+  },
+  {
+   "name": "Checkout.com",
+   "slug": "checkoutcom",
+   "sponsor": {
+    "name": "CHECKOUT LTD",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
+  },
+  {
+   "name": "@ Architect UK",
+   "slug": "architect",
+   "sponsor": {
+    "name": "@ Architect UK Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 24
+  },
+  {
    "name": "Depop",
    "slug": "depop",
    "sponsor": {
@@ -162,7 +179,28 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+  },
+  {
+   "name": "&SISTERS",
+   "slug": "and-sisters",
+   "sponsor": {
+    "name": "&SISTERS LTD",
+    "match": "exact"
+   },
+   "ats": "workable",
+   "jobsFound": 0
+  },
+  {
+   "name": "Unmind",
+   "slug": "unmind",
+   "sponsor": {
+    "name": "Unmind Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: no jobs; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "Onfido",
@@ -173,40 +211,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
-   "name": "@ Architect UK",
-   "slug": "architect",
-   "sponsor": {
-    "name": "@ Architect UK Ltd",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: ashby: HTTP 429"
-  },
-  {
-   "name": "&SISTERS",
-   "slug": "and-sisters",
-   "sponsor": {
-    "name": "&SISTERS LTD",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workable: HTTP 429"
-  },
-  {
-   "name": "Bloom & Wild",
-   "slug": "bloomandwild",
-   "sponsor": {
-    "name": "Bloom and Wild Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "101 Ways",
@@ -227,7 +232,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
   },
   {
    "name": "Beauty Pie",
@@ -238,50 +243,40 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
-   "name": "Snyk",
-   "slug": "snyk",
+   "name": "Bloom & Wild",
+   "slug": "bloomandwild",
    "sponsor": {
-    "name": "Snyk Limited",
+    "name": "Bloom and Wild Limited",
     "match": "exact"
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
-   "name": "Unmind",
-   "slug": "unmind",
+   "name": "Thought Machine",
+   "slug": "thoughtmachine",
    "sponsor": {
-    "name": "Unmind Limited",
+    "name": "Thought Machine Group Limited",
     "match": "exact"
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
-  },
-  {
-   "name": "Pleo",
-   "slug": "pleo",
-   "sponsor": {
-    "name": "Pleo Technologies Limited",
-    "match": "partial"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 429; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   }
  ],
  "skipped": {
-  "not a marketing role": 192,
-  "not UK-based": 196
+  "not a marketing role": 265,
+  "not UK-based": 268,
+  "company not a Skilled Worker sponsor": 87
  },
  "register": {
   "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
   "organisations": 142654
  },
- "finishedAt": "2026-12-10T01:30:29.459Z",
- "kept": 19
+ "finishedAt": "2026-12-10T01:33:57.836Z",
+ "kept": 27
 }

@@ -1,8 +1,8 @@
 {
- "cursor": 1500,
+ "cursor": 3000,
  "rounds": 0,
- "checked": 1500,
- "found": 3,
+ "checked": 3000,
+ "found": 13,
  "total": 121980,
- "lastRun": "2026-12-10T01:30:24.510Z"
+ "lastRun": "2026-12-10T01:35:39.287Z"
 }

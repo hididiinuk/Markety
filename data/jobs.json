@@ -1,8 +1,208 @@
 {
- "generatedAt": "2026-12-10T01:30:29.459Z",
+ "generatedAt": "2026-12-10T01:33:57.836Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
+   "title": "Internal Communications Manager",
+   "company": "Multiverse",
+   "location": "London · UK",
+   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
+   "posted": "2026-11-12T14:05:59.575+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Multiverse Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:synthesia:lMDhiMmI3Y2Y1Yzg",
+   "title": "Senior Brand Designer, Web",
+   "company": "Synthesia",
+   "location": "London · Munich",
+   "url": "https://jobs.ashbyhq.com/synthesia/02f7ad9c-a596-4fd0-91e3-e08b2b7cf5c8",
+   "posted": "2026-11-06T14:46:15.059+00:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:synthesia:yZDQyZDM3NzZlYWY",
+   "title": "Lead Brand Designer, Experiential",
+   "company": "Synthesia",
+   "location": "London · Munich",
+   "url": "https://jobs.ashbyhq.com/synthesia/621e1d72-ed10-437a-8906-2d42d3776eaf",
+   "posted": "2026-11-06T14:45:52.708+00:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:synthesia:zNzEwZTYwYjJmNDI",
+   "title": "Senior Lifecycle Manager",
+   "company": "Synthesia",
+   "location": "London · UK Remote",
+   "url": "https://jobs.ashbyhq.com/synthesia/8b61e1bc-0125-4ccb-8952-3710e60b2f42",
+   "posted": "2026-11-04T19:34:42.319+00:00",
+   "salaryMin": 70000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:paddle:iMTg5M2M0NTVmMWI",
+   "title": "Director of Demand Generation",
+   "company": "Paddle",
+   "location": "UK · Toronto",
+   "url": "https://jobs.ashbyhq.com/paddle/c2d94c17-9f67-4dc5-a8db-b1893c455f1b",
+   "posted": "2026-11-03T16:41:20.360+00:00",
+   "salaryMin": null,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Paddle.com Market Limited",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:synthesia:2N2MzNzg3OTgzY2M",
+   "title": "Principal Product Marketing Manager, API",
+   "company": "Synthesia",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/synthesia/9126e40f-ff2c-4cf7-b696-67c3787983cc",
+   "posted": "2026-08-26T21:33:17.295+00:00",
+   "salaryMin": 100000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:synthesia:0NTI4OThmNDllYmU",
+   "title": "Principal Product Marketing Manager",
+   "company": "Synthesia",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/synthesia/848ccd2d-a001-436a-953f-452898f49ebe",
+   "posted": "2026-06-22T13:27:37.664+00:00",
+   "salaryMin": 100000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
+  {
+   "id": "ashby:synthesia:zNjk2OTU2Mjk1OTA",
+   "title": "SEO Manager",
+   "company": "Synthesia",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/synthesia/9dca0702-4f87-4b20-942f-369695629590",
+   "posted": "2026-06-10T12:22:54.287+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T01:33:56.347Z"
+  },
   {
    "id": "greenhouse:tide:zLzgyMTkyMDUwMDM",
    "title": "CRM Lead - Payment Services",

@@ -118,6 +118,76 @@
       "ats": "greenhouse",
       "registerName": "101 Ways Limited",
       "auto": true
+    },
+    {
+      "name": "Premier",
+      "slug": "premier",
+      "ats": "workable",
+      "registerName": "AAA Brothers Ltd  T/A Premier",
+      "auto": true
+    },
+    {
+      "name": "Little Things",
+      "slug": "aboon",
+      "ats": "ashby",
+      "registerName": "Aboon Ltd T/A Little Things",
+      "auto": true
+    },
+    {
+      "name": "Academia",
+      "slug": "academia",
+      "ats": "ashby",
+      "registerName": "Academia Limited",
+      "auto": true
+    },
+    {
+      "name": "Access Group",
+      "slug": "access",
+      "ats": "ashby",
+      "registerName": "Access Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "AccuRx",
+      "slug": "accurx",
+      "ats": "ashby",
+      "registerName": "AccuRx Limited",
+      "auto": true
+    },
+    {
+      "name": "ACORD Corporation",
+      "slug": "acord",
+      "ats": "lever",
+      "registerName": "ACORD Corporation",
+      "auto": true
+    },
+    {
+      "name": "Acquia",
+      "slug": "acquia",
+      "ats": "greenhouse",
+      "registerName": "Acquia Ltd",
+      "auto": true
+    },
+    {
+      "name": "WellTech",
+      "slug": "welltech",
+      "ats": "ashby",
+      "registerName": "Activecore Limited t/a WellTech",
+      "auto": true
+    },
+    {
+      "name": "Activeops",
+      "slug": "activeops",
+      "ats": "greenhouse",
+      "registerName": "ActiveOps PLC",
+      "auto": true
+    },
+    {
+      "name": "Acumen",
+      "slug": "acumen",
+      "ats": "greenhouse",
+      "registerName": "Acumen Inc",
+      "auto": true
     }
   ]
 }
