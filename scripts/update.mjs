@@ -293,13 +293,18 @@ async function main() {
 
   const register = await loadRegister(log);
   const out = [];
-  // Remember when Markety first found each job, so new ones can be tagged.
+  // Remember when Markety first found each job (kept for 60 days), so only genuinely new ones get the New tag.
   let previous = new Map();
   let firstRun = true;
   try {
-    const prev = JSON.parse(await readFile(path.join(DATA, 'jobs.json'), 'utf8'));
-    if (!prev.demo) { firstRun = false; previous = new Map(prev.jobs.map(j => [j.id, j.firstSeen || j.posted])); }
-  } catch {}
+    const seen = JSON.parse(await readFile(path.join(DATA, 'seen.json'), 'utf8'));
+    previous = new Map(Object.entries(seen)); firstRun = false;
+  } catch {
+    try {
+      const prev = JSON.parse(await readFile(path.join(DATA, 'jobs.json'), 'utf8'));
+      if (!prev.demo) { firstRun = false; previous = new Map(prev.jobs.map(j => [j.id, [j.firstSeen, j.posted].filter(Boolean).sort()[0]])); }
+    } catch {}
+  }
   const nowIso = new Date().toISOString();
   const today = new Date();
 
@@ -351,6 +356,10 @@ async function main() {
   log.kept = out.length;
   await writeFile(path.join(DATA, 'jobs.json'), JSON.stringify({ generatedAt: log.finishedAt, rulesChecked: rules.lastChecked, demo: false, jobs: out }, null, 1));
   await writeFile(path.join(DATA, 'run-log.json'), JSON.stringify(log, null, 1));
+  for (const j of out) if (!previous.has(j.id)) previous.set(j.id, j.firstSeen);
+  const cutoff = Date.now() - 60 * 864e5;
+  const seenOut = Object.fromEntries([...previous].filter(([, d]) => d && new Date(d).getTime() > cutoff).sort());
+  await writeFile(path.join(DATA, 'seen.json'), JSON.stringify(seenOut, null, 0).replace(/,"/g, ',\n"'));
   console.log(`Kept ${out.length} jobs from ${companies.length} companies.`, log.skipped);
 }
 
