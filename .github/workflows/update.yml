@@ -2,7 +2,7 @@ name: Update jobs
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # every day at about 6:17am UK time (5:17 in summer time)
+    - cron: "17 */3 * * *"   # every 3 hours, day and night
   workflow_dispatch:        # adds a "Run workflow" button so you can update on demand
 
 permissions:
