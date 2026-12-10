@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always start from the latest data, even if this run was queued behind another
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -33,5 +35,6 @@ jobs:
           git config user.email "markety-bot@users.noreply.github.com"
           git add data
           git diff --staged --quiet || git commit -m "Jobs update"
-          git pull --rebase --autostash || true
+          # If another run saved in the meantime, keep this run's (newer) data files.
+          git pull --rebase -X theirs --autostash || { git rebase --abort; git pull --no-rebase -X ours --no-edit; }
           git push
