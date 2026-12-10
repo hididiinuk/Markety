@@ -1,0 +1,265 @@
+// Markety daily robot.
+// 1. Downloads the government's register of licensed sponsors.
+// 2. Reads open jobs from each company's public careers page (Greenhouse, Ashby, Lever, Workable).
+// 3. Keeps UK marketing jobs, works out the likely job code, checks the salary threshold.
+// 4. Writes data/jobs.json (for the website) and data/run-log.json (what worked, what didn't).
+// Runs on GitHub every morning. No keys or accounts needed.
+
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const REGISTER_PAGE = 'https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers';
+const UA = 'MarketyBot/1.0 (free UK sponsorship job board; links back to original ads)';
+
+// ---------- helpers ----------
+
+export function stripHtml(s = '') {
+  return String(s)
+    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&pound;/g, '£').replace(/&#163;/g, '£').replace(/&amp;/g, '&')
+    .replace(/\s+/g, ' ').trim();
+}
+
+const SUFFIXES = /\b(limited|ltd|plc|llp|lp|inc|incorporated|llc|uk|gb|group|holdings|holding|international|services|the|co|company|corporation|corp)\b/g;
+export function normName(s = '') {
+  return String(s).toLowerCase()
+    .replace(/&/g, ' and ').replace(/\.com\b/g, '').replace(/['’`.]/g, '')
+    .replace(/[^a-z0-9 ]+/g, ' ').replace(SUFFIXES, ' ').replace(/\s+/g, ' ').trim();
+}
+
+export function parseCsv(text) {
+  const rows = []; let row = []; let field = ''; let q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) {
+      if (c === '"') { if (text[i + 1] === '"') { field += '"'; i++; } else q = false; }
+      else field += c;
+    } else if (c === '"') q = true;
+    else if (c === ',') { row.push(field); field = ''; }
+    else if (c === '\n') { row.push(field); rows.push(row); row = []; field = ''; }
+    else if (c !== '\r') field += c;
+  }
+  if (field || row.length) { row.push(field); rows.push(row); }
+  return rows;
+}
+
+// Returns the lowest annual salary in GBP mentioned, or null.
+export function parseSalary(text = '') {
+  const t = String(text).replace(/ /g, ' ');
+  if (!/£|gbp/i.test(t)) return null;
+  const amounts = [];
+  const re = /£\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*(k\b|K\b)?(?:\s*(?:-|–|to)\s*£?\s?(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*(k\b|K\b)?)?([^.;\n]{0,25})/g;
+  let m;
+  while ((m = re.exec(t))) {
+    const before = t.slice(Math.max(0, m.index - 12), m.index).toLowerCase();
+    if (/up to\s*$|max(imum)?\s*$/.test(before)) continue; // a ceiling, not a guaranteed salary
+    const after = (m[5] || '').toLowerCase();
+    if (/(per|an|a|\/)\s*(hour|day|hr|week|month)|p\/?h\b|pd\b|daily|hourly/.test(after)) continue; // skip day/hour/month rates
+    const toNum = (v, k) => { let n = parseFloat(String(v).replace(/,/g, '')); if (k || (n < 1000 && /k/.test(after.slice(0, 2)))) n *= 1000; return n; };
+    const hasK = m[2] || m[4];
+    const a = toNum(m[1], m[2] || (m[3] && m[4]));
+    amounts.push(a);
+    if (m[3]) amounts.push(toNum(m[3], m[4] || hasK));
+  }
+  const yearly = amounts.filter(n => n >= 15000 && n <= 500000);
+  return yearly.length ? Math.min(...yearly) : null;
+}
+
+const UK_RE = /(united kingdom|\buk\b|\bgb\b|great britain|england|scotland|wales|northern ireland|london|manchester|birmingham|edinburgh|glasgow|bristol|leeds|cardiff|belfast|cambridge|oxford|brighton|liverpool|newcastle|nottingham|sheffield|reading|milton keynes|bath|york\b|leicester|southampton|aberdeen|dundee|exeter|norwich|guildford|cheltenham)/i;
+export function isUk(location = '') { return UK_RE.test(location); }
+
+export function classifyTitle(title, rules) {
+  for (const r of rules.titleRules) {
+    if (new RegExp(r.pattern, 'i').test(title)) return r.code; // may be null = not marketing
+  }
+  return null;
+}
+
+export function codeIsOpen(code, rules, today = new Date()) {
+  const c = rules.codes[code];
+  if (!c) return false;
+  if (c.status === 'eligible') return true;
+  if (c.status === 'tsl') return c.tslUntil ? today <= new Date(c.tslUntil + 'T23:59:59Z') : false;
+  return false;
+}
+
+export function bars(code, rules) {
+  const c = rules.codes[code];
+  return {
+    standard: Math.max(c.goingRate, rules.generalThreshold),
+    newEntrant: Math.max(c.newEntrantRate ?? c.goingRate, rules.newEntrantThreshold),
+  };
+}
+
+// ---------- sponsor register ----------
+
+async function loadRegister(log) {
+  const page = await (await fetch(REGISTER_PAGE, { headers: { 'User-Agent': UA } })).text();
+  const link = page.match(/https:\/\/assets\.publishing\.service\.gov\.uk\/[^"']+\.csv/);
+  if (!link) throw new Error('Could not find the sponsor register CSV link on GOV.UK');
+  const csv = await (await fetch(link[0], { headers: { 'User-Agent': UA } })).text();
+  const { map, count } = buildRegister(csv);
+  log.register = { url: link[0], organisations: count };
+  return map;
+}
+
+export function buildRegister(csv) {
+  const rows = parseCsv(csv);
+  const header = rows[0].map(h => h.trim().toLowerCase());
+  const iName = header.findIndex(h => h.startsWith('organisation'));
+  const iRate = header.findIndex(h => h.includes('rating'));
+  const iRoute = header.findIndex(h => h === 'route');
+  const map = new Map();
+  for (const r of rows.slice(1)) {
+    const name = (r[iName] || '').trim();
+    if (!name) continue;
+    const route = (r[iRoute] || '').trim();
+    const rating = (r[iRate] || '').trim();
+    const names = [name, ...name.split(/\bt\/a\b|\btrading as\b/i).slice(1)];
+    for (const n of names) {
+      const key = normName(n);
+      if (!key) continue;
+      const e = map.get(key) || { name, routes: new Set(), ratings: new Set() };
+      e.routes.add(route); e.ratings.add(rating);
+      map.set(key, e);
+    }
+  }
+  return { map, count: rows.length - 1 };
+}
+
+export function findSponsor(company, register) {
+  const keys = [company.registerName, company.name].filter(Boolean).map(normName);
+  for (const k of keys) if (register.has(k)) return { ...register.get(k), match: 'exact' };
+  const k = normName(company.name);
+  if (k.length >= 4) {
+    for (const [key, e] of register) if (key.startsWith(k + ' ')) return { ...e, match: 'partial' };
+  }
+  return null;
+}
+
+// ---------- careers pages ----------
+
+const getJson = async (url) => {
+  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+};
+
+const BOARDS = {
+  async greenhouse(slug) {
+    const d = await getJson(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs?content=true`);
+    return (d.jobs || []).map(j => ({
+      title: j.title, location: j.location?.name || '', url: j.absolute_url,
+      posted: j.first_published || j.updated_at, text: stripHtml(j.content),
+    }));
+  },
+  async ashby(slug) {
+    const d = await getJson(`https://api.ashbyhq.com/posting-api/job-board/${slug}?includeCompensation=true`);
+    return (d.jobs || []).filter(j => j.isListed !== false).map(j => {
+      const comp = (j.compensation?.summaryComponents || []).find(c => /salary/i.test(c.compensationType || '') && (c.currencyCode || 'GBP') === 'GBP');
+      const locs = [j.location, ...(j.secondaryLocations || []).map(s => s.location), j.address?.postalAddress?.addressCountry].filter(Boolean).join(' · ');
+      return {
+        title: j.title, location: locs, url: j.jobUrl, posted: j.publishedAt,
+        text: (j.compensation?.compensationTierSummary || '') + ' ' + (j.descriptionPlain || ''),
+        salary: comp?.minValue && (comp.interval || '1 YEAR').includes('YEAR') ? comp.minValue : null,
+      };
+    });
+  },
+  async lever(slug, host = 'api.lever.co') {
+    const d = await getJson(`https://${host}/v0/postings/${slug}?mode=json`);
+    return (Array.isArray(d) ? d : []).map(j => ({
+      title: j.text, location: [j.categories?.location, ...(j.categories?.allLocations || []), j.country].filter(Boolean).join(' · '),
+      url: j.hostedUrl, posted: j.createdAt ? new Date(j.createdAt).toISOString() : null,
+      text: (j.descriptionPlain || '') + ' ' + (j.additionalPlain || '') + ' ' + (j.lists || []).map(l => stripHtml(l.content)).join(' '),
+      salary: j.salaryRange?.currency === 'GBP' && /year|annual/i.test(j.salaryRange?.interval || 'per-year-salary') ? j.salaryRange.min : null,
+    }));
+  },
+  async 'lever-eu'(slug) { return BOARDS.lever(slug, 'api.eu.lever.co'); },
+  async workable(slug) {
+    const d = await getJson(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+    return (d.jobs || []).map(j => ({
+      title: j.title, location: [j.city, j.state, j.country].filter(Boolean).join(', '),
+      url: j.url || j.shortlink, posted: j.published_on || j.created_at, text: '',
+    }));
+  },
+};
+
+async function fetchCompanyJobs(company) {
+  const order = company.ats ? [company.ats] : ['greenhouse', 'ashby', 'lever', 'lever-eu', 'workable'];
+  const errors = [];
+  for (const ats of order) {
+    try {
+      const jobs = await BOARDS[ats](company.slug);
+      if (jobs.length || company.ats) return { ats, jobs };
+      errors.push(`${ats}: no jobs`);
+    } catch (e) { errors.push(`${ats}: ${e.message}`); }
+  }
+  return { ats: null, jobs: [], errors };
+}
+
+// ---------- main ----------
+
+async function main() {
+  const rules = JSON.parse(await readFile(path.join(DATA, 'rules.json'), 'utf8'));
+  const { companies } = JSON.parse(await readFile(path.join(DATA, 'companies.json'), 'utf8'));
+  const log = { startedAt: new Date().toISOString(), companies: [], skipped: {} };
+  const skip = (why) => { log.skipped[why] = (log.skipped[why] || 0) + 1; };
+
+  const register = await loadRegister(log);
+  const out = [];
+  const today = new Date();
+
+  for (const company of companies) {
+    const entry = { name: company.name, slug: company.slug };
+    const sponsor = findSponsor(company, register);
+    entry.sponsor = sponsor ? { name: sponsor.name, match: sponsor.match } : null;
+    const { ats, jobs, errors } = await fetchCompanyJobs(company);
+    entry.ats = ats; entry.jobsFound = jobs.length;
+    if (errors && !ats) entry.problem = 'Careers page not found: ' + errors.join('; ');
+    log.companies.push(entry);
+    if (!ats) continue;
+    if (!sponsor || ![...sponsor.routes].some(r => /skilled worker/i.test(r))) {
+      entry.problem = sponsor ? 'On the register, but not for Skilled Worker' : 'Not found on the sponsor register (add registerName if it should be)';
+      jobs.forEach(() => skip('company not a Skilled Worker sponsor'));
+      continue;
+    }
+    for (const j of jobs) {
+      if (!j.title || !j.url) { skip('missing title or link'); continue; }
+      if (!isUk(j.location)) { skip('not UK-based'); continue; }
+      const code = classifyTitle(j.title, rules);
+      if (!code) { skip('not a marketing role'); continue; }
+      if (!codeIsOpen(code, rules, today)) { skip(`job code ${code} not open for sponsorship`); continue; }
+      const b = bars(code, rules);
+      const salary = j.salary || parseSalary(j.text);
+      let verdict;
+      if (salary == null) verdict = 'no_salary';
+      else if (salary >= b.standard) verdict = 'meets';
+      else if (salary >= b.newEntrant) verdict = 'new_entrant';
+      else { skip('salary below threshold'); continue; }
+      out.push({
+        id: `${ats}:${company.slug}:${Buffer.from(j.url).toString('base64url').slice(-16)}`,
+        title: j.title.trim(), company: company.name, location: j.location.split(' · ').slice(0, 2).join(' · '),
+        url: j.url, posted: j.posted || null, salaryMin: salary, code,
+        codeName: rules.codes[code].name, codeStatus: rules.codes[code].status, tslUntil: rules.codes[code].tslUntil || null,
+        bars: b, verdict,
+        sponsor: { name: sponsor.name, rating: [...sponsor.ratings].join(', '), match: sponsor.match },
+        source: ats,
+      });
+    }
+  }
+
+  out.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
+  log.finishedAt = new Date().toISOString();
+  log.kept = out.length;
+  await writeFile(path.join(DATA, 'jobs.json'), JSON.stringify({ generatedAt: log.finishedAt, rulesChecked: rules.lastChecked, demo: false, jobs: out }, null, 1));
+  await writeFile(path.join(DATA, 'run-log.json'), JSON.stringify(log, null, 1));
+  console.log(`Kept ${out.length} jobs from ${companies.length} companies.`, log.skipped);
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch(e => { console.error(e); process.exit(1); });
+}
