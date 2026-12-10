@@ -1,0 +1,18 @@
+{
+  "_readme": "Big employers whose careers sites run on Workday or Oracle. Markety searches each one for marketing jobs every run. To add one: copy a line, paste the company's careers-site address into 'url', set 'ats' to workday or oracle, give it a short one-word 'slug', and put its exact name from the sponsor register in 'registerName'. A Workday address looks like https://company.wd3.myworkdayjobs.com/SiteName and an Oracle one contains oraclecloud.com/hcmUI/CandidateExperience/en/sites/SiteName.",
+  "companies": [
+    { "name": "LSEG", "slug": "lseg", "ats": "workday", "url": "https://lseg.wd3.myworkdayjobs.com/Careers", "registerName": "London Stock Exchange Group plc" },
+    { "name": "Barclays", "slug": "barclays", "ats": "workday", "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays", "registerName": "Barclays Bank PLC" },
+    { "name": "Lloyds Banking Group", "slug": "lbg", "ats": "workday", "url": "https://lbg.wd3.myworkdayjobs.com/LBG_Careers", "registerName": "Lloyds Bank plc" },
+    { "name": "Diageo", "slug": "diageo", "ats": "workday", "url": "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers", "registerName": "Diageo plc" },
+    { "name": "GSK", "slug": "gsk", "ats": "workday", "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers", "registerName": "GSK Plc" },
+    { "name": "RELX", "slug": "relx", "ats": "workday", "url": "https://relx.wd3.myworkdayjobs.com/relx", "registerName": "RELX (UK) Limited" },
+    { "name": "Mastercard", "slug": "mastercard", "ats": "workday", "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers", "registerName": "Mastercard UK Management Services LTD" },
+    { "name": "AstraZeneca", "slug": "astrazeneca", "ats": "workday", "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers", "registerName": "AstraZeneca UK Limited" },
+    { "name": "PwC", "slug": "pwc", "ats": "workday", "url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers", "registerName": "PricewaterhouseCoopers LLP" },
+    { "name": "Salesforce", "slug": "salesforce", "ats": "workday", "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site", "registerName": "Salesforce UK Limited" },
+    { "name": "Adobe", "slug": "adobe", "ats": "workday", "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced", "registerName": "Adobe Systems Europe Limited" },
+    { "name": "Workday", "slug": "workday", "ats": "workday", "url": "https://workday.wd5.myworkdayjobs.com/Workday", "registerName": "Workday (UK) Limited" },
+    { "name": "Sainsbury's", "slug": "sainsburys", "ats": "oracle", "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX", "registerName": "J Sainsbury Plc" }
+  ]
+}
