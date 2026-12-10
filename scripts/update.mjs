@@ -502,6 +502,73 @@ async function fetchCompanyJobs(company) {
   return { ats: null, jobs: [], errors };
 }
 
+// ---------- Adzuna (job-search service) ----------
+// Used only when ADZUNA_APP_ID and ADZUNA_APP_KEY are set as GitHub secrets.
+// Adzuna is asked at most once a day (its limits are small); in between, the saved copy is re-checked.
+const ADZUNA_CATEGORIES = [['pr-advertising-marketing-jobs', 30], ['creative-design-jobs', 6]]; // [category, max pages of 50]
+const ADZUNA_EVERY_HOURS = 20;
+// Recruitment agencies advertise for clients, so their own sponsor licence says nothing about the job.
+const AGENCY_NAMES = new Set(['hays', 'michael page', 'page personnel', 'page executive', 'page group', 'robert half', 'robert walters',
+  'reed', 'reed specialist recruitment', 'adecco', 'randstad', 'morgan mckinley', 'harvey nash', 'hudson', 'manpowergroup', 'manpower',
+  'kelly services', 'pertemps', 'office angels', 'sthree', 'huxley', 'computer futures', 'nigel frank', 'frank', 'hamilton barnes',
+  'venn', 'goodman masson', 'sellick partnership', 'macildowie', 'hireful', 'orion', 'gi', 'allegis', 'aston carter', 'tiger',
+  'blue arrow', 'search consultancy', 'cooper lomaz', 'stopgap', 'major players', 'aspire', 'digital gurus', 'propel', 'forward role',
+  'sanderson', 'investigo', 'fusion people', 'lorien', 'eden scott', 'nicholson glover', 'salt', 'socially recruited', 'talentpool']);
+const AGENCY_RE = /\b(recruit\w*|staffing|resourcing|personnel|headhunt\w*|executive search|employment|talent (solutions|partners|acquisition)|appointments|jobs?)\b/i;
+export function isAgency(name = '') { const n = normName(name); return AGENCY_NAMES.has(n) || AGENCY_RE.test(name); }
+
+export function mapAdzunaAd(a) {
+  const predicted = String(a.salary_is_predicted ?? '1') !== '0';
+  const sal = !predicted && Number(a.salary_min) >= 15000 ? Number(a.salary_min) : null;
+  return {
+    id: String(a.id), title: stripHtml(a.title || ''), company: (a.company?.display_name || '').trim(),
+    location: [a.location?.display_name, ...(a.location?.area || []).slice(0, 2)].filter(Boolean).join(' · '),
+    url: a.redirect_url, posted: a.created || null, text: stripHtml(a.description || ''), salary: sal,
+  };
+}
+
+export async function loadAdzuna({ register, rules, log }) {
+  const id = process.env.ADZUNA_APP_ID, key = process.env.ADZUNA_APP_KEY;
+  const statePath = path.join(DATA, 'adzuna.json');
+  let state = { lastFetch: null, ads: [] };
+  try { state = JSON.parse(await readFile(statePath, 'utf8')); } catch {}
+  if (!id || !key) { log.adzuna = { status: 'off: no Adzuna key set' }; return []; }
+  const maxAge = (rules.maxAgeDays || 30) * 864e5;
+  const due = !state.lastFetch || Date.now() - new Date(state.lastFetch) > ADZUNA_EVERY_HOURS * 36e5;
+  const info = { status: due ? 'fetched' : 'used saved copy', calls: 0, adsSeen: 0 };
+  if (due) {
+    const keep = new Map(state.ads.map(a => [a.id, a]));
+    try {
+      for (const [category, maxPages] of ADZUNA_CATEGORIES) {
+        for (let page = 1; page <= maxPages; page++) {
+          const url = `https://api.adzuna.com/v1/api/jobs/gb/search/${page}?app_id=${encodeURIComponent(id)}&app_key=${encodeURIComponent(key)}`
+            + `&results_per_page=50&category=${category}&max_days_old=${rules.maxAgeDays || 30}&sort_by=date&content-type=application/json`;
+          info.calls++;
+          const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
+          if (!res.ok) throw new Error(`Adzuna HTTP ${res.status} on ${category} page ${page}`);
+          const results = (await res.json()).results || [];
+          info.adsSeen += results.length;
+          for (const raw of results) {
+            const a = mapAdzunaAd(raw);
+            // Keep only ads worth re-checking later, so the saved copy stays small.
+            if (!a.company || !a.url || isAgency(a.company) || !isUk(a.location) || !classifyTitle(a.title, rules)) continue;
+            if (!findSponsor({ name: a.company }, register)) continue;
+            keep.set(a.id, a);
+          }
+          if (results.length < 50) break;
+          await sleep(3500); // stay well under Adzuna's per-minute limit
+        }
+      }
+      state.lastFetch = new Date().toISOString();
+    } catch (e) { info.status = 'error: ' + e.message.replace(key, '***').replace(id, '***'); }
+    state.ads = [...keep.values()].filter(a => !a.posted || Date.now() - new Date(a.posted) <= maxAge);
+    await writeFile(statePath, JSON.stringify(state, null, 0).replace(/},{/g, '},\n{'));
+  }
+  info.adsSaved = state.ads.length;
+  log.adzuna = info;
+  return state.ads;
+}
+
 // ---------- main ----------
 
 async function main() {
@@ -546,13 +613,16 @@ async function main() {
       jobs.forEach(() => skip('company not a Skilled Worker sponsor'));
       return;
     }
-    for (const j of jobs) {
-      if (!j.title || !j.url) { skip('missing title or link'); continue; }
-      if (j.posted && Date.now() - new Date(j.posted).getTime() > (rules.maxAgeDays || 30) * 864e5) { skip('posted too long ago'); continue; }
-      if (!isUk(j.location)) { skip('not UK-based'); continue; }
+    for (const j of jobs) await addJob(j, company, sponsor, ats);
+  };
+  const addJob = async (j, company, sponsor, ats) => {
+    {
+      if (!j.title || !j.url) { skip('missing title or link'); return; }
+      if (j.posted && Date.now() - new Date(j.posted).getTime() > (rules.maxAgeDays || 30) * 864e5) { skip('posted too long ago'); return; }
+      if (!isUk(j.location)) { skip('not UK-based'); return; }
       const code = classifyTitle(j.title, rules);
-      if (!code) { skip('not a marketing role'); continue; }
-      if (!codeIsOpen(code, rules, today)) { skip(`job code ${code} not open for sponsorship`); continue; }
+      if (!code) { skip('not a marketing role'); return; }
+      if (!codeIsOpen(code, rules, today)) { skip(`job code ${code} not open for sponsorship`); return; }
       const b = bars(code, rules);
       let text = j.text;
       if (!j.salary && !text && j.loadText) { try { text = await j.loadText(); } catch { text = ''; } }
@@ -561,7 +631,7 @@ async function main() {
       if (salary == null) verdict = 'no_salary';
       else if (salary >= b.standard) verdict = 'meets';
       else if (salary >= b.newEntrant) verdict = 'new_entrant';
-      else { skip('salary below threshold'); continue; }
+      else { skip('salary below threshold'); return; }
       out.push({
         id: `${ats}:${company.slug}:${Buffer.from(j.url).toString('base64url').slice(-16)}`,
         title: j.title.trim(), company: company.name, location: j.location.split(' · ').slice(0, 2).join(' · '),
@@ -569,7 +639,7 @@ async function main() {
         codeName: rules.codes[code].name, codeStatus: rules.codes[code].status, tslUntil: rules.codes[code].tslUntil || null,
         bars: b, verdict,
         sponsor: { name: sponsor.name, rating: [...sponsor.ratings].join(', '), match: sponsor.match },
-        source: ats,
+        source: ats, ...(j.via ? { via: j.via } : {}),
       });
       const last = out[out.length - 1];
       last.firstSeen = previous.get(last.id) || (firstRun ? (last.posted || nowIso) : nowIso);
@@ -594,6 +664,20 @@ async function main() {
       bigDeadline = Infinity;
     })(),
   ]);
+
+  // Adzuna: same checks as everything else, skipping roles already found on the employer's own site.
+  const seenRole = new Set(out.map(j => normName(j.company) + '|' + normName(j.title)));
+  const adzunaAds = await loadAdzuna({ register, rules, log });
+  let adzunaKept = 0;
+  for (const a of adzunaAds) {
+    if (seenRole.has(normName(a.company) + '|' + normName(a.title))) { skip('already listed from the company site'); continue; }
+    const sponsor = findSponsor({ name: a.company }, register);
+    if (!sponsor || ![...sponsor.routes].some(r => /skilled worker/i.test(r))) { skip('company not a Skilled Worker sponsor'); continue; }
+    const before = out.length;
+    await addJob({ ...a, via: 'adzuna' }, { name: a.company, slug: normName(a.company).replace(/ /g, '-') }, sponsor, 'adzuna');
+    if (out.length > before) { seenRole.add(normName(a.company) + '|' + normName(a.title)); adzunaKept++; }
+  }
+  if (log.adzuna) log.adzuna.jobsKept = adzunaKept;
 
   out.sort((a, b) => (new Date(b.posted || 0) - new Date(a.posted || 0)) || (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)));
   log.finishedAt = new Date().toISOString();
