@@ -7,14 +7,20 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { parseCsv, normName } from './update.mjs';
+import { parseCsv, normName, xmlTag, xmlBlocks } from './update.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
 const REGISTER_PAGE = 'https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers';
 const UA = 'MarketyBot/1.0 (free UK sponsorship job board; links back to original ads)';
-const BATCH = Number(process.env.DISCOVERY_BATCH || 1500);
-const CONCURRENCY = 8;
+const BATCH = Number(process.env.DISCOVERY_BATCH || 4000);
+const CONCURRENCY = 12;
+// Stop early (and carry on next run) so the job never hits GitHub's time limit.
+const TIME_BUDGET_MS = Number(process.env.DISCOVERY_MINUTES || 16) * 60 * 1000;
+const ORDER_VERSION = 2; // bump when the search order changes, so the search restarts from the top
+
+// Sponsors likely to hire marketers are checked first.
+const HIGH_PRIORITY = /\b(marketing|media|digital|creative|brand|brands|communications|comms|pr|advertising|agency|studio|studios|content|publishing|publishers|entertainment|games|gaming|music|fashion|beauty|cosmetics|retail|consumer|foods|drinks|beverages|tech|technology|technologies|software|labs|ai|data|analytics|fintech|payments|bank|capital|insurance|consulting|consultancy|ventures|events|travel|hospitality|hotels|ecommerce|commerce|marketplace|platform|app|apps|io|hq|group)\b/;
 
 // Sponsors very unlikely to advertise marketing roles go to the back of the queue.
 const LOW_PRIORITY = /\b(care|carers|nursing|homecare|healthcare|dental|surgery|pharmacy|medical practice|gp|restaurant|takeaway|kebab|pizza|curry|nhs|trust|church|mosque|temple|gurdwara|school|academy|nursery|farm|farms|construction|builders|plumbing|mechanics|garage|cleaning|security services|transport|haulage|taxi|barber|salon)\b/;
@@ -59,6 +65,16 @@ export function namesMatch(boardName, orgName) {
   return false;
 }
 
+async function getText(url) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 10000);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: ctrl.signal });
+    if (!res.ok) return null;
+    return await res.text();
+  } catch { return null; } finally { clearTimeout(t); }
+}
+
 async function getJson(url) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 10000);
@@ -94,28 +110,61 @@ const CHECKS = [
     if (!Array.isArray(d) || !d.length) return null;
     return { ats: 'lever', slug, boardName: null };
   },
+  // These four show the company's name, so any likely slug can be tried safely.
+  async (slug, org) => {
+    const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${slug}/postings?limit=1`);
+    const name = d?.content?.[0]?.company?.name;
+    if (!name || !namesMatch(name, org)) return null;
+    return { ats: 'smartrecruiters', slug: d.content[0].company.identifier || slug, boardName: name };
+  },
+  async (slug, org) => {
+    const d = await getJson(`https://${slug}.recruitee.com/api/offers/`);
+    const name = d?.offers?.[0]?.company_name;
+    if (!name || !namesMatch(name, org)) return null;
+    return { ats: 'recruitee', slug, boardName: name };
+  },
+  async (slug, org) => {
+    const xml = await getText(`https://${slug}.jobs.personio.de/xml?language=en`);
+    const name = xml && xmlBlocks(xml, 'position').map(p => xmlTag(p, 'subcompany')).find(Boolean);
+    if (!name || !namesMatch(name, org)) return null;
+    return { ats: 'personio', slug, boardName: name };
+  },
+  async (slug, org) => {
+    const xml = await getText(`https://${slug}.teamtailor.com/jobs.rss`);
+    if (!xml || !xmlBlocks(xml, 'item').length) return null;
+    const name = xmlTag(xml, 'title');
+    if (!name || !namesMatch(name, org)) return null;
+    return { ats: 'teamtailor', slug, boardName: name };
+  },
+  // Pinpoint doesn't return a company name, so only accept an exact full-name slug with live jobs.
+  async (slug, org, exact) => {
+    if (!exact) return null;
+    const d = await getJson(`https://${slug}.pinpointhq.com/postings.json`);
+    if (!d || !Array.isArray(d.data) || !d.data.length) return null;
+    return { ats: 'pinpoint', slug, boardName: null };
+  },
 ];
 
-async function checkOrg(org) {
+export async function checkOrg(org) {
   const cands = slugCandidates(org);
   const fulls = new Set(splitTA(org).flatMap(p => [normName(p), strictNorm(p)]).map(x => x.replace(/ /g, '')));
   for (const slug of cands) {
     const exact = fulls.has(slug) && slug.length >= 5;
-    for (const check of CHECKS) {
-      const hit = await check(slug, org, exact);
-      if (hit) return hit;
-    }
+    const hits = await Promise.all(CHECKS.map(check => check(slug, org, exact).catch(() => null)));
+    const hit = hits.find(Boolean);
+    if (hit) return hit;
   }
   return null;
 }
 
-async function pool(items, n, fn) {
+// Runs fn over items, n at a time, until the time budget runs out. Returns how many were started (all finish).
+async function pool(items, n, fn, deadline) {
   const results = [];
   let i = 0;
   await Promise.all(Array.from({ length: n }, async () => {
-    while (i < items.length) { const idx = i++; results[idx] = await fn(items[idx]); }
+    while (i < items.length && Date.now() < deadline) { const idx = i++; results[idx] = await fn(items[idx]); }
   }));
-  return results;
+  return { results: results.filter(Boolean), done: i };
 }
 
 function displayName(org, boardName) {
@@ -135,10 +184,8 @@ async function main() {
   const iRoute = header.findIndex(h => h === 'route');
   const sponsors = new Set();
   for (const r of rows.slice(1)) if (/skilled worker/i.test(r[iRoute] || '') && (r[iName] || '').trim()) sponsors.add(r[iName].trim());
-  const all = [...sponsors].sort((a, b) => {
-    const la = LOW_PRIORITY.test(a.toLowerCase()), lb = LOW_PRIORITY.test(b.toLowerCase());
-    return (la - lb) || a.localeCompare(b);
-  });
+  const rank = (o) => { const l = o.toLowerCase(); return LOW_PRIORITY.test(l) ? 2 : HIGH_PRIORITY.test(l) ? 0 : 1; };
+  const all = [...sponsors].sort((a, b) => (rank(a) - rank(b)) || a.localeCompare(b));
 
   const statePath = path.join(DATA, 'discovery-state.json');
   let state = { cursor: 0, rounds: 0, checked: 0, found: 0 };
@@ -149,9 +196,12 @@ async function main() {
   const known = new Set(file.companies.map(c => `${c.ats || ''}:${c.slug}`));
   const knownReg = new Set(file.companies.map(c => normName(c.registerName || '')).filter(Boolean));
 
+  if (state.orderVersion !== ORDER_VERSION) { state.cursor = 0; state.orderVersion = ORDER_VERSION; }
   if (state.cursor >= all.length) { state.cursor = 0; state.rounds++; }
-  const batch = all.slice(state.cursor, state.cursor + BATCH).filter(o => !knownReg.has(normName(o)));
-  const hits = await pool(batch, CONCURRENCY, async (org) => ({ org, hit: await checkOrg(org) }));
+  const deadline = Date.now() + TIME_BUDGET_MS;
+  const slice = all.slice(state.cursor, state.cursor + BATCH);
+  const { results: hits, done } = await pool(slice, CONCURRENCY,
+    async (org) => ({ org, hit: knownReg.has(normName(org)) ? null : await checkOrg(org) }), deadline);
 
   let added = 0;
   for (const { org, hit } of hits) {
@@ -163,14 +213,14 @@ async function main() {
     added++;
   }
 
-  state.cursor += BATCH;
-  state.checked += batch.length;
+  state.cursor += done;
+  state.checked += done;
   state.found += added;
   state.total = all.length;
   state.lastRun = new Date().toISOString();
   await writeFile(companiesPath, JSON.stringify(file, null, 2));
   await writeFile(statePath, JSON.stringify(state, null, 1));
-  console.log(`Checked ${batch.length} sponsors (${state.cursor}/${all.length}); added ${added} companies.`);
+  console.log(`Checked ${done} sponsors (${state.cursor}/${all.length}); added ${added} companies.`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

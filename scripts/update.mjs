@@ -1,6 +1,7 @@
 // Markety daily robot.
 // 1. Downloads the government's register of licensed sponsors.
-// 2. Reads open jobs from each company's public careers page (Greenhouse, Ashby, Lever, Workable).
+// 2. Reads open jobs from each company's public careers page (Greenhouse, Ashby, Lever, Workable,
+//    SmartRecruiters, Teamtailor, Pinpoint, Recruitee, Personio).
 // 3. Keeps UK marketing jobs, works out the likely job code, checks the salary threshold.
 // 4. Writes data/jobs.json (for the website) and data/run-log.json (what worked, what didn't).
 // Runs on GitHub every morning. No keys or accounts needed.
@@ -231,7 +232,33 @@ const getJsonOnce = async (url) => {
   } finally { clearTimeout(t); }
 };
 
-const BOARDS = {
+const getTextOnce = async (url) => {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA }, signal: ctrl.signal });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.text();
+  } finally { clearTimeout(t); }
+};
+const getText = async (url, tries = 3) => {
+  for (let i = 0; i < tries - 1; i++) {
+    try { return await getTextOnce(url); }
+    catch (e) { if (!/HTTP (429|5\d\d)|abort/i.test(e.message)) throw e; await sleep(3000 * (i + 1)); }
+  }
+  return getTextOnce(url);
+};
+
+// Small XML helpers for RSS/XML careers feeds (no extra packages needed).
+export const xmlUnwrap = (s = '') => String(s).replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1').trim();
+export const xmlTag = (block, tag) => {
+  const m = block.match(new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)</${tag}>`));
+  return m ? xmlUnwrap(m[1]) : '';
+};
+export const xmlBlocks = (text, tag) => text.match(new RegExp(`<${tag}(?:\\s[^>]*)?>[\\s\\S]*?</${tag}>`, 'g')) || [];
+const yearly = (freq = '') => /year|annual|annum/i.test(freq);
+
+export const BOARDS = {
   async greenhouse(slug) {
     const d = await getJson(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs?content=true`);
     return (d.jobs || []).map(j => ({
@@ -268,10 +295,71 @@ const BOARDS = {
       url: j.url || j.shortlink, posted: j.published_on || j.created_at, text: '',
     }));
   },
+  async smartrecruiters(slug) {
+    const list = [];
+    for (let offset = 0; offset < 1000; offset += 100) {
+      const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${slug}/postings?country=gb&limit=100&offset=${offset}`);
+      list.push(...(d.content || []));
+      if (!d.content || d.content.length < 100) break;
+    }
+    return list.map(j => ({
+      title: j.name, location: j.location?.fullLocation || [j.location?.city, j.location?.country].filter(Boolean).join(', '),
+      url: `https://jobs.smartrecruiters.com/${slug}/${j.id}`, posted: j.releasedDate, text: '',
+      // The full advert is only fetched for jobs that pass the other checks.
+      loadText: async () => {
+        const det = await getJson(`https://api.smartrecruiters.com/v1/companies/${slug}/postings/${j.id}`);
+        return stripHtml(Object.values(det.jobAd?.sections || {}).map(x => x?.text || '').join(' '));
+      },
+    }));
+  },
+  async teamtailor(slug) {
+    const xml = await getText(`https://${slug}.teamtailor.com/jobs.rss`);
+    return xmlBlocks(xml, 'item').map(it => {
+      const loc = xmlBlocks(it, 'tt:location').map(l => [xmlTag(l, 'tt:city') || xmlTag(l, 'tt:name'), xmlTag(l, 'tt:country')].filter(Boolean).join(', '));
+      const pub = xmlTag(it, 'pubDate');
+      return {
+        title: stripHtml(xmlTag(it, 'title')), location: loc.join(' · '), url: xmlTag(it, 'link'),
+        posted: pub ? new Date(pub).toISOString() : null, text: stripHtml(xmlTag(it, 'description')),
+      };
+    });
+  },
+  async pinpoint(slug) {
+    const d = await getJson(`https://${slug}.pinpointhq.com/postings.json`);
+    return (d.data || []).map(j => ({
+      title: j.title, location: [j.location?.name, j.location?.city, j.location?.province].filter(Boolean).join(' · '),
+      url: j.url, posted: null,
+      text: stripHtml([j.description, j.key_responsibilities, j.skills_knowledge_expertise, j.benefits].filter(Boolean).join(' ')),
+      salary: j.compensation_visible && (j.compensation_currency || 'GBP') === 'GBP' && yearly(j.compensation_frequency) && j.compensation_minimum
+        ? Number(j.compensation_minimum) : null,
+    }));
+  },
+  async recruitee(slug) {
+    const d = await getJson(`https://${slug}.recruitee.com/api/offers/`);
+    return (d.offers || []).filter(j => !j.status || j.status === 'published').map(j => ({
+      title: j.title, location: [...new Set([j.location || [j.city, j.country].filter(Boolean).join(', '), ...(j.locations || []).slice(1).map(l => [l.city, l.country].filter(Boolean).join(', '))].filter(Boolean))].join(' · '),
+      url: j.careers_url, posted: j.published_at ? new Date(j.published_at.replace(' UTC', 'Z').replace(' ', 'T')).toISOString() : null,
+      text: stripHtml((j.description || '') + ' ' + (j.requirements || '')),
+      salary: j.salary?.currency === 'GBP' && yearly(j.salary?.period) && j.salary?.min ? Number(j.salary.min) : null,
+    }));
+  },
+  async personio(slug) {
+    const xml = await getText(`https://${slug}.jobs.personio.de/xml?language=en`);
+    return xmlBlocks(xml, 'position').map(p => {
+      const id = xmlTag(p, 'id');
+      const offices = [xmlTag(p, 'office'), ...xmlBlocks(p, 'additionalOffice').map(o => xmlUnwrap(o.replace(/<\/?additionalOffice[^>]*>/g, '')))];
+      return {
+        title: stripHtml(xmlTag(p, 'name')), location: offices.filter(Boolean).join(' · '),
+        url: `https://${slug}.jobs.personio.de/job/${id}`, posted: xmlTag(p, 'createdAt') || null,
+        text: stripHtml(xmlBlocks(p, 'value').map(v => xmlUnwrap(v.replace(/<\/?value[^>]*>/g, ''))).join(' ') || xmlTag(p, 'jobDescriptionCombined')),
+      };
+    });
+  },
 };
 
+export const ALL_ATS = ['greenhouse', 'ashby', 'lever', 'lever-eu', 'workable', 'smartrecruiters', 'teamtailor', 'pinpoint', 'recruitee', 'personio'];
+
 async function fetchCompanyJobs(company) {
-  const order = company.ats ? [company.ats] : ['greenhouse', 'ashby', 'lever', 'lever-eu', 'workable'];
+  const order = company.ats ? [company.ats] : ALL_ATS;
   const errors = [];
   for (const ats of order) {
     try {
@@ -330,7 +418,9 @@ async function main() {
       if (!code) { skip('not a marketing role'); continue; }
       if (!codeIsOpen(code, rules, today)) { skip(`job code ${code} not open for sponsorship`); continue; }
       const b = bars(code, rules);
-      const salary = j.salary || parseSalary(j.text);
+      let text = j.text;
+      if (!j.salary && !text && j.loadText) { try { text = await j.loadText(); } catch { text = ''; } }
+      const salary = j.salary || parseSalary(text);
       let verdict;
       if (salary == null) verdict = 'no_salary';
       else if (salary >= b.standard) verdict = 'meets';
