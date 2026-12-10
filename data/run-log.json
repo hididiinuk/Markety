@@ -1,132 +1,6 @@
 {
- "startedAt": "2026-12-10T03:00:02.150Z",
+ "startedAt": "2026-12-10T03:50:22.803Z",
  "companies": [
-  {
-   "name": "Mastercard",
-   "slug": "mastercard",
-   "sponsor": {
-    "name": "Mastercard UK Management Services LTD",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "GSK",
-   "slug": "gsk",
-   "sponsor": {
-    "name": "GSK Plc",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "LSEG",
-   "slug": "lseg",
-   "sponsor": {
-    "name": "London Stock Exchange Group plc",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "Lloyds Banking Group",
-   "slug": "lbg",
-   "sponsor": {
-    "name": "Lloyds Bank plc",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "Barclays",
-   "slug": "barclays",
-   "sponsor": {
-    "name": "Barclays Bank PLC",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "AstraZeneca",
-   "slug": "astrazeneca",
-   "sponsor": {
-    "name": "AstraZeneca UK Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "RELX",
-   "slug": "relx",
-   "sponsor": {
-    "name": "RELX (UK) Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "Diageo",
-   "slug": "diageo",
-   "sponsor": {
-    "name": "Diageo plc",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "Monzo",
-   "slug": "monzo",
-   "sponsor": {
-    "name": "Monzo Bank Ltd",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 69
-  },
-  {
-   "name": "GoCardless",
-   "slug": "gocardless",
-   "sponsor": {
-    "name": "GoCardless Limited",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 23
-  },
-  {
-   "name": "Synthesia",
-   "slug": "synthesia",
-   "sponsor": {
-    "name": "Synthesia Limited",
-    "match": "exact"
-   },
-   "ats": "ashby",
-   "jobsFound": 19
-  },
-  {
-   "name": "ElevenLabs",
-   "slug": "elevenlabs",
-   "sponsor": null,
-   "ats": "ashby",
-   "jobsFound": 87,
-   "problem": "Not found on the sponsor register (add registerName if it should be)"
-  },
   {
    "name": "Wise",
    "slug": "wise",
@@ -136,16 +10,6 @@
    },
    "ats": "greenhouse",
    "jobsFound": 18
-  },
-  {
-   "name": "Deliveroo",
-   "slug": "deliveroo",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 186
   },
   {
    "name": "Cleo",
@@ -158,24 +22,52 @@
    "jobsFound": 12
   },
   {
-   "name": "Multiverse",
-   "slug": "multiverse",
+   "name": "GoCardless",
+   "slug": "gocardless",
    "sponsor": {
-    "name": "Multiverse Group Limited",
+    "name": "GoCardless Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 23
+  },
+  {
+   "name": "Monzo",
+   "slug": "monzo",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 69
+  },
+  {
+   "name": "Synthesia",
+   "slug": "synthesia",
+   "sponsor": {
+    "name": "Synthesia Limited",
     "match": "exact"
    },
    "ats": "ashby",
-   "jobsFound": 18
+   "jobsFound": 19
   },
   {
-   "name": "Paddle",
-   "slug": "paddle",
+   "name": "Deliveroo",
+   "slug": "deliveroo",
    "sponsor": {
-    "name": "Paddle.com Market Limited",
-    "match": "partial"
+    "name": "Roofoods Ltd t/a Deliveroo",
+    "match": "exact"
    },
+   "ats": "greenhouse",
+   "jobsFound": 186
+  },
+  {
+   "name": "ElevenLabs",
+   "slug": "elevenlabs",
+   "sponsor": null,
    "ats": "ashby",
-   "jobsFound": 12
+   "jobsFound": 87,
+   "problem": "Not found on the sponsor register (add registerName if it should be)"
   },
   {
    "name": "Marshmallow",
@@ -198,6 +90,26 @@
    "jobsFound": 17
   },
   {
+   "name": "Paddle",
+   "slug": "paddle",
+   "sponsor": {
+    "name": "Paddle.com Market Limited",
+    "match": "partial"
+   },
+   "ats": "ashby",
+   "jobsFound": 12
+  },
+  {
+   "name": "Multiverse",
+   "slug": "multiverse",
+   "sponsor": {
+    "name": "Multiverse Group Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 18
+  },
+  {
    "name": "Pleo",
    "slug": "pleo",
    "sponsor": {
@@ -218,67 +130,14 @@
    "jobsFound": 89
   },
   {
-   "name": "Thought Machine",
-   "slug": "thoughtmachine",
+   "name": "Moonpig",
+   "slug": "moonpig",
    "sponsor": {
-    "name": "Thought Machine Group Limited",
+    "name": "Moonpig.com Limited",
     "match": "exact"
    },
-   "ats": "pinpoint",
-   "jobsFound": 3
-  },
-  {
-   "name": "Checkout.com",
-   "slug": "checkoutcom",
-   "sponsor": {
-    "name": "CHECKOUT LTD",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
-  },
-  {
-   "name": "Depop",
-   "slug": "depop",
-   "sponsor": {
-    "name": "Depop Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
-  },
-  {
-   "name": "Onfido",
-   "slug": "onfido",
-   "sponsor": {
-    "name": "Onfido Ltd",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
-  },
-  {
-   "name": "Unmind",
-   "slug": "unmind",
-   "sponsor": {
-    "name": "Unmind Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 5
-  },
-  {
-   "name": "Gousto",
-   "slug": "gousto",
-   "sponsor": {
-    "name": "SCA Investments t/a Gousto",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 7
+   "ats": "lever",
+   "jobsFound": 10
   },
   {
    "name": "Snyk",
@@ -291,15 +150,14 @@
    "jobsFound": 36
   },
   {
-   "name": "Bloom & Wild",
-   "slug": "bloomandwild",
+   "name": "Gousto",
+   "slug": "gousto",
    "sponsor": {
-    "name": "Bloom and Wild Limited",
+    "name": "SCA Investments t/a Gousto",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+   "ats": "smartrecruiters",
+   "jobsFound": 7
   },
   {
    "name": "@ Architect UK",
@@ -442,15 +300,14 @@
    "jobsFound": 9
   },
   {
-   "name": "Beauty Pie",
-   "slug": "beautypie",
+   "name": "ADVOCATE GROUP",
+   "slug": "advocate",
    "sponsor": {
-    "name": "Beauty Pie Ltd",
+    "name": "ADVOCATE GROUP LTD",
     "match": "exact"
    },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+   "ats": "lever",
+   "jobsFound": 2
   },
   {
    "name": "Aera Technology",
@@ -473,6 +330,16 @@
    "jobsFound": 21
   },
   {
+   "name": "Thought Machine",
+   "slug": "thoughtmachine",
+   "sponsor": {
+    "name": "Thought Machine Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
    "name": "1Password",
    "slug": "1password",
    "sponsor": {
@@ -493,16 +360,6 @@
    "jobsFound": 1
   },
   {
-   "name": "Airwallex (UK)",
-   "slug": "airwallex",
-   "sponsor": {
-    "name": "Airwallex (UK) Limited",
-    "match": "exact"
-   },
-   "ats": "ashby",
-   "jobsFound": 525
-  },
-  {
    "name": "Akur8",
    "slug": "akur8",
    "sponsor": {
@@ -513,14 +370,14 @@
    "jobsFound": 15
   },
   {
-   "name": "Alaro",
-   "slug": "alaro",
+   "name": "Unmind",
+   "slug": "unmind",
    "sponsor": {
-    "name": "Alaro Ltd",
+    "name": "Unmind Limited",
     "match": "exact"
    },
-   "ats": "ashby",
-   "jobsFound": 2
+   "ats": "pinpoint",
+   "jobsFound": 5
   },
   {
    "name": "Algo1",
@@ -533,6 +390,16 @@
    "jobsFound": 5
   },
   {
+   "name": "Alaro",
+   "slug": "alaro",
+   "sponsor": {
+    "name": "Alaro Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 2
+  },
+  {
    "name": "Allium UK Holding",
    "slug": "allium",
    "sponsor": {
@@ -543,14 +410,14 @@
    "jobsFound": 9
   },
   {
-   "name": "ADVOCATE GROUP",
-   "slug": "advocate",
+   "name": "Airwallex (UK)",
+   "slug": "airwallex",
    "sponsor": {
-    "name": "ADVOCATE GROUP LTD",
+    "name": "Airwallex (UK) Limited",
     "match": "exact"
    },
-   "ats": "lever",
-   "jobsFound": 2
+   "ats": "ashby",
+   "jobsFound": 524
   },
   {
    "name": "Alloy",
@@ -563,44 +430,14 @@
    "jobsFound": 30
   },
   {
-   "name": "AlphaSights",
-   "slug": "alphasights",
+   "name": "Infinit",
+   "slug": "infinit",
    "sponsor": {
-    "name": "AlphaSights Ltd",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 67
-  },
-  {
-   "name": "Moonpig",
-   "slug": "moonpig",
-   "sponsor": {
-    "name": "Moonpig.com Limited",
+    "name": "Alternative Loans Experience Technologies UK Limited, trading as Infinit",
     "match": "exact"
    },
    "ats": "lever",
-   "jobsFound": 10
-  },
-  {
-   "name": "Alternative Payments",
-   "slug": "alternativepayments",
-   "sponsor": {
-    "name": "Alternative Payments Ltd",
-    "match": "exact"
-   },
-   "ats": "ashby",
-   "jobsFound": 11
-  },
-  {
-   "name": "1001 AI",
-   "slug": "1001-ai",
-   "sponsor": {
-    "name": "1001 AI Limited",
-    "match": "exact"
-   },
-   "ats": "workable",
-   "jobsFound": 0
+   "jobsFound": 12
   },
   {
    "name": "AlphaSense",
@@ -613,6 +450,36 @@
    "jobsFound": 165
   },
   {
+   "name": "Alternative Payments",
+   "slug": "alternativepayments",
+   "sponsor": {
+    "name": "Alternative Payments Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 11
+  },
+  {
+   "name": "AlphaSights",
+   "slug": "alphasights",
+   "sponsor": {
+    "name": "AlphaSights Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 67
+  },
+  {
+   "name": "1001 AI",
+   "slug": "1001-ai",
+   "sponsor": {
+    "name": "1001 AI Limited",
+    "match": "exact"
+   },
+   "ats": "workable",
+   "jobsFound": 0
+  },
+  {
    "name": "spar",
    "slug": "spar",
    "sponsor": {
@@ -621,16 +488,6 @@
    },
    "ats": "workable",
    "jobsFound": 0
-  },
-  {
-   "name": "Infinit",
-   "slug": "infinit",
-   "sponsor": {
-    "name": "Alternative Loans Experience Technologies UK Limited, trading as Infinit",
-    "match": "exact"
-   },
-   "ats": "lever",
-   "jobsFound": 12
   },
   {
    "name": "2 Sisters Food Group",
@@ -643,6 +500,17 @@
    "jobsFound": 77
   },
   {
+   "name": "Depop",
+   "slug": "depop",
+   "sponsor": {
+    "name": "Depop Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
    "name": "4site consulting",
    "slug": "4siteConsulting",
    "sponsor": {
@@ -651,6 +519,38 @@
    },
    "ats": "smartrecruiters",
    "jobsFound": 3
+  },
+  {
+   "name": "Bloom & Wild",
+   "slug": "bloomandwild",
+   "sponsor": {
+    "name": "Bloom and Wild Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Onfido",
+   "slug": "onfido",
+   "sponsor": {
+    "name": "Onfido Ltd",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Adaptive Financial Consulting",
+   "slug": "adaptivefinancialconsulting",
+   "sponsor": {
+    "name": "Adaptive Financial Consulting Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 18
   },
   {
    "name": "Aplus Consulting",
@@ -673,40 +573,10 @@
    "jobsFound": 0
   },
   {
-   "name": "3 Heads Agency",
-   "slug": "3headsagency",
-   "sponsor": {
-    "name": "3 Heads Agency",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 5
-  },
-  {
-   "name": "Adaptive Financial Consulting",
-   "slug": "adaptivefinancialconsulting",
-   "sponsor": {
-    "name": "Adaptive Financial Consulting Ltd",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 18
-  },
-  {
    "name": "ACI Group",
    "slug": "ACIGroup",
    "sponsor": {
     "name": "ACI Group Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 0
-  },
-  {
-   "name": "AIM Marketing",
-   "slug": "AIMMarketing",
-   "sponsor": {
-    "name": "AIM MARKETING LTD",
     "match": "exact"
    },
    "ats": "smartrecruiters",
@@ -733,6 +603,16 @@
    "jobsFound": 31
   },
   {
+   "name": "AIM Marketing",
+   "slug": "AIMMarketing",
+   "sponsor": {
+    "name": "AIM MARKETING LTD",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 0
+  },
+  {
    "name": "Aligned",
    "slug": "aligned",
    "sponsor": {
@@ -743,30 +623,10 @@
    "jobsFound": 4
   },
   {
-   "name": "Altrix",
-   "slug": "Altrix",
+   "name": "3 Heads Agency",
+   "slug": "3headsagency",
    "sponsor": {
-    "name": "Altrix Technology Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 0
-  },
-  {
-   "name": "Akhter Group",
-   "slug": "akhter",
-   "sponsor": {
-    "name": "Akhter Group plc",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 4
-  },
-  {
-   "name": "Aldermore Group",
-   "slug": "aldermore",
-   "sponsor": {
-    "name": "Aldermore Group PLC",
+    "name": "3 Heads Agency",
     "match": "exact"
    },
    "ats": "pinpoint",
@@ -783,6 +643,17 @@
    "jobsFound": 5
   },
   {
+   "name": "Checkout.com",
+   "slug": "checkoutcom",
+   "sponsor": {
+    "name": "CHECKOUT LTD",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
    "name": "LINK",
    "slug": "link",
    "sponsor": {
@@ -793,14 +664,14 @@
    "jobsFound": 7
   },
   {
-   "name": "Amber Labs",
-   "slug": "amberlabs",
+   "name": "Altrix",
+   "slug": "Altrix",
    "sponsor": {
-    "name": "Amber Labs",
+    "name": "Altrix Technology Ltd",
     "match": "exact"
    },
-   "ats": "pinpoint",
-   "jobsFound": 5
+   "ats": "smartrecruiters",
+   "jobsFound": 0
   },
   {
    "name": "APP SAMURAI",
@@ -843,16 +714,6 @@
    "jobsFound": 4
   },
   {
-   "name": "Apolitical Group",
-   "slug": "apolitical",
-   "sponsor": {
-    "name": "Apolitical Group Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 4
-  },
-  {
    "name": "Armada",
    "slug": "armada",
    "sponsor": {
@@ -863,14 +724,25 @@
    "jobsFound": 30
   },
   {
-   "name": "Aspire Technology Solutions",
-   "slug": "AspireTechnologySolutions",
+   "name": "Beauty Pie",
+   "slug": "beautypie",
    "sponsor": {
-    "name": "Aspire technology solutions",
+    "name": "Beauty Pie Ltd",
     "match": "exact"
    },
-   "ats": "smartrecruiters",
-   "jobsFound": 0
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs; smartrecruiters: no jobs; teamtailor: HTTP 404; pinpoint: HTTP 404; recruitee: HTTP 404; personio: HTTP 404"
+  },
+  {
+   "name": "Akhter Group",
+   "slug": "akhter",
+   "sponsor": {
+    "name": "Akhter Group plc",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
   },
   {
    "name": "Atticus)",
@@ -903,14 +775,14 @@
    "jobsFound": 4
   },
   {
-   "name": "Asymptote Labs",
-   "slug": "asymptotelabs",
+   "name": "Aldermore Group",
+   "slug": "aldermore",
    "sponsor": {
-    "name": "Asymptote Labs",
+    "name": "Aldermore Group PLC",
     "match": "exact"
    },
-   "ats": "ashby",
-   "jobsFound": 4
+   "ats": "pinpoint",
+   "jobsFound": 5
   },
   {
    "name": "Atrato Group",
@@ -933,24 +805,24 @@
    "jobsFound": 16
   },
   {
-   "name": "Ashcourt Group",
-   "slug": "ashcourt",
+   "name": "Aspire Technology Solutions",
+   "slug": "AspireTechnologySolutions",
    "sponsor": {
-    "name": "Ashcourt Group Limited",
+    "name": "Aspire technology solutions",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 0
+  },
+  {
+   "name": "Amber Labs",
+   "slug": "amberlabs",
+   "sponsor": {
+    "name": "Amber Labs",
     "match": "exact"
    },
    "ats": "pinpoint",
-   "jobsFound": 3
-  },
-  {
-   "name": "Animoca Brands UK",
-   "slug": "animocabrands",
-   "sponsor": {
-    "name": "Animoca Brands UK Limited",
-    "match": "exact"
-   },
-   "ats": "lever",
-   "jobsFound": 12
+   "jobsFound": 5
   },
   {
    "name": "ADCLEAR",
@@ -963,6 +835,16 @@
    "jobsFound": 5
   },
   {
+   "name": "Asymptote Labs",
+   "slug": "asymptotelabs",
+   "sponsor": {
+    "name": "Asymptote Labs",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 4
+  },
+  {
    "name": "Beacon Platform",
    "slug": "beaconplatform",
    "sponsor": {
@@ -971,26 +853,6 @@
    },
    "ats": "greenhouse",
    "jobsFound": 0
-  },
-  {
-   "name": "Blend Media",
-   "slug": "BlendMedia",
-   "sponsor": {
-    "name": "Blend Media Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 1
-  },
-  {
-   "name": "Black Kite Studios",
-   "slug": "BlackKiteStudios",
-   "sponsor": {
-    "name": "Black Kite Studios Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 3
   },
   {
    "name": "Blockchain.com",
@@ -1003,14 +865,14 @@
    "jobsFound": 41
   },
   {
-   "name": "Basis Technologies International",
-   "slug": "basistechnologies",
+   "name": "Apolitical Group",
+   "slug": "apolitical",
    "sponsor": {
-    "name": "Basis Technologies International Ltd",
+    "name": "Apolitical Group Limited",
     "match": "exact"
    },
    "ats": "pinpoint",
-   "jobsFound": 3
+   "jobsFound": 4
   },
   {
    "name": "Boku",
@@ -1023,34 +885,24 @@
    "jobsFound": 14
   },
   {
-   "name": "Bloom Group Holding",
-   "slug": "bloom",
+   "name": "Black Kite Studios",
+   "slug": "BlackKiteStudios",
    "sponsor": {
-    "name": "Bloom Group Holding Ltd",
-    "match": "exact"
-   },
-   "ats": "lever",
-   "jobsFound": 15
-  },
-  {
-   "name": "Boost.ai",
-   "slug": "Boostai",
-   "sponsor": {
-    "name": "Boost AI LTD",
+    "name": "Black Kite Studios Ltd",
     "match": "exact"
    },
    "ats": "smartrecruiters",
-   "jobsFound": 0
+   "jobsFound": 3
   },
   {
-   "name": "Bottomline",
-   "slug": "bottomlinetechnologies",
+   "name": "Blend Media",
+   "slug": "BlendMedia",
    "sponsor": {
-    "name": "Bottomline Technologies Limited",
+    "name": "Blend Media Ltd",
     "match": "exact"
    },
-   "ats": "greenhouse",
-   "jobsFound": 37
+   "ats": "smartrecruiters",
+   "jobsFound": 1
   },
   {
    "name": "Brave",
@@ -1073,34 +925,44 @@
    "jobsFound": 2
   },
   {
-   "name": "BLUE CROSS GROUP",
-   "slug": "bluecross",
+   "name": "Ashcourt Group",
+   "slug": "ashcourt",
    "sponsor": {
-    "name": "Blue Cross",
+    "name": "Ashcourt Group Limited",
     "match": "exact"
    },
    "ats": "pinpoint",
-   "jobsFound": 6
+   "jobsFound": 3
   },
   {
-   "name": "Central technology",
-   "slug": "CentralTechnology",
+   "name": "Bottomline",
+   "slug": "bottomlinetechnologies",
    "sponsor": {
-    "name": "Central Technology Ltd",
+    "name": "Bottomline Technologies Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 37
+  },
+  {
+   "name": "Boost.ai",
+   "slug": "Boostai",
+   "sponsor": {
+    "name": "Boost AI LTD",
     "match": "exact"
    },
    "ats": "smartrecruiters",
-   "jobsFound": 1
+   "jobsFound": 0
   },
   {
-   "name": "Chief AI",
-   "slug": "chiefai",
+   "name": "Basis Technologies International",
+   "slug": "basistechnologies",
    "sponsor": {
-    "name": "Chief AI Ltd",
+    "name": "Basis Technologies International Ltd",
     "match": "exact"
    },
-   "ats": "ashby",
-   "jobsFound": 1
+   "ats": "pinpoint",
+   "jobsFound": 3
   },
   {
    "name": "CIRCLE UK GROUP",
@@ -1113,6 +975,16 @@
    "jobsFound": 2
   },
   {
+   "name": "Chief AI",
+   "slug": "chiefai",
+   "sponsor": {
+    "name": "Chief AI Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 1
+  },
+  {
    "name": "Capital.Com",
    "slug": "capital",
    "sponsor": {
@@ -1121,16 +993,6 @@
    },
    "ats": "lever",
    "jobsFound": 32
-  },
-  {
-   "name": "The One World",
-   "slug": "oneworld",
-   "sponsor": {
-    "name": "C for Consultancy T/A The One World",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 1
   },
   {
    "name": "Clay Labs UK",
@@ -1153,6 +1015,26 @@
    "jobsFound": 9
   },
   {
+   "name": "Central technology",
+   "slug": "CentralTechnology",
+   "sponsor": {
+    "name": "Central Technology Ltd",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 1
+  },
+  {
+   "name": "CleverTouchMarketing",
+   "slug": "clevertouchmarketing",
+   "sponsor": {
+    "name": "CleverTouch Marketing Limited",
+    "match": "exact"
+   },
+   "ats": "workable",
+   "jobsFound": 0
+  },
+  {
    "name": "Clearly",
    "slug": "clearly",
    "sponsor": {
@@ -1163,13 +1045,33 @@
    "jobsFound": 7
   },
   {
-   "name": "CleverTouchMarketing",
-   "slug": "clevertouchmarketing",
+   "name": "The One World",
+   "slug": "oneworld",
    "sponsor": {
-    "name": "CleverTouch Marketing Limited",
+    "name": "C for Consultancy T/A The One World",
     "match": "exact"
    },
-   "ats": "workable",
+   "ats": "pinpoint",
+   "jobsFound": 1
+  },
+  {
+   "name": "BLUE CROSS GROUP",
+   "slug": "bluecross",
+   "sponsor": {
+    "name": "Blue Cross",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 6
+  },
+  {
+   "name": "Coatsink",
+   "slug": "coatsink",
+   "sponsor": {
+    "name": "Coatsink Software Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
    "jobsFound": 0
   },
   {
@@ -1193,14 +1095,14 @@
    "jobsFound": 3
   },
   {
-   "name": "Coatsink",
-   "slug": "coatsink",
+   "name": "Clarion Events",
+   "slug": "clarionevents",
    "sponsor": {
-    "name": "Coatsink Software Ltd",
+    "name": "Clarion Events Ltd",
     "match": "exact"
    },
-   "ats": "greenhouse",
-   "jobsFound": 0
+   "ats": "pinpoint",
+   "jobsFound": 4
   },
   {
    "name": "City Football Group",
@@ -1213,14 +1115,24 @@
    "jobsFound": 11
   },
   {
-   "name": "Clarion Events",
-   "slug": "clarionevents",
+   "name": "Consumer Edge",
+   "slug": "consumeredge",
    "sponsor": {
-    "name": "Clarion Events Ltd",
+    "name": "Consumer Edge Limited",
     "match": "exact"
    },
-   "ats": "pinpoint",
-   "jobsFound": 4
+   "ats": "greenhouse",
+   "jobsFound": 6
+  },
+  {
+   "name": "Crown Agents Bank",
+   "slug": "CrownAgentsBank",
+   "sponsor": {
+    "name": "Crown Agents Bank Ltd",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 13
   },
   {
    "name": "Combine",
@@ -1243,16 +1155,6 @@
    "jobsFound": 5
   },
   {
-   "name": "Consumer Edge",
-   "slug": "consumeredge",
-   "sponsor": {
-    "name": "Consumer Edge Limited",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 6
-  },
-  {
    "name": "Companion Group",
    "slug": "companiongroup",
    "sponsor": {
@@ -1261,16 +1163,6 @@
    },
    "ats": "pinpoint",
    "jobsFound": 4
-  },
-  {
-   "name": "Crown Agents Bank",
-   "slug": "CrownAgentsBank",
-   "sponsor": {
-    "name": "Crown Agents Bank Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 13
   },
   {
    "name": "Comptoir Group",
@@ -1283,26 +1175,6 @@
    "jobsFound": 3
   },
   {
-   "name": "Control Risks Group",
-   "slug": "controlrisks",
-   "sponsor": {
-    "name": "Control Risks Group Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 5
-  },
-  {
-   "name": "CRYSTAL GROUP SERVICES",
-   "slug": "crystal",
-   "sponsor": {
-    "name": "CRYSTAL GROUP SERVICES LTD",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 4
-  },
-  {
    "name": "Cusp AI",
    "slug": "cuspai",
    "sponsor": {
@@ -1311,16 +1183,6 @@
    },
    "ats": "ashby",
    "jobsFound": 26
-  },
-  {
-   "name": "CTI Digital",
-   "slug": "ctidigital",
-   "sponsor": {
-    "name": "CTI Digital Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 2
   },
   {
    "name": "DeciBio Consulting",
@@ -1343,54 +1205,14 @@
    "jobsFound": 6
   },
   {
-   "name": "Xapien",
-   "slug": "xapien",
+   "name": "Control Risks Group",
+   "slug": "controlrisks",
    "sponsor": {
-    "name": "Digital Insight Technologies Limited trading as Xapien",
-    "match": "exact"
-   },
-   "ats": "ashby",
-   "jobsFound": 10
-  },
-  {
-   "name": "Cubitt House Group",
-   "slug": "cubitthouse",
-   "sponsor": {
-    "name": "Cubitt House Group",
+    "name": "Control Risks Group Limited",
     "match": "exact"
    },
    "ats": "pinpoint",
-   "jobsFound": 4
-  },
-  {
-   "name": "Digs",
-   "slug": "digs",
-   "sponsor": {
-    "name": "DIGS Technology Limited",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 0
-  },
-  {
-   "name": "Dmg Events (UK)",
-   "slug": "dmgevents",
-   "sponsor": {
-    "name": "Dmg Events (UK) Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 3
-  },
-  {
-   "name": "dmg::ventures",
-   "slug": "dmgventures",
-   "sponsor": {
-    "name": "DMG VENTURES LIMITED",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 0
+   "jobsFound": 5
   },
   {
    "name": "Florence",
@@ -1403,6 +1225,66 @@
    "jobsFound": 19
   },
   {
+   "name": "Xapien",
+   "slug": "xapien",
+   "sponsor": {
+    "name": "Digital Insight Technologies Limited trading as Xapien",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 10
+  },
+  {
+   "name": "Digs",
+   "slug": "digs",
+   "sponsor": {
+    "name": "DIGS Technology Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "dmg::ventures",
+   "slug": "dmgventures",
+   "sponsor": {
+    "name": "DMG VENTURES LIMITED",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "Animoca Brands UK",
+   "slug": "animocabrands",
+   "sponsor": {
+    "name": "Animoca Brands UK Limited",
+    "match": "exact"
+   },
+   "ats": "lever",
+   "jobsFound": 12
+  },
+  {
+   "name": "CRYSTAL GROUP SERVICES",
+   "slug": "crystal",
+   "sponsor": {
+    "name": "CRYSTAL GROUP SERVICES LTD",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "CTI Digital",
+   "slug": "ctidigital",
+   "sponsor": {
+    "name": "CTI Digital Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 2
+  },
+  {
    "name": "Duco",
    "slug": "duco",
    "sponsor": {
@@ -1411,16 +1293,6 @@
    },
    "ats": "greenhouse",
    "jobsFound": 11
-  },
-  {
-   "name": "e.l.f. Beauty UK",
-   "slug": "elfbeauty",
-   "sponsor": {
-    "name": "e.l.f. Beauty UK Limited",
-    "match": "exact"
-   },
-   "ats": "lever",
-   "jobsFound": 59
   },
   {
    "name": "Egress",
@@ -1443,6 +1315,16 @@
    "jobsFound": 87
   },
   {
+   "name": "Cubitt House Group",
+   "slug": "cubitthouse",
+   "sponsor": {
+    "name": "Cubitt House Group",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
    "name": "Encore",
    "slug": "encore",
    "sponsor": {
@@ -1453,14 +1335,14 @@
    "jobsFound": 3
   },
   {
-   "name": "Engine",
-   "slug": "engine",
+   "name": "e.l.f. Beauty UK",
+   "slug": "elfbeauty",
    "sponsor": {
-    "name": "Engine AI Limited",
+    "name": "e.l.f. Beauty UK Limited",
     "match": "exact"
    },
-   "ats": "greenhouse",
-   "jobsFound": 73
+   "ats": "lever",
+   "jobsFound": 59
   },
   {
    "name": "Epoch Capital",
@@ -1473,14 +1355,14 @@
    "jobsFound": 1
   },
   {
-   "name": "Dornier Group UK",
-   "slug": "dornier",
+   "name": "Engine",
+   "slug": "engine",
    "sponsor": {
-    "name": "Dornier Group UK Ltd",
+    "name": "Engine AI Limited",
     "match": "exact"
    },
-   "ats": "pinpoint",
-   "jobsFound": 2
+   "ats": "greenhouse",
+   "jobsFound": 73
   },
   {
    "name": "Ethos",
@@ -1491,6 +1373,27 @@
    },
    "ats": "greenhouse",
    "jobsFound": 2
+  },
+  {
+   "name": "LSEG",
+   "slug": "lseg",
+   "sponsor": {
+    "name": "London Stock Exchange Group plc",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "Dmg Events (UK)",
+   "slug": "dmgevents",
+   "sponsor": {
+    "name": "Dmg Events (UK) Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
   },
   {
    "name": "Farsight Consulting",
@@ -1513,14 +1416,14 @@
    "jobsFound": 8
   },
   {
-   "name": "Eurocell Group",
-   "slug": "eurocell",
+   "name": "Fortis Games",
+   "slug": "fortisgames",
    "sponsor": {
-    "name": "Eurocell Group Limited",
+    "name": "Fortis Games Limited",
     "match": "exact"
    },
-   "ats": "pinpoint",
-   "jobsFound": 3
+   "ats": "greenhouse",
+   "jobsFound": 0
   },
   {
    "name": "Foresight Group",
@@ -1533,23 +1436,13 @@
    "jobsFound": 2
   },
   {
-   "name": "Fortis Games",
-   "slug": "fortisgames",
+   "name": "Dornier Group UK",
+   "slug": "dornier",
    "sponsor": {
-    "name": "Fortis Games Limited",
+    "name": "Dornier Group UK Ltd",
     "match": "exact"
    },
-   "ats": "greenhouse",
-   "jobsFound": 0
-  },
-  {
-   "name": "Found Group",
-   "slug": "found",
-   "sponsor": {
-    "name": "Found Group Limited",
-    "match": "exact"
-   },
-   "ats": "ashby",
+   "ats": "pinpoint",
    "jobsFound": 2
   },
   {
@@ -1563,54 +1456,14 @@
    "jobsFound": 3
   },
   {
-   "name": "Flotek Group",
-   "slug": "flotek",
+   "name": "Found Group",
+   "slug": "found",
    "sponsor": {
-    "name": "Flotek Group Ltd",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 14
-  },
-  {
-   "name": "Frasers Group",
-   "slug": "FrasersGroup",
-   "sponsor": {
-    "name": "Frasers Group Plc",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 174
-  },
-  {
-   "name": "Frasers Hospitality UK",
-   "slug": "frasershospitality",
-   "sponsor": {
-    "name": "Frasers Hospitality UK Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 4
-  },
-  {
-   "name": "Davies Group",
-   "slug": "davies",
-   "sponsor": {
-    "name": "Davies Group Limited",
-    "match": "exact"
-   },
-   "ats": "pinpoint",
-   "jobsFound": 280
-  },
-  {
-   "name": "Frontera Group",
-   "slug": "frontera",
-   "sponsor": {
-    "name": "Frontera Group Ltd",
+    "name": "Found Group Limited",
     "match": "exact"
    },
    "ats": "ashby",
-   "jobsFound": 5
+   "jobsFound": 2
   },
   {
    "name": "Freshworks",
@@ -1623,6 +1476,26 @@
    "jobsFound": 9
   },
   {
+   "name": "Frontera Group",
+   "slug": "frontera",
+   "sponsor": {
+    "name": "Frontera Group Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 5
+  },
+  {
+   "name": "Eurocell Group",
+   "slug": "eurocell",
+   "sponsor": {
+    "name": "Eurocell Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
    "name": "Fruitful",
    "slug": "fruitful",
    "sponsor": {
@@ -1630,26 +1503,6 @@
     "match": "exact"
    },
    "ats": "greenhouse",
-   "jobsFound": 1
-  },
-  {
-   "name": "FRP Advisory Group",
-   "slug": "FRPAdvisory",
-   "sponsor": {
-    "name": "FRP Advisory Group PLC",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 41
-  },
-  {
-   "name": "Fusion Consulting",
-   "slug": "FusionConsulting",
-   "sponsor": {
-    "name": "Fusion Consulting Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
    "jobsFound": 1
   },
   {
@@ -1663,24 +1516,44 @@
    "jobsFound": 8
   },
   {
-   "name": "Peregrine",
-   "slug": "peregrine",
+   "name": "FRP Advisory Group",
+   "slug": "FRPAdvisory",
    "sponsor": {
-    "name": "GC Studios Limited, t/a Peregrine",
+    "name": "FRP Advisory Group PLC",
     "match": "exact"
    },
-   "ats": "greenhouse",
-   "jobsFound": 29
+   "ats": "smartrecruiters",
+   "jobsFound": 41
   },
   {
-   "name": "Gelato Group UK",
-   "slug": "gelato",
+   "name": "Flotek Group",
+   "slug": "flotek",
    "sponsor": {
-    "name": "Gelato Group UK Limited",
+    "name": "Flotek Group Ltd",
     "match": "exact"
    },
-   "ats": "ashby",
-   "jobsFound": 3
+   "ats": "pinpoint",
+   "jobsFound": 14
+  },
+  {
+   "name": "Fusion Consulting",
+   "slug": "FusionConsulting",
+   "sponsor": {
+    "name": "Fusion Consulting Ltd",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 1
+  },
+  {
+   "name": "Frasers Group",
+   "slug": "FrasersGroup",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 174
   },
   {
    "name": "Genki Group",
@@ -1693,10 +1566,70 @@
    "jobsFound": 13
   },
   {
+   "name": "Peregrine",
+   "slug": "peregrine",
+   "sponsor": {
+    "name": "GC Studios Limited, t/a Peregrine",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 29
+  },
+  {
    "name": "Genuine",
    "slug": "genuine",
    "sponsor": {
     "name": "Genuine Technologies Ltd t/a TruthEngine",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "Galaxi Consulting Group",
+   "slug": "GalaxiConsultingGroup",
+   "sponsor": {
+    "name": "Galaxi Consulting Group Ltd",
+    "match": "exact"
+   },
+   "ats": "smartrecruiters",
+   "jobsFound": 1
+  },
+  {
+   "name": "Frasers Hospitality UK",
+   "slug": "frasershospitality",
+   "sponsor": {
+    "name": "Frasers Hospitality UK Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "Gelato Group UK",
+   "slug": "gelato",
+   "sponsor": {
+    "name": "Gelato Group UK Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 3
+  },
+  {
+   "name": "Gram Games",
+   "slug": "gramgames",
+   "sponsor": {
+    "name": "Gram Games Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "Gravity",
+   "slug": "gravity",
+   "sponsor": {
+    "name": "Gravity the Studio LTD",
     "match": "exact"
    },
    "ats": "greenhouse",
@@ -1713,16 +1646,6 @@
    "jobsFound": 12
   },
   {
-   "name": "Galaxi Consulting Group",
-   "slug": "GalaxiConsultingGroup",
-   "sponsor": {
-    "name": "Galaxi Consulting Group Ltd",
-    "match": "exact"
-   },
-   "ats": "smartrecruiters",
-   "jobsFound": 1
-  },
-  {
    "name": "Grafana Labs",
    "slug": "grafanalabs",
    "sponsor": {
@@ -1731,16 +1654,6 @@
    },
    "ats": "greenhouse",
    "jobsFound": 127
-  },
-  {
-   "name": "Gram Games",
-   "slug": "gramgames",
-   "sponsor": {
-    "name": "Gram Games Limited",
-    "match": "exact"
-   },
-   "ats": "greenhouse",
-   "jobsFound": 0
   },
   {
    "name": "GREY",
@@ -1753,47 +1666,14 @@
    "jobsFound": 23
   },
   {
-   "name": "Gravity",
-   "slug": "gravity",
+   "name": "Davies Group",
+   "slug": "davies",
    "sponsor": {
-    "name": "Gravity the Studio LTD",
+    "name": "Davies Group Limited",
     "match": "exact"
    },
-   "ats": "greenhouse",
-   "jobsFound": 0
-  },
-  {
-   "name": "Adobe",
-   "slug": "adobe",
-   "sponsor": {
-    "name": "Adobe Systems Europe Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "Workday",
-   "slug": "workday",
-   "sponsor": {
-    "name": "Workday (UK) Limited",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
-  },
-  {
-   "name": "PwC",
-   "slug": "pwc",
-   "sponsor": {
-    "name": "PricewaterhouseCoopers LLP",
-    "match": "exact"
-   },
-   "ats": null,
-   "jobsFound": 0,
-   "problem": "Careers page not found: workday: No response"
+   "ats": "pinpoint",
+   "jobsFound": 280
   },
   {
    "name": "Gordon Murray Group",
@@ -1806,14 +1686,14 @@
    "jobsFound": 4
   },
   {
-   "name": "Hales Group",
-   "slug": "halesgroup",
+   "name": "HoistGroup",
+   "slug": "HoistGroup",
    "sponsor": {
-    "name": "Hales Group Limited",
+    "name": "Hoist Group Limited",
     "match": "exact"
    },
-   "ats": "pinpoint",
-   "jobsFound": 5
+   "ats": "smartrecruiters",
+   "jobsFound": 3
   },
   {
    "name": "Hammer Creative",
@@ -1826,6 +1706,36 @@
    "jobsFound": 5
   },
   {
+   "name": "Hook",
+   "slug": "hook",
+   "sponsor": {
+    "name": "HOOK TECHNOLOGY LTD",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 7
+  },
+  {
+   "name": "Hales Group",
+   "slug": "halesgroup",
+   "sponsor": {
+    "name": "Hales Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 5
+  },
+  {
+   "name": "Hops",
+   "slug": "hops",
+   "sponsor": {
+    "name": "HOPS HQ Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 4
+  },
+  {
    "name": "Harness Group UK",
    "slug": "harness",
    "sponsor": {
@@ -1834,6 +1744,16 @@
    },
    "ats": "pinpoint",
    "jobsFound": 5
+  },
+  {
+   "name": "Immersive Labs Holdings",
+   "slug": "immersivelabs",
+   "sponsor": {
+    "name": "Immersive Labs Holdings",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 6
   },
   {
    "name": "Harts Group",
@@ -1846,14 +1766,622 @@
    "jobsFound": 5
   },
   {
-   "name": "Sainsbury's",
-   "slug": "sainsburys",
+   "name": "Indigo",
+   "slug": "indigo",
    "sponsor": {
-    "name": "J Sainsbury Plc",
+    "name": "Indigo Platform Limited",
     "match": "exact"
    },
-   "ats": "oracle",
+   "ats": "greenhouse",
+   "jobsFound": 1
+  },
+  {
+   "name": "Infinite Group",
+   "slug": "infinite",
+   "sponsor": {
+    "name": "Infinite Group Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 3
+  },
+  {
+   "name": "Insight",
+   "slug": "insight",
+   "sponsor": {
+    "name": "Insight Technology Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 8
+  },
+  {
+   "name": "Ignition Group",
+   "slug": "ignition",
+   "sponsor": {
+    "name": "Ignition Group Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 4
+  },
+  {
+   "name": "Howden Group Holdings",
+   "slug": "howden",
+   "sponsor": {
+    "name": "Howden Group Holdings Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 5
+  },
+  {
+   "name": "Hypixel Studios",
+   "slug": "hypixelstudios",
+   "sponsor": {
+    "name": "Hypixel Studios Ltd",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "Isomorphic Labs",
+   "slug": "isomorphiclabs",
+   "sponsor": {
+    "name": "Isomorphic Labs Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 41
+  },
+  {
+   "name": "Impellam Group",
+   "slug": "impellam",
+   "sponsor": {
+    "name": "Impellam Group",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 5
+  },
+  {
+   "name": "January Group",
+   "slug": "january",
+   "sponsor": {
+    "name": "January Group Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 14
+  },
+  {
+   "name": "Jellyfish Group",
+   "slug": "jellyfish",
+   "sponsor": {
+    "name": "Jellyfish Group Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 5
+  },
+  {
+   "name": "INTEROP.IO UK",
+   "slug": "interopio",
+   "sponsor": {
+    "name": "INTEROP.IO UK LIMITED",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 2
+  },
+  {
+   "name": "Juno",
+   "slug": "juno",
+   "sponsor": {
+    "name": "Juno Media Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 5
+  },
+  {
+   "name": "International Crisis Group",
+   "slug": "crisis",
+   "sponsor": {
+    "name": "International Crisis Group",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 7
+  },
+  {
+   "name": "Kingston",
+   "slug": "kingston",
+   "sponsor": {
+    "name": "KINGSTON TECHNOLOGY EUROPE CO LLP",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "International Medical Group",
+   "slug": "medical",
+   "sponsor": {
+    "name": "International Medical Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 5
+  },
+  {
+   "name": "Kalibrate",
+   "slug": "kalibrate",
+   "sponsor": {
+    "name": "Kalibrate Technologies Limited",
+    "match": "exact"
+   },
+   "ats": "recruitee",
+   "jobsFound": 2
+  },
+  {
+   "name": "Latent Labs",
+   "slug": "latentlabs",
+   "sponsor": {
+    "name": "Latent Labs Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
    "jobsFound": 9
+  },
+  {
+   "name": "Interrupt Labs",
+   "slug": "interruptlabs",
+   "sponsor": {
+    "name": "Interrupt Labs Ltd",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "Latent",
+   "slug": "latent",
+   "sponsor": {
+    "name": "Latent Technology Ltd",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "Lattice",
+   "slug": "lattice",
+   "sponsor": {
+    "name": "Lattice Labs Ltd.",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 6
+  },
+  {
+   "name": "Itchen Group Holdings",
+   "slug": "itchen",
+   "sponsor": {
+    "name": "Itchen Group Holdings Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "SILHOUETTE UK",
+   "slug": "silhouette",
+   "sponsor": {
+    "name": "LIGHTSOUT MEDIA LTD T/A SILHOUETTE UK",
+    "match": "exact"
+   },
+   "ats": "lever",
+   "jobsFound": 41
+  },
+  {
+   "name": "Magic",
+   "slug": "magic",
+   "sponsor": {
+    "name": "MAGIC TECH LTD",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 0
+  },
+  {
+   "name": "JSK Consulting services",
+   "slug": "jskconsulting",
+   "sponsor": {
+    "name": "JSK Consulting services ltd",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "Lucid Games",
+   "slug": "lucidgames",
+   "sponsor": {
+    "name": "Lucid Games Ltd",
+    "match": "exact"
+   },
+   "ats": "recruitee",
+   "jobsFound": 3
+  },
+  {
+   "name": "Kobalt Music Group",
+   "slug": "kobaltmusic",
+   "sponsor": {
+    "name": "Kobalt Music Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "Impression Digital",
+   "slug": "impressiondigital",
+   "sponsor": {
+    "name": "IMPRESSION DIGITAL LIMITED",
+    "match": "exact"
+   },
+   "ats": "teamtailor",
+   "jobsFound": 17
+  },
+  {
+   "name": "Maven - Technology",
+   "slug": "maventechnology",
+   "sponsor": {
+    "name": "Maven Technology Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 1
+  },
+  {
+   "name": "Maxwell",
+   "slug": "maxwell",
+   "sponsor": {
+    "name": "MAXWELL TECH SOLUTIONS LTD",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 1
+  },
+  {
+   "name": "KUBRICK GROUP",
+   "slug": "kubrickgroup",
+   "sponsor": {
+    "name": "KUBRICK GROUP LIMITED",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "Mesh",
+   "slug": "mesh",
+   "sponsor": {
+    "name": "MESH AI LIMITED",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 23
+  },
+  {
+   "name": "Merit Group",
+   "slug": "merit",
+   "sponsor": {
+    "name": "Merit Group Plc",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 1
+  },
+  {
+   "name": "Marathon Capital",
+   "slug": "marathoncapital",
+   "sponsor": {
+    "name": "Marathon Capital Ltd",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 1
+  },
+  {
+   "name": "Linnk Group",
+   "slug": "linnk",
+   "sponsor": {
+    "name": "Linnk Group Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 4
+  },
+  {
+   "name": "Main Capital Partners UK",
+   "slug": "maincapitalpartners",
+   "sponsor": {
+    "name": "Main Capital Partners UK LTD",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "MiQ Digital",
+   "slug": "miqdigital",
+   "sponsor": {
+    "name": "MiQ Digital Limited",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 47
+  },
+  {
+   "name": "Marks and Spencer Group",
+   "slug": "marksandspencer",
+   "sponsor": {
+    "name": "Marks and Spencer Group Plc",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "Nascent Group",
+   "slug": "nascent",
+   "sponsor": {
+    "name": "Nascent Group Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 2
+  },
+  {
+   "name": "NATIONAL",
+   "slug": "national",
+   "sponsor": {
+    "name": "National Bank Financial Inc.",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 3
+  },
+  {
+   "name": "Multiverse Group",
+   "slug": "multiverse",
+   "sponsor": {
+    "name": "Multiverse Group Limited",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 18
+  },
+  {
+   "name": "NECTAR GROUP",
+   "slug": "nectar",
+   "sponsor": {
+    "name": "NECTAR GROUP LIMITED",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 17
+  },
+  {
+   "name": "Mears Group",
+   "slug": "mearsgroup",
+   "sponsor": {
+    "name": "Mears Group PLC",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "Capital on Tap",
+   "slug": "capitalontap",
+   "sponsor": {
+    "name": "New Wave Capital Ltd t/a Capital on Tap",
+    "match": "exact"
+   },
+   "ats": "greenhouse",
+   "jobsFound": 38
+  },
+  {
+   "name": "Metropolis International Group",
+   "slug": "metropolis",
+   "sponsor": {
+    "name": "Metropolis International Group Ltd",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 5
+  },
+  {
+   "name": "Nexxen Group",
+   "slug": "nexxen",
+   "sponsor": {
+    "name": "Nexxen Group Ltd",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 34
+  },
+  {
+   "name": "August",
+   "slug": "august",
+   "sponsor": {
+    "name": "NM Five Group Limited t/a August",
+    "match": "exact"
+   },
+   "ats": "ashby",
+   "jobsFound": 14
+  },
+  {
+   "name": "Mia-Platform",
+   "slug": "miaplatform",
+   "sponsor": {
+    "name": "Mia-Platform UK",
+    "match": "exact"
+   },
+   "ats": "recruitee",
+   "jobsFound": 5
+  },
+  {
+   "name": "Morson Group",
+   "slug": "morson",
+   "sponsor": {
+    "name": "Morson Group",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 5
+  },
+  {
+   "name": "Bloom Group Holding",
+   "slug": "bloom",
+   "sponsor": {
+    "name": "Bloom Group Holding Ltd",
+    "match": "exact"
+   },
+   "ats": "lever",
+   "jobsFound": 15
+  },
+  {
+   "name": "Newly Weds Foods",
+   "slug": "newlywedsfoods",
+   "sponsor": {
+    "name": "Newly Weds Foods Limited",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "NIRAS Group (UK)",
+   "slug": "niras",
+   "sponsor": {
+    "name": "NIRAS Group (UK) Ltd",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 3
+  },
+  {
+   "name": "NEXT Ventures",
+   "slug": "nextventures",
+   "sponsor": {
+    "name": "Next Ventures Limited",
+    "match": "exact"
+   },
+   "ats": "recruitee",
+   "jobsFound": 52
+  },
+  {
+   "name": "NCC Group",
+   "slug": "nccgroup",
+   "sponsor": {
+    "name": "NCC Group plc",
+    "match": "exact"
+   },
+   "ats": "pinpoint",
+   "jobsFound": 78
+  },
+  {
+   "name": "Barclays",
+   "slug": "barclays",
+   "sponsor": {
+    "name": "Barclays Bank PLC",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "Lloyds Banking Group",
+   "slug": "lbg",
+   "sponsor": {
+    "name": "Lloyds Bank plc",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "Diageo",
+   "slug": "diageo",
+   "sponsor": {
+    "name": "Diageo plc",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "GSK",
+   "slug": "gsk",
+   "sponsor": {
+    "name": "GSK Plc",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "RELX",
+   "slug": "relx",
+   "sponsor": {
+    "name": "RELX (UK) Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "Mastercard",
+   "slug": "mastercard",
+   "sponsor": {
+    "name": "Mastercard UK Management Services LTD",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "AstraZeneca",
+   "slug": "astrazeneca",
+   "sponsor": {
+    "name": "AstraZeneca UK Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "PwC",
+   "slug": "pwc",
+   "sponsor": {
+    "name": "PricewaterhouseCoopers LLP",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
   },
   {
    "name": "Salesforce",
@@ -1863,21 +2391,53 @@
     "match": "exact"
    },
    "ats": "workday",
-   "jobsFound": 34
+   "jobsFound": 22
+  },
+  {
+   "name": "Adobe",
+   "slug": "adobe",
+   "sponsor": {
+    "name": "Adobe Systems Europe Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "Workday",
+   "slug": "workday",
+   "sponsor": {
+    "name": "Workday (UK) Limited",
+    "match": "exact"
+   },
+   "ats": null,
+   "jobsFound": 0,
+   "problem": "Careers page not found: workday: Turned away (HTTP 429)"
+  },
+  {
+   "name": "Sainsbury's",
+   "slug": "sainsburys",
+   "sponsor": {
+    "name": "J Sainsbury Plc",
+    "match": "exact"
+   },
+   "ats": "oracle",
+   "jobsFound": 8
   }
  ],
  "skipped": {
-  "posted too long ago": 2034,
-  "not UK-based": 892,
-  "not a marketing role": 703,
+  "posted too long ago": 2344,
+  "not UK-based": 1167,
+  "not a marketing role": 699,
   "company not a Skilled Worker sponsor": 87,
-  "salary below threshold": 1,
-  "job code 3557 not open for sponsorship": 2
+  "salary below threshold": 6,
+  "job code 3557 not open for sponsorship": 1
  },
  "register": {
   "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
   "organisations": 142654
  },
- "finishedAt": "2026-12-10T03:00:57.518Z",
- "kept": 41
+ "finishedAt": "2026-12-10T03:53:09.785Z",
+ "kept": 31
 }

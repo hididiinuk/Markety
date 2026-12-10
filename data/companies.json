@@ -1532,6 +1532,713 @@
       "ats": "ashby",
       "registerName": "NM Five Group Limited t/a August",
       "auto": true
+    },
+    {
+      "name": "Noventiq Group",
+      "slug": "noventiq",
+      "ats": "pinpoint",
+      "registerName": "Noventiq Group Limited",
+      "auto": true
+    },
+    {
+      "name": "NTT DATA Services UK",
+      "slug": "nttdata",
+      "ats": "pinpoint",
+      "registerName": "NTT DATA Services UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Nucleus Group Services",
+      "slug": "nucleus",
+      "ats": "ashby",
+      "registerName": "Nucleus Group Services Limited",
+      "auto": true
+    },
+    {
+      "name": "Numerix",
+      "slug": "numerix",
+      "ats": "greenhouse",
+      "registerName": "Numerix Software LTD",
+      "auto": true
+    },
+    {
+      "name": "Oakley Capital",
+      "slug": "oakleycapital",
+      "ats": "greenhouse",
+      "registerName": "Oakley Capital Limited",
+      "auto": true
+    },
+    {
+      "name": "Ocado Retail",
+      "slug": "ocadoretail",
+      "ats": "teamtailor",
+      "registerName": "Ocado Retail Limited",
+      "auto": true
+    },
+    {
+      "name": "Olympia Foods",
+      "slug": "olympiafoods",
+      "ats": "greenhouse",
+      "registerName": "OLYMPIA FOODS T/A KRYSTALS",
+      "auto": true
+    },
+    {
+      "name": "OneTrust",
+      "slug": "onetrust",
+      "ats": "greenhouse",
+      "registerName": "OneTrust Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Orchestra",
+      "slug": "orchestra",
+      "ats": "greenhouse",
+      "registerName": "Orchestra Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Orpheus",
+      "slug": "Orpheus",
+      "ats": "smartrecruiters",
+      "registerName": "Orpheus Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "ORS Consulting",
+      "slug": "orsconsulting",
+      "ats": "teamtailor",
+      "registerName": "ORS Consulting (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Outform Group UK",
+      "slug": "outform",
+      "ats": "pinpoint",
+      "registerName": "Outform Group UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Palantir",
+      "slug": "Palantir",
+      "ats": "smartrecruiters",
+      "registerName": "Palantir Technologies UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Partnerize",
+      "slug": "partnerize",
+      "ats": "greenhouse",
+      "registerName": "Performance Horizon Group Limited T/A Partnerize",
+      "auto": true
+    },
+    {
+      "name": "PizzaExpress Group",
+      "slug": "pizzaexpress",
+      "ats": "pinpoint",
+      "registerName": "PizzaExpress Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Sokin",
+      "slug": "sokin",
+      "ats": "ashby",
+      "registerName": "Plata Capital Limited t/a Sokin",
+      "auto": true
+    },
+    {
+      "name": "Playtech",
+      "slug": "Playtech",
+      "ats": "smartrecruiters",
+      "registerName": "Playtech Software Limited",
+      "auto": true
+    },
+    {
+      "name": "Positive Support Group",
+      "slug": "positivesupportgroup",
+      "ats": "pinpoint",
+      "registerName": "Positive Support Group",
+      "auto": true
+    },
+    {
+      "name": "POWERX",
+      "slug": "powerx",
+      "ats": "greenhouse",
+      "registerName": "PowerX Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Praxis",
+      "slug": "praxis",
+      "ats": "greenhouse",
+      "registerName": "Praxis IT Services Limited T/A Praxis Digital",
+      "auto": true
+    },
+    {
+      "name": "Prevail",
+      "slug": "prevail",
+      "ats": "greenhouse",
+      "registerName": "Prevail Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Primary Group (UK)",
+      "slug": "primary",
+      "ats": "ashby",
+      "registerName": "Primary Group (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Priory Group",
+      "slug": "priorygroup",
+      "ats": "pinpoint",
+      "registerName": "Priory Group",
+      "auto": true
+    },
+    {
+      "name": "Propel",
+      "slug": "propel",
+      "ats": "recruitee",
+      "registerName": "Propel Tech Ltd",
+      "auto": true
+    },
+    {
+      "name": "Propeller Communications",
+      "slug": "propellercommunications",
+      "ats": "greenhouse",
+      "registerName": "PROPELLER COMMUNICATIONS LTD",
+      "auto": true
+    },
+    {
+      "name": "Protec Group",
+      "slug": "protec",
+      "ats": "pinpoint",
+      "registerName": "Protec Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Proto Labs",
+      "slug": "protolabs",
+      "ats": "lever",
+      "registerName": "Proto Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Proton",
+      "slug": "proton",
+      "ats": "greenhouse",
+      "registerName": "Proton Payments Limited",
+      "auto": true
+    },
+    {
+      "name": "Public",
+      "slug": "public",
+      "ats": "greenhouse",
+      "registerName": "Public Digital Limited",
+      "auto": true
+    },
+    {
+      "name": "Push Gaming",
+      "slug": "pushgaming",
+      "ats": "pinpoint",
+      "registerName": "Push Gaming",
+      "auto": true
+    },
+    {
+      "name": "Quant Group",
+      "slug": "quant",
+      "ats": "pinpoint",
+      "registerName": "Quant Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Qube Research & Technologies",
+      "slug": "quberesearchandtechnologies",
+      "ats": "greenhouse",
+      "registerName": "Qube Research & Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Quoreka",
+      "slug": "quoreka",
+      "ats": "pinpoint",
+      "registerName": "Quor Group Limited t/a Quoreka",
+      "auto": true
+    },
+    {
+      "name": "Raconteur",
+      "slug": "raconteur",
+      "ats": "greenhouse",
+      "registerName": "Raconteur Media Limited",
+      "auto": true
+    },
+    {
+      "name": "RAMP",
+      "slug": "ramp",
+      "ats": "greenhouse",
+      "registerName": "Ramp Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Raylo Group",
+      "slug": "raylo",
+      "ats": "pinpoint",
+      "registerName": "Raylo Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Razorblue Group",
+      "slug": "razorblue",
+      "ats": "pinpoint",
+      "registerName": "Razorblue Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Red Ventures",
+      "slug": "redventures",
+      "ats": "greenhouse",
+      "registerName": "Red Ventures Limited",
+      "auto": true
+    },
+    {
+      "name": "Reflection AI UK",
+      "slug": "reflectionai",
+      "ats": "ashby",
+      "registerName": "Reflection AI UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "REFY BEAUTY",
+      "slug": "refybeauty",
+      "ats": "pinpoint",
+      "registerName": "REFY BEAUTY LTD",
+      "auto": true
+    },
+    {
+      "name": "Reservoir Group",
+      "slug": "reservoir",
+      "ats": "ashby",
+      "registerName": "Reservoir Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Retail Marketing International",
+      "slug": "retailmarketing",
+      "ats": "pinpoint",
+      "registerName": "Retail Marketing International Ltd",
+      "auto": true
+    },
+    {
+      "name": "Revolve Group",
+      "slug": "revolve",
+      "ats": "pinpoint",
+      "registerName": "Revolve Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Rimes Technologies",
+      "slug": "rimestechnologies",
+      "ats": "greenhouse",
+      "registerName": "Rimes Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Rival Technologies",
+      "slug": "rivaltechnologies",
+      "ats": "greenhouse",
+      "registerName": "Rival Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Safetykleen Group Services",
+      "slug": "safetykleen",
+      "ats": "pinpoint",
+      "registerName": "Safetykleen Group Services Limited",
+      "auto": true
+    },
+    {
+      "name": "Saga",
+      "slug": "saga",
+      "ats": "recruitee",
+      "registerName": "Saga Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Sayari",
+      "slug": "sayari",
+      "ats": "greenhouse",
+      "registerName": "Sayari Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Scale AI",
+      "slug": "scaleai",
+      "ats": "greenhouse",
+      "registerName": "Scale AI Limited",
+      "auto": true
+    },
+    {
+      "name": "SDC Capital Partners",
+      "slug": "sdccapitalpartners",
+      "ats": "pinpoint",
+      "registerName": "SDC Capital Partners Limited",
+      "auto": true
+    },
+    {
+      "name": "Secure",
+      "slug": "secure",
+      "ats": "greenhouse",
+      "registerName": "SECURE TECHNOLOGIES LTD",
+      "auto": true
+    },
+    {
+      "name": "Securitas",
+      "slug": "Securitas",
+      "ats": "smartrecruiters",
+      "registerName": "Securitas Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Seesaw",
+      "slug": "seesaw",
+      "ats": "greenhouse",
+      "registerName": "Seesaw Media Ltd",
+      "auto": true
+    },
+    {
+      "name": "Seneca Group International UK",
+      "slug": "seneca",
+      "ats": "ashby",
+      "registerName": "Seneca Group International UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Seven Points Capital UK LLC",
+      "slug": "sevenpointscapital",
+      "ats": "pinpoint",
+      "registerName": "Seven Points Capital UK LLC",
+      "auto": true
+    },
+    {
+      "name": "Seventeen Group",
+      "slug": "seventeengroup",
+      "ats": "pinpoint",
+      "registerName": "Seventeen Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Seymour Hotels",
+      "slug": "seymourhotels",
+      "ats": "pinpoint",
+      "registerName": "Seymour Hotels Limited",
+      "auto": true
+    },
+    {
+      "name": "Shawbrook",
+      "slug": "Shawbrook",
+      "ats": "smartrecruiters",
+      "registerName": "SHAWBROOK BANK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Silent Games",
+      "slug": "SilentGames",
+      "ats": "smartrecruiters",
+      "registerName": "Silent Games Ltd",
+      "auto": true
+    },
+    {
+      "name": "Slingshot AI",
+      "slug": "slingshotai",
+      "ats": "ashby",
+      "registerName": "Slingshot AI Limited",
+      "auto": true
+    },
+    {
+      "name": "Snap Analytics",
+      "slug": "snapanalytics",
+      "ats": "pinpoint",
+      "registerName": "Snap Analytics Ltd",
+      "auto": true
+    },
+    {
+      "name": "SNOW TECHNOLOGY",
+      "slug": "snowtechnology",
+      "ats": "pinpoint",
+      "registerName": "SNOW TECHNOLOGY LTD",
+      "auto": true
+    },
+    {
+      "name": "Source Group International",
+      "slug": "source",
+      "ats": "lever",
+      "registerName": "Source Group International Limited",
+      "auto": true
+    },
+    {
+      "name": "Puro ventures",
+      "slug": "speedyfreight",
+      "ats": "pinpoint",
+      "registerName": "Speedy Freight t/a Puro ventures Ltd",
+      "auto": true
+    },
+    {
+      "name": "Splendid Hospitality Group",
+      "slug": "splendidhospitality",
+      "ats": "pinpoint",
+      "registerName": "Splendid Hospitality Group LLP",
+      "auto": true
+    },
+    {
+      "name": "SQUAD",
+      "slug": "squad",
+      "ats": "greenhouse",
+      "registerName": "Squad Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Squarepoint Capital",
+      "slug": "squarepointcapital",
+      "ats": "greenhouse",
+      "registerName": "Squarepoint Capital LLP",
+      "auto": true
+    },
+    {
+      "name": "Stability AI",
+      "slug": "stabilityai",
+      "ats": "greenhouse",
+      "registerName": "Stability AI Ltd",
+      "auto": true
+    },
+    {
+      "name": "StackOne",
+      "slug": "StackOne",
+      "ats": "smartrecruiters",
+      "registerName": "StackOne Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Stats Group",
+      "slug": "statsgroup",
+      "ats": "pinpoint",
+      "registerName": "Stats Group",
+      "auto": true
+    },
+    {
+      "name": "StepStone Group",
+      "slug": "stepstone",
+      "ats": "greenhouse",
+      "registerName": "STEPSTONE GROUP EUROPE LLP",
+      "auto": true
+    },
+    {
+      "name": "Studio PDP",
+      "slug": "studiopdp",
+      "ats": "pinpoint",
+      "registerName": "Studio PDP LLP",
+      "auto": true
+    },
+    {
+      "name": "Substantial Group",
+      "slug": "substantialgroup",
+      "ats": "pinpoint",
+      "registerName": "Substantial Group",
+      "auto": true
+    },
+    {
+      "name": "Sumer Group Holdings",
+      "slug": "sumer",
+      "ats": "pinpoint",
+      "registerName": "Sumer Group Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "SumUp",
+      "slug": "sumup",
+      "ats": "greenhouse",
+      "registerName": "SumUp Payments Limited",
+      "auto": true
+    },
+    {
+      "name": "Super Payments",
+      "slug": "superpayments",
+      "ats": "greenhouse",
+      "registerName": "Super Payments Ltd",
+      "auto": true
+    },
+    {
+      "name": "SWEET SPOT",
+      "slug": "sweetspot",
+      "ats": "ashby",
+      "registerName": "SWEET SPOT RETAIL LIMITED  T/A SWEET SPOT",
+      "auto": true
+    },
+    {
+      "name": "System1 Group",
+      "slug": "system1",
+      "ats": "lever",
+      "registerName": "System1 Group PLC",
+      "auto": true
+    },
+    {
+      "name": "Tactile Games",
+      "slug": "tactilegames",
+      "ats": "greenhouse",
+      "registerName": "Tactile Games Limited",
+      "auto": true
+    },
+    {
+      "name": "Taina",
+      "slug": "Taina",
+      "ats": "smartrecruiters",
+      "registerName": "Taina Technology",
+      "auto": true
+    },
+    {
+      "name": "TALENTIA GROUP",
+      "slug": "talentiagroup",
+      "ats": "pinpoint",
+      "registerName": "TALENTIA GROUP LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Tasman Group",
+      "slug": "tasman",
+      "ats": "ashby",
+      "registerName": "Tasman Group Limited",
+      "auto": true
+    },
+    {
+      "name": "TDR Capital",
+      "slug": "tdrcapital",
+      "ats": "pinpoint",
+      "registerName": "TDR Capital LLP",
+      "auto": true
+    },
+    {
+      "name": "TEaM Consulting",
+      "slug": "TEaMConsulting",
+      "ats": "smartrecruiters",
+      "registerName": "Team Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Team Internet Group",
+      "slug": "teaminternet",
+      "ats": "pinpoint",
+      "registerName": "Team Internet Group Plc",
+      "auto": true
+    },
+    {
+      "name": "Team One Group",
+      "slug": "teamone",
+      "ats": "pinpoint",
+      "registerName": "Team One Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "TeamTek Consulting",
+      "slug": "TeamTekConsulting",
+      "ats": "smartrecruiters",
+      "registerName": "TeamTek Consulting Limited",
+      "auto": true
+    },
+    {
+      "name": "Teamwork Commerce",
+      "slug": "teamworkcommerce",
+      "ats": "pinpoint",
+      "registerName": "Teamwork Commerce Limited",
+      "auto": true
+    },
+    {
+      "name": "Telefonica Tech",
+      "slug": "TelefonicaTech",
+      "ats": "smartrecruiters",
+      "registerName": "Telefonica Tech UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Lightdash",
+      "slug": "lightdash",
+      "ats": "ashby",
+      "registerName": "TELESCOPE TECHNOLOGY LIMITED t/a Lightdash",
+      "auto": true
+    },
+    {
+      "name": "TESTQ Technologies",
+      "slug": "TESTQTechnologies",
+      "ats": "smartrecruiters",
+      "registerName": "TESTQ TECHNOLOGIES LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Tetra Tech Group",
+      "slug": "tetratech",
+      "ats": "pinpoint",
+      "registerName": "Tetra Tech Group Limited",
+      "auto": true
+    },
+    {
+      "name": "The Breeze Group",
+      "slug": "breeze",
+      "ats": "ashby",
+      "registerName": "The Breeze Group Limited",
+      "auto": true
+    },
+    {
+      "name": "The Business of Fashion",
+      "slug": "businessoffashion",
+      "ats": "greenhouse",
+      "registerName": "The Business of Fashion Ltd",
+      "auto": true
+    },
+    {
+      "name": "THE CAVALRY GROUP",
+      "slug": "cavalry",
+      "ats": "pinpoint",
+      "registerName": "THE CAVALRY GROUP LTD",
+      "auto": true
+    },
+    {
+      "name": "The Cognition Company Group",
+      "slug": "cognition",
+      "ats": "ashby",
+      "registerName": "The Cognition Company Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "The ComplEAT Food Group",
+      "slug": "compleatfood",
+      "ats": "pinpoint",
+      "registerName": "The ComplEAT Food Group",
+      "auto": true
+    },
+    {
+      "name": "Harper Group",
+      "slug": "harpergroup",
+      "ats": "greenhouse",
+      "registerName": "The Harper Group",
+      "auto": true
+    },
+    {
+      "name": "The Housing Plus Group",
+      "slug": "housingplusgroup",
+      "ats": "pinpoint",
+      "registerName": "The Housing Plus Group Limited",
+      "auto": true
+    },
+    {
+      "name": "The Imagination Group",
+      "slug": "imagination",
+      "ats": "pinpoint",
+      "registerName": "The Imagination Group Limited",
+      "auto": true
+    },
+    {
+      "name": "The Investigo Group",
+      "slug": "investigo",
+      "ats": "pinpoint",
+      "registerName": "The Investigo Group Ltd",
+      "auto": true
     }
   ]
 }

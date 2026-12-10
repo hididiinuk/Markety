@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:00:57.518Z",
+ "generatedAt": "2026-12-10T03:53:09.785Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -51,31 +51,6 @@
     "match": "exact"
    },
    "source": "oracle",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "workday:salesforce:dG9yX0pSMzYxMDc4",
-   "title": "Digital Account Executive - SLED",
-   "company": "Salesforce",
-   "location": "New York - Remote · New Jersey - Remote",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---Remote/Digital-Account-Executive---Public-Sector_JR361078",
-   "posted": "2026-12-07T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Salesforce UK Limited",
-    "rating": "Temporary Worker (A rating), Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "workday",
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
@@ -154,31 +129,6 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
-   "id": "oracle:sainsburys:b2IvNDAwMTAxNDQ1",
-   "title": "SEO Lead - 12m FTC",
-   "company": "Sainsbury's",
-   "location": "London, London, United Kingdom",
-   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101445",
-   "posted": "2026-12-04T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "J Sainsbury Plc",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "oracle",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
    "id": "workday:salesforce:yX0pSMzY5NTgwLTE",
    "title": "Regulated Content Management Lead, Senior Director: Global Life Sciences Acceleration Hub.",
    "company": "Salesforce",
@@ -204,12 +154,12 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
-   "id": "ashby:airwallex:wNTJlOTBlOTYxNTc",
-   "title": "Financial Partnerships Operations Manager, Americas",
-   "company": "Airwallex (UK)",
-   "location": "US - San Francisco · US - New York",
-   "url": "https://jobs.ashbyhq.com/airwallex/67137690-437f-4945-8e72-052e90e96157",
-   "posted": "2026-12-03T21:24:48.572+00:00",
+   "id": "oracle:sainsburys:b2IvNDAwMTAxNDQ1",
+   "title": "SEO Lead - 12m FTC",
+   "company": "Sainsbury's",
+   "location": "London, London, United Kingdom",
+   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101445",
+   "posted": "2026-12-04T00:00:00.000Z",
    "salaryMin": null,
    "code": "2432",
    "codeName": "Marketing and commercial managers",
@@ -221,37 +171,12 @@
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Airwallex (UK) Limited",
+    "name": "J Sainsbury Plc",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:45:55.105Z"
-  },
-  {
-   "id": "greenhouse:alphasense:zLzg5NjkzNzAwMDI",
-   "title": "Strategic Account Director, Financial Services",
-   "company": "AlphaSense",
-   "location": "New York, New York, United States",
-   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8969370002",
-   "posted": "2026-12-03T13:27:56-05:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "AlphaSense Technology Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T01:57:16.089Z"
+   "source": "oracle",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "ashby:airwallex:iZDU4ZmMxNGJiMGM",
@@ -327,131 +252,6 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-02T10:26:43-05:00"
-  },
-  {
-   "id": "workday:salesforce:aW8tX0pSMzY4NDU0",
-   "title": "Product Marketing Director",
-   "company": "Salesforce",
-   "location": "California - San Francisco · New York - New York",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Marketing--Field-Service-Portfolio-_JR368454",
-   "posted": "2026-12-02T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "1132",
-   "codeName": "Marketing, sales and advertising directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 87300,
-    "newEntrant": 61100
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Salesforce UK Limited",
-    "rating": "Temporary Worker (A rating), Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "workday",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "greenhouse:grey:zLzQ3NTgzMjgwMDU",
-   "title": "Associate Creative Director, Art",
-   "company": "GREY",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/grey/jobs/4758328005",
-   "posted": "2026-12-01T12:12:13-05:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Grey Tech Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "greenhouse:grey:zLzQ3NTgzMzIwMDU",
-   "title": "Associate Creative Director, Copy",
-   "company": "GREY",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/grey/jobs/4758332005",
-   "posted": "2026-12-01T12:12:10-05:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Grey Tech Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "workday:salesforce:5hbF9KUjM2OTE0OQ",
-   "title": "Digital Partner Account Manager International",
-   "company": "Salesforce",
-   "location": "United Kingdom - London · United Kingdom",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Digital-Partner-Account-Manager-International_JR369149",
-   "posted": "2026-12-01T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Salesforce UK Limited",
-    "rating": "Temporary Worker (A rating), Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "workday",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "ashby:foresight:wNTY5MDcwZWNkZGU",
-   "title": "Founding Marketing Manager",
-   "company": "Foresight Group",
-   "location": "New York City Metro · San Francisco, California",
-   "url": "https://jobs.ashbyhq.com/Foresight/59b37cea-1a61-4e85-8813-0569070ecdde",
-   "posted": "2026-11-30T20:29:39.052+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Foresight Group LLP",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "greenhouse:acumen:MvODk2NDMwNTAwMg",
@@ -604,81 +404,6 @@
    "firstSeen": "2026-11-26T06:00:22-05:00"
   },
   {
-   "id": "greenhouse:grey:zLzQ3NTc5OTIwMDU",
-   "title": "Creative Director, Art",
-   "company": "GREY",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/grey/jobs/4757992005",
-   "posted": "2026-11-24T09:25:32-05:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Grey Tech Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "greenhouse:grey:zLzQ3NTgwMDQwMDU",
-   "title": "Creative Director, Copy",
-   "company": "GREY",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/grey/jobs/4758004005",
-   "posted": "2026-11-24T09:25:28-05:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Grey Tech Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "greenhouse:grey:zLzQ3NTU2MTIwMDU",
-   "title": "Associate Creative Director, Art",
-   "company": "GREY",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/grey/jobs/4755612005",
-   "posted": "2026-11-24T09:05:10-05:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Grey Tech Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
    "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
    "title": "Senior Marketing Manager, Retail",
    "company": "Deliveroo",
@@ -702,56 +427,6 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-11-24T07:01:01-05:00"
-  },
-  {
-   "id": "workday:salesforce:aXR5X0pSMzY0MTU2",
-   "title": "Small, Medium and Growth Business - Account Executive - New York City",
-   "company": "Salesforce",
-   "location": "New York - New York · United States of America",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Small--Medium-and-Growth-Business---Account-Executive---New-York-City_JR364156",
-   "posted": "2026-11-24T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Salesforce UK Limited",
-    "rating": "Temporary Worker (A rating), Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "workday",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "ashby:alternativepayments:MmM2MTg3MTAyOTkz",
-   "title": "Senior Product Marketing Manager",
-   "company": "Alternative Payments",
-   "location": "New York · United States",
-   "url": "https://jobs.ashbyhq.com/alternativepayments/c70f3545-ac98-4e29-8130-2c6187102993",
-   "posted": "2026-11-20T00:23:01.775+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Alternative Payments Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:57:16.089Z"
   },
   {
    "id": "smartrecruiters:FrasersGroup:AwMDE2MjMxNzUyMw",
@@ -854,31 +529,6 @@
    "firstSeen": "2026-11-17T04:42:52-05:00"
   },
   {
-   "id": "ashby:airwallex:wZGY5MmZhZTg2MmE",
-   "title": "Financial Partnerships Operations Manager, Americas",
-   "company": "Airwallex (UK)",
-   "location": "US - New York · US - San Francisco",
-   "url": "https://jobs.ashbyhq.com/airwallex/00e0dc1c-53ea-4e5b-8a8d-0df92fae862a",
-   "posted": "2026-11-13T20:51:43.530+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Airwallex (UK) Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T01:45:55.105Z"
-  },
-  {
    "id": "lever:moonpig:NGI0YzQxMDZmNjgw",
    "title": "Gift Cards Partnerships Manager",
    "company": "Moonpig",
@@ -927,6 +577,56 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "teamtailor:impressiondigital:by1zdHJhdGVnaXN0",
+   "title": "Senior SEO Strategist",
+   "company": "Impression Digital",
+   "location": "Manchester, United Kingdom",
+   "url": "https://careers.impressiondigital.com/jobs/8718614-senior-seo-strategist",
+   "posted": "2026-11-12T15:56:39.000Z",
+   "salaryMin": 37900,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "IMPRESSION DIGITAL LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-10T03:50:30.021Z"
+  },
+  {
+   "id": "teamtailor:impressiondigital:by1zdHJhdGVnaXN0",
+   "title": "Senior SEO Strategist",
+   "company": "Impression Digital",
+   "location": "London, United Kingdom",
+   "url": "https://careers.impressiondigital.com/jobs/8718606-senior-seo-strategist",
+   "posted": "2026-11-12T15:56:15.000Z",
+   "salaryMin": 37900,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "IMPRESSION DIGITAL LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-10T03:50:30.021Z"
   },
   {
    "id": "ashby:xapien:hY2I3NjI3YjUyZGE",
@@ -979,6 +679,31 @@
    "firstSeen": "2026-11-12T14:05:59.575+00:00"
   },
   {
+   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
+   "title": "Internal Communications Manager",
+   "company": "Multiverse Group",
+   "location": "London · UK",
+   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
+   "posted": "2026-11-12T14:05:59.575+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Multiverse Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-11-12T14:05:59.575+00:00"
+  },
+  {
    "id": "greenhouse:grafanalabs:cy82MjU0MjgyMDA0",
    "title": "Product Marketing Operations Manager | UK | Remote",
    "company": "Grafana Labs",
@@ -1002,6 +727,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "pinpoint:crisis:YWYxMjkzN2U3ZmFh",
+   "title": "Marketing Executive",
+   "company": "International Crisis Group",
+   "location": "Edinburgh · Edinburgh",
+   "url": "https://crisis.pinpointhq.com/en/postings/2d7886a3-f393-4aa6-b007-af12937e7faa",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "International Crisis Group",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T03:50:30.021Z"
   },
   {
    "id": "pinpoint:davies:NmMyYjRhN2M3Y2M1",
