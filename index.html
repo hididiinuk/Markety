@@ -50,8 +50,10 @@
   .subtabs { display: inline-flex; gap: 4px; padding: 4px; background: #efeee8; border-radius: 12px; margin: 8px 0 0; }
   .subtab { border: 0; background: transparent; font: inherit; font-size: 14.5px; color: var(--muted); padding: 8px 14px; border-radius: 9px; cursor: pointer; }
   .subtab:hover { color: var(--ink); }
-  .subtab[aria-selected="true"] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(20,20,10,.08); }
-  .sub-help { color: var(--muted); font-size: 14.5px; margin: 14px 0 0; max-width: 640px; }
+  .subtab[aria-selected="true"], .subtab[aria-pressed="true"] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(20,20,10,.08); }
+  .board-bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; }
+  .board-bar .result-line { margin: 0; }
+  .subtab svg { vertical-align: -2px; margin-right: 6px; }
   .filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 22px 0 20px; }
   @media (min-width: 1000px) { .search { flex: 0 1 420px; } }
   .search { flex: 1 1 220px; position: relative; }
@@ -82,6 +84,24 @@
   .pill.grad { background: var(--amber-bg); color: var(--amber); }
   .pill.new { background: var(--ink); color: #fff; }
   .pill.ask { background: var(--blue-bg); color: var(--blue); }
+  .pill.nosal { background: #f1f0ea; color: #3d424b; }
+
+  /* List view */
+  .rows { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .rows .empty { border: 0; border-radius: 0; }
+  .row { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.3fr) minmax(0, 1.5fr) 110px auto; gap: 18px; align-items: center; padding: 16px 20px; border-top: 1px solid var(--line); }
+  .row:first-child { border-top: 0; }
+  .row.head { background: #f7f6f1; font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--faint); font-weight: 650; padding-top: 12px; padding-bottom: 12px; }
+  .row:not(.head):hover { background: #fbfaf7; }
+  .row .t a { font-weight: 650; text-decoration: none; font-size: 15.5px; line-height: 1.35; }
+  .row .t a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .row .t .pill { margin-left: 6px; font-size: 12px; padding: 2px 8px; vertical-align: 1px; }
+  .row .c { font-size: 14.5px; }
+  .row .c small, .row .s small { display: block; color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .row .s { font-size: 14px; }
+  .row .s .pill { font-size: 12.5px; padding: 3px 9px; }
+  .row .d { font-size: 13.5px; color: var(--muted); }
+  .row .apply { height: 34px; padding: 0 12px; font-size: 13.5px; }
   .apply { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border-radius: 10px; background: var(--ink); color: #fff; text-decoration: none; font-size: 14.5px; font-weight: 600; }
   .apply:hover { background: #2b2f37; }
   .apply-bottom { display: none !important; }
@@ -183,6 +203,12 @@
     .job { padding: 18px; }
     .job-top { flex-direction: column; gap: 14px; }
     .job-top .apply { display: none; }
+    .row { grid-template-columns: 1fr auto; gap: 6px 14px; padding: 16px; }
+    .row.head { display: none; }
+    .row .t { grid-column: 1 / -1; }
+    .row .c, .row .s { grid-column: 1 / -1; }
+    .row .d { grid-column: 1; }
+    .row .a { grid-column: 2; grid-row: 4; }
     .apply-bottom { display: flex !important; width: 100%; justify-content: center; margin-top: 14px; }
     .search { flex-basis: 100%; }
     .check { grid-template-columns: 22px 1fr; }
@@ -209,18 +235,13 @@
 </header>
 
 <main class="wrap">
-  <!-- Jobs + Salary not listed share one view -->
+  <!-- Jobs board: one list, shown as cards or as a compact list -->
   <section id="view-board">
     <div class="hero">
       <h1 id="hero-title">UK marketing jobs that can actually sponsor your visa.</h1>
       <p class="lede" id="hero-lede">Every role here is at a licensed visa sponsor, in a job type that likely still qualifies. Where the salary is listed, we check it against the threshold for that role, so you know where you stand before you apply.</p>
     </div>
     <div id="banners"></div>
-    <div class="subtabs" role="tablist" aria-label="Job lists">
-      <button type="button" role="tab" class="subtab" data-sub="listed" aria-selected="true">Salary listed<span class="count" id="n-jobs"></span></button>
-      <button type="button" role="tab" class="subtab" data-sub="nosal" aria-selected="false">Salary not listed<span class="count" id="n-nosal"></span></button>
-    </div>
-    <p class="sub-help" id="sub-help" hidden>These roles are at licensed sponsors, in job types that qualify, but the ad doesn’t show the pay. Each one shows the minimum it would need to pay, so you know what to ask.</p>
     <div class="filters">
       <label class="search">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -236,7 +257,13 @@
       </select>
       <button class="toggle" id="grad" type="button" aria-pressed="false" title="Show roles that qualify at the lower new entrant salary rate, which covers most graduates">🎓 Graduate-friendly</button>
     </div>
-    <p class="result-line" id="result-line"></p>
+    <div class="board-bar">
+      <p class="result-line" id="result-line"></p>
+      <div class="subtabs" role="group" aria-label="Layout">
+        <button type="button" class="subtab" data-view="cards" aria-pressed="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>Cards</button>
+        <button type="button" class="subtab" data-view="list" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>List</button>
+      </div>
+    </div>
     <div class="list" id="list"></div>
     <div id="newsletter-slot"></div>
   </section>
@@ -294,7 +321,9 @@
 <script>
 (() => {
   const $ = (s) => document.querySelector(s);
-  const state = { tab: 'jobs', sub: 'listed', fresh: 0, q: '', loc: '', grad: false, data: null, rules: null, config: null, resources: null };
+  let savedView = 'cards';
+  try { savedView = localStorage.getItem('markety-view') === 'list' ? 'list' : 'cards'; } catch {}
+  const state = { tab: 'jobs', view: savedView, fresh: 0, q: '', loc: '', grad: false, data: null, rules: null, config: null, resources: null };
   const gbp = (n) => '£' + Math.round(n).toLocaleString('en-GB');
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmtDate = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -359,10 +388,10 @@
       pill = '<span class="pill grad">🎓 New entrant rate</span>';
       salaryLine = `<span class="ic">✓</span><span class="lbl">Salary</span><span class="val">Advertised from ${gbp(j.salaryMin)}. That meets the new entrant rate of ${gbp(j.bars.newEntrant)}, but not the standard ${gbp(j.bars.standard)}.<small>New entrants include most people switching from a Graduate or Student visa, and people under 26.</small></span>`;
     } else {
-      pill = `<span class="pill ask">Ask for ${gbp(j.bars.standard)}+</span>`;
+      pill = `<span class="pill nosal">Salary not listed</span><span class="chip" title="The lowest salary that would qualify for sponsorship">Needs ${gbp(j.bars.standard)}+ to qualify</span>`;
       salaryLine = `<span class="ic q">?</span><span class="lbl">Salary</span><span class="val">Not listed in the ad. To qualify it needs to pay at least ${gbp(j.bars.standard)}, or ${gbp(j.bars.newEntrant)} if you're a new entrant.</span>`;
     }
-    const salaryChip = j.salaryMin ? `<span class="chip">From ${gbp(j.salaryMin)}</span>` : '';
+    const salaryChip = j.salaryMin ? `<span class="chip">Salary from ${gbp(j.salaryMin)}</span>` : '';
     const match = j.sponsor.match === 'partial' ? ` <small>Matched by name. Check it's the same company.</small>` : '';
     return `<article class="job">
       <div class="job-top">
@@ -372,7 +401,7 @@
         </div>
         <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
-      <div class="chips">${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}${pill}${salaryChip}<span class="chip">${esc(ago(j.posted))}</span></div>
+      <div class="chips">${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}${salaryChip}${pill}<span class="chip">${esc(ago(j.posted))}</span></div>
       <details class="why">
         <summary>Why it's here</summary>
         <div class="checks">
@@ -385,30 +414,42 @@
     </article>`;
   }
 
+  function salaryCell(j) {
+    if (j.verdict === 'meets') return `<span class="pill ok">✓ Meets threshold</span><small>From ${gbp(j.salaryMin)}</small>`;
+    if (j.verdict === 'new_entrant') return `<span class="pill grad">🎓 New entrant rate</span><small>From ${gbp(j.salaryMin)}</small>`;
+    return `<span class="pill nosal">Not listed</span><small>Needs ${gbp(j.bars.standard)}+ to qualify</small>`;
+  }
+  function jobRow(j) {
+    const shortLoc = (j.location || 'UK').split(' · ')[0];
+    return `<div class="row">
+      <div class="t"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}</div>
+      <div class="c">${esc(j.company)}<small>${esc(shortLoc)}</small></div>
+      <div class="s">${salaryCell(j)}</div>
+      <div class="d">${esc((s => s ? s[0].toUpperCase() + s.slice(1) : '—')(ago(j.posted).replace('Posted ', '')))}</div>
+      <div class="a"><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener" aria-label="Apply for ${esc(j.title)} at ${esc(j.company)}">Apply<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    </div>`;
+  }
+
   function renderBoard() {
-    const jobs = (state.data.jobs || []).filter(recent).sort(byPosted);
-    const main = jobs.filter(j => j.verdict !== 'no_salary');
-    const nosal = jobs.filter(j => j.verdict === 'no_salary');
-    $('#n-jobs').textContent = main.length;
-    $('#n-nosal').textContent = nosal.length;
-    const onNoSal = state.sub === 'nosal';
-    document.querySelectorAll('.subtab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.sub === state.sub)));
-    $('#sub-help').hidden = !onNoSal;
-    $('#grad').hidden = onNoSal;
+    const pool = (state.data.jobs || []).filter(recent).sort(byPosted);
+    document.querySelectorAll('.subtab[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === state.view)));
 
     const q = state.q.trim().toLowerCase();
-    const pool = onNoSal ? nosal : main;
     buildLocationOptions(pool);
     const shown = pool.filter(j =>
       (!q || (j.title + ' ' + j.company).toLowerCase().includes(q)) &&
       locMatch(j) && freshMatch(j) &&
-      (onNoSal || !state.grad || j.verdict === 'new_entrant'));
+      (!state.grad || j.verdict === 'new_entrant'));
 
-    const filtered = q || state.loc || state.fresh || (state.grad && !onNoSal);
+    const filtered = q || state.loc || state.fresh || state.grad;
     $('#result-line').textContent = pool.length
       ? (filtered ? `Showing ${shown.length} of ${pool.length} roles` : `${pool.length} role${pool.length === 1 ? '' : 's'}`) : '';
-    $('#list').innerHTML = shown.length ? shown.map(jobCard).join('') :
-      `<div class="empty"><b>${pool.length ? 'No roles match those filters' : 'No roles right now'}</b>${pool.length ? 'Try clearing the search, or changing the location or date.' : 'New roles are added every morning. Check back tomorrow.'}</div>`;
+    const empty = `<div class="empty"><b>${pool.length ? 'No roles match those filters' : 'No roles right now'}</b>${pool.length ? 'Try clearing the search, or changing the location or date.' : 'New roles are added every morning. Check back tomorrow.'}</div>`;
+    const asList = state.view === 'list';
+    $('#list').className = asList ? 'rows' : 'list';
+    $('#list').innerHTML = !shown.length ? empty : asList
+      ? `<div class="row head" aria-hidden="true"><div>Role</div><div>Company</div><div>Salary</div><div>Posted</div><div></div></div>` + shown.map(jobRow).join('')
+      : shown.map(jobCard).join('');
   }
 
   function renderBanners() {
@@ -505,7 +546,7 @@
     let checkQuery = null;
     if (h.startsWith('check/')) { checkQuery = decodeURIComponent(h.slice(6)); h = 'check'; }
     if (h === 'newsletter') { h = 'jobs'; setTimeout(goNewsletter, 60); }
-    if (h === 'salary-not-listed') { h = 'jobs'; state.sub = 'nosal'; }
+    if (h === 'salary-not-listed') { h = 'jobs'; }
     state.tab = ['jobs', 'check', 'resources', 'about'].includes(h) ? h : 'jobs';
     document.querySelectorAll('nav.tabs a').forEach(a => {
       if (a.dataset.tab === state.tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -529,7 +570,11 @@
   $('#loc').addEventListener('change', e => { state.loc = e.target.value; renderBoard(); });
   $('#fresh').addEventListener('change', e => { state.fresh = Number(e.target.value) || 0; renderBoard(); });
   $('#grad').addEventListener('click', e => { state.grad = !state.grad; e.currentTarget.setAttribute('aria-pressed', state.grad); renderBoard(); });
-  document.querySelectorAll('.subtab').forEach(b => b.addEventListener('click', () => { state.sub = b.dataset.sub; renderBoard(); }));
+  document.querySelectorAll('.subtab[data-view]').forEach(b => b.addEventListener('click', () => {
+    state.view = b.dataset.view;
+    try { localStorage.setItem('markety-view', state.view); } catch {}
+    renderBoard();
+  }));
   window.addEventListener('hashchange', route);
 
   Promise.all(['jobs', 'rules', 'config', 'resources'].map(load)).then(([data, rules, config, resources]) => {
