@@ -85,6 +85,11 @@
   .pill.new { background: var(--ink); color: #fff; }
   .pill.ask { background: var(--blue-bg); color: var(--blue); }
   .pill.nosal { background: #f1f0ea; color: #3d424b; }
+  /* Adzuna's terms: label each Adzuna job with the word "Adzuna", linked to adzuna.co.uk, at least 116 x 23 px */
+  .adz { display: inline-flex; align-items: center; justify-content: center; min-width: 116px; min-height: 23px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--line-strong); font-size: 12.5px; color: var(--muted); text-decoration: none; white-space: nowrap; background: var(--card); box-sizing: border-box; }
+  .adz b { color: var(--ink); font-weight: 650; margin-left: 3px; }
+  .adz:hover { border-color: var(--ink); }
+  .row .c .adz { margin-top: 6px; }
 
   /* List view */
   .rows { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
@@ -377,6 +382,8 @@
   const recent = (j) => !j.posted || (Date.now() - new Date(j.posted)) <= MAX_AGE;
   const byPosted = (a, b) => (new Date(b.posted || 0) - new Date(a.posted || 0));
 
+  const adzLabel = (j) => j.via === 'adzuna'
+    ? '<a class="adz" href="https://www.adzuna.co.uk" target="_blank" rel="noopener" title="This job was found through Adzuna">Found on<b>Adzuna</b></a>' : '';
   function jobCard(j) {
     const tslNote = j.codeStatus === 'tsl' && j.tslUntil
       ? `<small>On the Temporary Shortage List: the employer must issue the sponsorship certificate by ${fmtDate(j.tslUntil)}.</small>` : '';
@@ -401,7 +408,7 @@
         </div>
         <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
-      <div class="chips">${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}${salaryChip}${pill}<span class="chip">${esc(ago(j.posted))}</span></div>
+      <div class="chips">${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}${salaryChip}${pill}<span class="chip">${esc(ago(j.posted))}</span>${adzLabel(j)}</div>
       <details class="why">
         <summary>Why it's here</summary>
         <div class="checks">
@@ -410,7 +417,7 @@
           <div class="check">${salaryLine}</div>
         </div>
       </details>
-      <a class="apply apply-bottom" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on company site<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="apply apply-bottom" href="${esc(j.url)}" target="_blank" rel="noopener">${j.via === 'adzuna' ? 'View and apply' : 'Apply on company site'}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
     </article>`;
   }
 
@@ -423,7 +430,7 @@
     const shortLoc = (j.location || 'UK').split(' · ')[0];
     return `<div class="row">
       <div class="t"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="pill new" title="Added to Markety in the last 2 days">New</span>' : ''}</div>
-      <div class="c">${esc(j.company)}<small>${esc(shortLoc)}</small></div>
+      <div class="c">${esc(j.company)}<small>${esc(shortLoc)}</small>${adzLabel(j)}</div>
       <div class="s">${salaryCell(j)}</div>
       <div class="d">${esc((s => s ? s[0].toUpperCase() + s.slice(1) : '—')(ago(j.posted).replace('Posted ', '')))}</div>
       <div class="a"><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener" aria-label="Apply for ${esc(j.title)} at ${esc(j.company)}">Apply<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>

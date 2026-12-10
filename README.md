@@ -10,6 +10,8 @@ A job only appears when it passes three checks:
 
 Jobs come straight from employers' public careers pages, and every listing links back to the original ad. Markety reads eleven hiring systems: Greenhouse, Ashby, Lever (UK and EU), Workable, SmartRecruiters, Teamtailor, Pinpoint, Recruitee, Personio, and, for big employers, Workday and Oracle.
 
+It can also take marketing jobs from Adzuna, a job-search service, once a free Adzuna key is added (see below). Adzuna jobs go through exactly the same three checks, recruitment-agency ads are left out, and each one is labelled "Found on Adzuna" as Adzuna's terms require.
+
 Every 3 hours it also works through the sponsor register looking for more companies with careers pages on those systems, starting with the kinds of company most likely to hire marketers. New finds join the board on the next run.
 
 *General information, not legal advice.*
@@ -34,3 +36,11 @@ Every 3 hours it also works through the sponsor register looking for more compan
 
 - [Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers)
 - [Immigration Rules: Appendix Skilled Occupations](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations)
+
+## Turning on Adzuna
+
+1. Sign up for a free key at https://developer.adzuna.com/signup. You get an "Application ID" and an "Application Key".
+2. In this GitHub project, go to Settings > Secrets and variables > Actions > New repository secret.
+3. Add a secret named `ADZUNA_APP_ID` with your Application ID, then another named `ADZUNA_APP_KEY` with your Application Key.
+
+The next update picks them up. Markety asks Adzuna for jobs once a day, so it stays well inside Adzuna's free limits. If Markety ever charges for anything, Adzuna's terms require a licence from them first.
