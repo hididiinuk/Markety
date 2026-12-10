@@ -1,13 +1,23 @@
 {
-  "_readme": "Markety's sponsorship rules. Edit this file on GitHub when the government changes the rules. Money is in pounds per year. status can be: eligible (open to new applicants), tsl (Temporary Shortage List: open only until tslUntil), check (not confirmed yet, so jobs are hidden), not_eligible.",
+  "_readme": "Markety's sponsorship rules. Edit this file on GitHub when the government changes the rules. Money is in pounds per year. status can be: eligible (open to new applicants), tsl (Temporary Shortage List: open only until tslUntil), check (not confirmed yet, so jobs are hidden), not_eligible. maxAgeDays: jobs posted longer ago than this are left off the board.",
   "lastChecked": "2026-12-10",
   "sources": [
-    { "name": "Immigration Rules: Appendix Skilled Occupations (GOV.UK)", "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations" },
-    { "name": "Register of licensed sponsors: workers (GOV.UK)", "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers" },
-    { "name": "Skilled Worker visa (GOV.UK)", "url": "https://www.gov.uk/skilled-worker-visa" }
+    {
+      "name": "Immigration Rules: Appendix Skilled Occupations (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations"
+    },
+    {
+      "name": "Register of licensed sponsors: workers (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
+    },
+    {
+      "name": "Skilled Worker visa (GOV.UK)",
+      "url": "https://www.gov.uk/skilled-worker-visa"
+    }
   ],
   "generalThreshold": 41700,
   "newEntrantThreshold": 33400,
+  "maxAgeDays": 30,
   "notices": [
     {
       "text": "Marketing executive, assistant and specialist roles (code 3554) are on the Temporary Shortage List. They can only be sponsored if the employer issues the certificate of sponsorship by 31 December 2026, unless the government extends the list.",
@@ -15,36 +25,153 @@
     }
   ],
   "codes": {
-    "1132": { "name": "Marketing, sales and advertising directors", "status": "eligible", "goingRate": 87300, "newEntrantRate": 61100 },
-    "1133": { "name": "Public relations and communications directors", "status": "eligible", "goingRate": 77200, "newEntrantRate": 54000 },
-    "2141": { "name": "Web design professionals", "status": "eligible", "goingRate": 43800, "newEntrantRate": 33400 },
-    "2142": { "name": "Graphic and multimedia designers", "status": "eligible", "goingRate": 33400, "newEntrantRate": 33400 },
-    "2432": { "name": "Marketing and commercial managers", "status": "eligible", "goingRate": 50100, "newEntrantRate": 35000 },
-    "2491": { "name": "Newspaper, periodical and broadcast editors", "status": "eligible", "goingRate": 39600, "newEntrantRate": 33400 },
-    "2492": { "name": "Journalists and reporters", "status": "eligible", "goingRate": 34000, "newEntrantRate": 33400 },
-    "2493": { "name": "Public relations professionals (includes social media managers)", "status": "eligible", "goingRate": 37000, "newEntrantRate": 33400 },
-    "2494": { "name": "Advertising accounts managers and creative directors", "status": "eligible", "goingRate": 46000, "newEntrantRate": 33400 },
-    "3416": { "name": "Arts officers, producers and directors", "status": "eligible", "goingRate": 38100, "newEntrantRate": 33400 },
-    "3556": { "name": "Sales accounts and business development managers (includes brand managers)", "status": "eligible", "goingRate": 55200, "newEntrantRate": 38600 },
-    "3554": { "name": "Advertising and marketing associate professionals", "status": "tsl", "tslUntil": "2026-12-31", "goingRate": 33400, "newEntrantRate": 33400 },
-    "3557": { "name": "Events managers and organisers", "status": "check", "goingRate": 33400, "newEntrantRate": 33400 },
-    "3412": { "name": "Authors, writers and translators (includes copywriters)", "status": "check", "goingRate": 36100, "newEntrantRate": 33400 }
+    "1132": {
+      "name": "Marketing, sales and advertising directors",
+      "status": "eligible",
+      "goingRate": 87300,
+      "newEntrantRate": 61100
+    },
+    "1133": {
+      "name": "Public relations and communications directors",
+      "status": "eligible",
+      "goingRate": 77200,
+      "newEntrantRate": 54000
+    },
+    "2141": {
+      "name": "Web design professionals",
+      "status": "eligible",
+      "goingRate": 43800,
+      "newEntrantRate": 33400
+    },
+    "2142": {
+      "name": "Graphic and multimedia designers",
+      "status": "eligible",
+      "goingRate": 33400,
+      "newEntrantRate": 33400
+    },
+    "2432": {
+      "name": "Marketing and commercial managers",
+      "status": "eligible",
+      "goingRate": 50100,
+      "newEntrantRate": 35000
+    },
+    "2491": {
+      "name": "Newspaper, periodical and broadcast editors",
+      "status": "eligible",
+      "goingRate": 39600,
+      "newEntrantRate": 33400
+    },
+    "2492": {
+      "name": "Journalists and reporters",
+      "status": "eligible",
+      "goingRate": 34000,
+      "newEntrantRate": 33400
+    },
+    "2493": {
+      "name": "Public relations professionals (includes social media managers)",
+      "status": "eligible",
+      "goingRate": 37000,
+      "newEntrantRate": 33400
+    },
+    "2494": {
+      "name": "Advertising accounts managers and creative directors",
+      "status": "eligible",
+      "goingRate": 46000,
+      "newEntrantRate": 33400
+    },
+    "3416": {
+      "name": "Arts officers, producers and directors",
+      "status": "eligible",
+      "goingRate": 38100,
+      "newEntrantRate": 33400
+    },
+    "3556": {
+      "name": "Sales accounts and business development managers (includes brand managers)",
+      "status": "eligible",
+      "goingRate": 55200,
+      "newEntrantRate": 38600
+    },
+    "3554": {
+      "name": "Advertising and marketing associate professionals",
+      "status": "tsl",
+      "tslUntil": "2026-12-31",
+      "goingRate": 33400,
+      "newEntrantRate": 33400
+    },
+    "3557": {
+      "name": "Events managers and organisers",
+      "status": "check",
+      "goingRate": 33400,
+      "newEntrantRate": 33400
+    },
+    "3412": {
+      "name": "Authors, writers and translators (includes copywriters)",
+      "status": "check",
+      "goingRate": 36100,
+      "newEntrantRate": 33400
+    }
   },
   "titleRules": [
-    { "_note": "Not marketing jobs: always skipped", "pattern": "\\bintern(ship)?\\b|\\bsdr\\b|\\bbdr\\b|sales development|business development rep|engineer|developer|recruiter|talent acquisition|\\bdata (director|scientist|lead|manager|analyst)|analytics engineer", "code": null },
-    { "pattern": "\\b(cmo|chief marketing|chief brand)\\b|vp,? (of )?(marketing|brand|growth)|vice president.*(marketing|brand|growth)|(marketing|brand|growth|content) director|director,? (of )?(marketing|brand|growth|content|product marketing|demand)", "code": "1132" },
-    { "pattern": "(communications|comms|pr|public relations) director|director,? (of )?(communications|comms|public relations|pr)\\b|chief communications", "code": "1133" },
-    { "pattern": "creative director|account director|advertising account", "code": "2494" },
-    { "pattern": "\\bevents?\\b", "code": "3557" },
-    { "pattern": "brand manager", "code": "3556" },
-    { "pattern": "web designer|website designer", "code": "2141" },
-    { "pattern": "graphic designer|visual designer|motion designer|multimedia designer|brand designer|marketing designer", "code": "2142" },
-    { "pattern": "copywriter|content writer|\\bwriter\\b", "code": "3412" },
-    { "pattern": "\\beditor\\b", "code": "2491" },
-    { "pattern": "journalist|reporter", "code": "2492" },
-    { "pattern": "(social media|community|communications|comms|\\bpr\\b|public relations|press|media relations|influencer).*(manager|lead|head)|head of (communications|comms|pr|social)", "code": "2493" },
-    { "pattern": "(marketing|growth|content|brand|demand|lifecycle|crm|email|performance|digital|seo|ppc|paid|acquisition|partnership|product marketing|campaign|go-to-market|gtm).*(manager|lead|head|strategist)|head of (marketing|growth|content|brand|demand)", "code": "2432" },
-    { "pattern": "(public relations|\\bpr\\b|communications|comms|press|media relations).*(executive|officer|specialist|assistant|coordinator|associate)", "code": "2493" },
-    { "pattern": "(marketing|growth|content|social|seo|ppc|paid|crm|email|digital|brand|campaign|performance|influencer|acquisition|lifecycle|partnership|market research).*(executive|assistant|coordinator|specialist|associate|officer|analyst|generalist)|marketer\\b", "code": "3554" }
+    {
+      "_note": "Not marketing jobs: always skipped",
+      "pattern": "\\bintern(ship)?\\b|\\bsdr\\b|\\bbdr\\b|sales development|business development rep|engineer|developer|recruiter|talent acquisition|\\bdata (director|scientist|lead|manager|analyst)|analytics engineer",
+      "code": null
+    },
+    {
+      "pattern": "\\b(cmo|chief marketing|chief brand)\\b|vp,? (of )?(marketing|brand|growth)|vice president.*(marketing|brand|growth)|(marketing|brand|growth|content) director|director,? (of )?(marketing|brand|growth|content|product marketing|demand)",
+      "code": "1132"
+    },
+    {
+      "pattern": "(communications|comms|pr|public relations) director|director,? (of )?(communications|comms|public relations|pr)\\b|chief communications",
+      "code": "1133"
+    },
+    {
+      "pattern": "creative director|account director|advertising account",
+      "code": "2494"
+    },
+    {
+      "pattern": "\\bevents?\\b",
+      "code": "3557"
+    },
+    {
+      "pattern": "brand manager",
+      "code": "3556"
+    },
+    {
+      "pattern": "web designer|website designer",
+      "code": "2141"
+    },
+    {
+      "pattern": "graphic designer|visual designer|motion designer|multimedia designer|brand designer|marketing designer",
+      "code": "2142"
+    },
+    {
+      "pattern": "copywriter|content writer|\\bwriter\\b",
+      "code": "3412"
+    },
+    {
+      "pattern": "\\beditor\\b",
+      "code": "2491"
+    },
+    {
+      "pattern": "journalist|reporter",
+      "code": "2492"
+    },
+    {
+      "pattern": "(social media|community|communications|comms|\\bpr\\b|public relations|press|media relations|influencer).*(manager|lead|head)|head of (communications|comms|pr|social)",
+      "code": "2493"
+    },
+    {
+      "pattern": "(marketing|growth|content|brand|demand|lifecycle|crm|email|performance|digital|seo|ppc|paid|acquisition|partnership|product marketing|campaign|go-to-market|gtm).*(manager|lead|head|strategist)|head of (marketing|growth|content|brand|demand)",
+      "code": "2432"
+    },
+    {
+      "pattern": "(public relations|\\bpr\\b|communications|comms|press|media relations).*(executive|officer|specialist|assistant|coordinator|associate)",
+      "code": "2493"
+    },
+    {
+      "pattern": "(marketing|growth|content|social|seo|ppc|paid|crm|email|digital|brand|campaign|performance|influencer|acquisition|lifecycle|partnership|market research).*(executive|assistant|coordinator|specialist|associate|officer|analyst|generalist)|marketer\\b",
+      "code": "3554"
+    }
   ]
 }
