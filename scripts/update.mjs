@@ -72,7 +72,15 @@ export function parseSalary(text = '') {
 }
 
 const UK_RE = /(united kingdom|\buk\b|\bgb\b|great britain|england|scotland|wales|northern ireland|london|manchester|birmingham|edinburgh|glasgow|bristol|leeds|cardiff|belfast|cambridge|oxford|brighton|liverpool|newcastle|nottingham|sheffield|reading|milton keynes|bath|york\b|leicester|southampton|aberdeen|dundee|exeter|norwich|guildford|cheltenham)/i;
-export function isUk(location = '') { return UK_RE.test(location); }
+// Places abroad that share a name with a UK town (New York, Cambridge MA, London Ontario...).
+const NOT_UK_RE = /(united states|\busa\b|\bu\.s\.a?\b|canada(?!\s+(square|water|place))|ontario|australia|new zealand|,\s*(ma|nh|ct|al|ky|oh|nj|ny|pa|va|nc|tx|ca|on)\b)/i;
+// Each place in a listing is checked on its own, so "New York · United States" no longer counts as UK.
+export function isUk(location = '') {
+  return String(location).split(/\s*(?:·|;|\|)\s*/).some(part => {
+    const p = part.replace(/new york|new england|new jersey/gi, ' ');
+    return (UK_RE.test(p) || /\bgbr\b/i.test(p)) && !NOT_UK_RE.test(part);
+  });
+}
 
 export function classifyTitle(title, rules) {
   for (const r of rules.titleRules) {
@@ -287,20 +295,31 @@ export function parseOracleUrl(url) {
   return { origin: u.origin, site: m ? m[1] : 'CX' };
 }
 
-async function postJson(url, body) {
-  for (let i = 0; i < 3; i++) {
+// Big-company systems slow down busy callers, so these requests are paced and patient.
+const BIG_PAUSE_MS = 600;
+async function bigRequest(url, opts = {}) {
+  let last = '';
+  for (let i = 0; i < 5; i++) {
+    await sleep(BIG_PAUSE_MS);
     const ctrl = new AbortController();
-    const t = setTimeout(() => ctrl.abort(), 20000);
+    const t = setTimeout(() => ctrl.abort(), 25000);
     try {
-      const res = await fetch(url, { method: 'POST', headers: { 'User-Agent': UA, Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify(body), signal: ctrl.signal });
+      const res = await fetch(url, { ...opts, headers: { 'User-Agent': UA, Accept: 'application/json', 'Accept-Language': 'en-GB,en;q=0.9', ...(opts.headers || {}) }, signal: ctrl.signal });
       if (res.ok) return await res.json();
-      if (!(res.status === 429 || res.status >= 500)) throw new Error(`HTTP ${res.status}`);
-    } catch (e) { if (i === 2 || !/HTTP (429|5)|abort/i.test(e.message || 'abort')) throw e; }
-    finally { clearTimeout(t); }
-    await sleep(3000 * (i + 1));
+      last = `HTTP ${res.status}`;
+      if (!(res.status === 429 || res.status >= 500)) throw new Error(last);
+      const wait = Number(res.headers.get('retry-after')) * 1000 || 10000 * (i + 1);
+      await sleep(Math.min(wait, 60000));
+    } catch (e) {
+      if (/^HTTP 4/.test(e.message) && !/429/.test(e.message)) throw e;
+      last = last || e.message;
+      await sleep(5000 * (i + 1));
+    } finally { clearTimeout(t); }
   }
-  throw new Error('No response');
+  throw new Error(`No response after 5 tries (${last || 'timeout'})`);
 }
+const postJson = (url, body) => bigRequest(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+const getBigJson = (url) => bigRequest(url);
 
 export const BOARDS = {
   async greenhouse(slug) {
@@ -415,7 +434,7 @@ export const BOARDS = {
       // Skip opening adverts that are clearly abroad; "2 Locations" etc. are checked on the advert itself.
       if (j.locationsText && !/locations?$/i.test(j.locationsText) && !isUk(j.locationsText)) continue;
       try {
-        const info = (await getJson(base + p)).jobPostingInfo || {};
+        const info = (await getBigJson(base + p)).jobPostingInfo || {};
         jobs.push({
           title: info.title || j.title,
           location: [info.location, ...(info.additionalLocations || []), info.country?.descriptor].filter(Boolean).join(' · '),
@@ -424,7 +443,6 @@ export const BOARDS = {
           text: stripHtml(info.jobDescription || ''),
         });
       } catch { /* advert closed between search and fetch */ }
-      await sleep(150);
     }
     return jobs;
   },
@@ -434,7 +452,7 @@ export const BOARDS = {
     const found = new Map();
     for (const word of SEARCH_WORDS) {
       for (let offset = 0; offset < 100; offset += 25) {
-        const d = await getJson(`${api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations`
+        const d = await getBigJson(`${api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations`
           + `&finder=findReqs;siteNumber=${site},keyword=%22${encodeURIComponent(word)}%22,limit=25,offset=${offset},sortBy=POSTING_DATES_DESC`);
         const list = d.items?.[0]?.requisitionList || [];
         for (const j of list) {
@@ -448,7 +466,7 @@ export const BOARDS = {
     for (const [id, j] of found) {
       let text = stripHtml([j.ShortDescriptionStr, j.ExternalResponsibilitiesStr, j.ExternalQualificationsStr].filter(Boolean).join(' '));
       try {
-        const it = (await getJson(`${api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${id}%22,siteNumber=${site}`)).items?.[0] || {};
+        const it = (await getBigJson(`${api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${id}%22,siteNumber=${site}`)).items?.[0] || {};
         text = stripHtml([it.ExternalDescriptionStr, it.ExternalResponsibilitiesStr, it.ExternalQualificationsStr].filter(Boolean).join(' ')) || text;
       } catch {}
       jobs.push({
@@ -456,7 +474,6 @@ export const BOARDS = {
         url: `${origin}/hcmUI/CandidateExperience/en/sites/${site}/job/${id}`, posted: j.PostedDate ? new Date(j.PostedDate + 'T00:00:00Z').toISOString() : null,
         text,
       });
-      await sleep(150);
     }
     return jobs;
   },
@@ -550,8 +567,14 @@ async function main() {
       last.firstSeen = previous.get(last.id) || (firstRun ? (last.posted || nowIso) : nowIso);
     }
   };
+  // Big employers (Workday/Oracle) go one at a time in their own lane; everyone else 8 at a time.
+  const isBig = (c) => c.ats === 'workday' || c.ats === 'oracle';
+  const small = companies.filter(c => !isBig(c)), bigOnes = companies.filter(isBig);
   let ci = 0;
-  await Promise.all(Array.from({ length: 8 }, async () => { while (ci < companies.length) await processCompany(companies[ci++]); }));
+  await Promise.all([
+    ...Array.from({ length: 8 }, async () => { while (ci < small.length) await processCompany(small[ci++]); }),
+    (async () => { for (const c of bigOnes) await processCompany(c); })(),
+  ]);
 
   out.sort((a, b) => (new Date(b.posted || 0) - new Date(a.posted || 0)) || (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)));
   log.finishedAt = new Date().toISOString();
