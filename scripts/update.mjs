@@ -269,8 +269,10 @@ const yearly = (freq = '') => /year|annual|annum/i.test(freq);
 
 // Big-company systems (Workday, Oracle) hold thousands of jobs, so Markety searches them by keyword
 // and only opens adverts whose title looks like marketing.
-const SEARCH_WORDS = ['marketing', 'brand', 'communications', 'content', 'social media', 'PR', 'public relations', 'campaign',
-  'growth', 'events', 'copywriter', 'designer', 'editor', 'SEO', 'CRM', 'digital', 'creative', 'media'];
+const SEARCH_WORDS = ['marketing', 'brand', 'communications', 'content', 'social media', 'PR', 'campaign', 'events', 'copywriter', 'SEO'];
+// Time limits so a slow or unwilling careers site can never hold up the whole update.
+const BIG_COMPANY_MS = 90 * 1000;     // per employer
+const BIG_LANE_MS = 7 * 60 * 1000;    // all big employers together, per run
 const LOOKS_MARKETING = /market|brand|communica|comms|content|social|\bpr\b|public relations|press|campaign|growth|event|copy|writer|design|editor|seo|ppc|crm|digital|media|creative|journalis|influencer|partnership|acquisition|lifecycle|advertis|insight/i;
 
 // "Posted 3 Days Ago" -> an ISO date (Workday's job lists only give text like this).
@@ -296,10 +298,12 @@ export function parseOracleUrl(url) {
 }
 
 // Big-company systems slow down busy callers, so these requests are paced and patient.
-const BIG_PAUSE_MS = 600;
+const BIG_PAUSE_MS = 500;
+let bigDeadline = Infinity; // set per employer
 async function bigRequest(url, opts = {}) {
   let last = '';
-  for (let i = 0; i < 5; i++) {
+  for (let i = 0; i < 2; i++) {
+    if (Date.now() > bigDeadline) throw new Error('Out of time for this employer');
     await sleep(BIG_PAUSE_MS);
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 25000);
@@ -308,15 +312,15 @@ async function bigRequest(url, opts = {}) {
       if (res.ok) return await res.json();
       last = `HTTP ${res.status}`;
       if (!(res.status === 429 || res.status >= 500)) throw new Error(last);
-      const wait = Number(res.headers.get('retry-after')) * 1000 || 10000 * (i + 1);
-      await sleep(Math.min(wait, 60000));
+      const wait = Number(res.headers.get('retry-after')) * 1000 || 5000;
+      if (i === 0) await sleep(Math.min(wait, 15000));
     } catch (e) {
       if (/^HTTP 4/.test(e.message) && !/429/.test(e.message)) throw e;
       last = last || e.message;
-      await sleep(5000 * (i + 1));
+      if (i === 0) await sleep(3000);
     } finally { clearTimeout(t); }
   }
-  throw new Error(`No response after 5 tries (${last || 'timeout'})`);
+  throw new Error(`Turned away (${last || 'timeout'})`);
 }
 const postJson = (url, body) => bigRequest(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
 const getBigJson = (url) => bigRequest(url);
@@ -422,7 +426,8 @@ export const BOARDS = {
     const base = `${origin}/wday/cxs/${tenant}/${site}`;
     const found = new Map();
     for (const word of SEARCH_WORDS) {
-      for (let offset = 0; offset < 100; offset += 20) {
+      if (Date.now() > bigDeadline) break;
+      for (let offset = 0; offset < 40; offset += 20) {
         const d = await postJson(`${base}/jobs`, { appliedFacets: {}, limit: 20, offset, searchText: word });
         const list = d.jobPostings || [];
         for (const j of list) if (j.externalPath && LOOKS_MARKETING.test(j.title || '')) found.set(j.externalPath, j);
@@ -431,6 +436,7 @@ export const BOARDS = {
     }
     const jobs = [];
     for (const [p, j] of found) {
+      if (Date.now() > bigDeadline) break;
       // Skip opening adverts that are clearly abroad; "2 Locations" etc. are checked on the advert itself.
       if (j.locationsText && !/locations?$/i.test(j.locationsText) && !isUk(j.locationsText)) continue;
       try {
@@ -451,7 +457,8 @@ export const BOARDS = {
     const api = `${origin}/hcmRestApi/resources/latest`;
     const found = new Map();
     for (const word of SEARCH_WORDS) {
-      for (let offset = 0; offset < 100; offset += 25) {
+      if (Date.now() > bigDeadline) break;
+      for (let offset = 0; offset < 50; offset += 25) {
         const d = await getBigJson(`${api}/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations`
           + `&finder=findReqs;siteNumber=${site},keyword=%22${encodeURIComponent(word)}%22,limit=25,offset=${offset},sortBy=POSTING_DATES_DESC`);
         const list = d.items?.[0]?.requisitionList || [];
@@ -464,6 +471,7 @@ export const BOARDS = {
     }
     const jobs = [];
     for (const [id, j] of found) {
+      if (Date.now() > bigDeadline) break;
       let text = stripHtml([j.ShortDescriptionStr, j.ExternalResponsibilitiesStr, j.ExternalQualificationsStr].filter(Boolean).join(' '));
       try {
         const it = (await getBigJson(`${api}/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${id}%22,siteNumber=${site}`)).items?.[0] || {};
@@ -573,7 +581,18 @@ async function main() {
   let ci = 0;
   await Promise.all([
     ...Array.from({ length: 8 }, async () => { while (ci < small.length) await processCompany(small[ci++]); }),
-    (async () => { for (const c of bigOnes) await processCompany(c); })(),
+    (async () => {
+      const laneEnd = Date.now() + BIG_LANE_MS;
+      for (const c of bigOnes) {
+        if (Date.now() > laneEnd) { log.companies.push({ name: c.name, slug: c.slug, ats: c.ats, jobsFound: 0, problem: 'Skipped this run: big-employer time limit reached' }); continue; }
+        bigDeadline = Math.min(Date.now() + BIG_COMPANY_MS, laneEnd);
+        const t0 = Date.now();
+        await processCompany(c);
+        const e = [...log.companies].reverse().find(x => x.slug === c.slug);
+        console.log(`${c.name} (${c.ats}): ${e?.jobsFound ?? 0} jobs in ${Math.round((Date.now() - t0) / 1000)}s${e?.problem ? ' - ' + e.problem : ''}`);
+      }
+      bigDeadline = Infinity;
+    })(),
   ]);
 
   out.sort((a, b) => (new Date(b.posted || 0) - new Date(a.posted || 0)) || (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)));
