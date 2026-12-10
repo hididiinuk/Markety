@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-10T01:33:57.836Z",
+ "generatedAt": "2026-12-10T01:38:43.729Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "greenhouse:acumen:MvODk2NDMwNTAwMg",
+   "title": "Development & Partnerships Associate, Europe (UK)",
+   "company": "Acumen",
+   "location": "London ",
+   "url": "https://job-boards.greenhouse.io/acumen/jobs/8964305002",
+   "posted": "2026-11-27T14:00:53-05:00",
+   "salaryMin": 46000,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "ACER ACCOUNTANCY SERVICES LIMITED trading as Acumen+",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T01:38:41.708Z"
+  },
   {
    "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
    "title": "Internal Communications Manager",

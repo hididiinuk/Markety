@@ -188,6 +188,62 @@
       "ats": "greenhouse",
       "registerName": "Acumen Inc",
       "auto": true
+    },
+    {
+      "name": "Adthena",
+      "slug": "adthena",
+      "ats": "ashby",
+      "registerName": "Adthena Ltd",
+      "auto": true
+    },
+    {
+      "name": "ADVOCATE GROUP",
+      "slug": "advocate",
+      "ats": "lever",
+      "registerName": "ADVOCATE GROUP LTD",
+      "auto": true
+    },
+    {
+      "name": "Aera Technology",
+      "slug": "aeratechnology",
+      "ats": "lever",
+      "registerName": "Aera Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "AGICAP UK",
+      "slug": "agicap",
+      "ats": "lever",
+      "registerName": "AGICAP UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "1Password",
+      "slug": "1password",
+      "ats": "ashby",
+      "registerName": "AgileBits UK Ltd trading as 1Password",
+      "auto": true
+    },
+    {
+      "name": "AirOps UK",
+      "slug": "airops",
+      "ats": "ashby",
+      "registerName": "AirOps UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Airwallex (UK)",
+      "slug": "airwallex",
+      "ats": "ashby",
+      "registerName": "Airwallex (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Akur8",
+      "slug": "akur8",
+      "ats": "ashby",
+      "registerName": "Akur8 Ltd",
+      "auto": true
     }
   ]
 }
