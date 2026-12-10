@@ -8,7 +8,9 @@ A job only appears when it passes three checks:
 2. **The job type still qualifies.** The likely occupation code is estimated from the job title and checked against the current rules.
 3. **The salary is high enough.** It must meet the threshold for that code. Roles that only meet the lower new entrant rate are tagged 🎓. Roles with no salary listed are shown separately.
 
-Jobs come straight from employers' public careers pages, and every listing links back to the original ad.
+Jobs come straight from employers' public careers pages, and every listing links back to the original ad. Markety reads nine hiring systems: Greenhouse, Ashby, Lever (UK and EU), Workable, SmartRecruiters, Teamtailor, Pinpoint, Recruitee and Personio.
+
+Every 3 hours it also works through the sponsor register looking for more companies with careers pages on those systems, starting with the kinds of company most likely to hire marketers. New finds join the board on the next run.
 
 *General information, not legal advice.*
 
@@ -24,6 +26,7 @@ Jobs come straight from employers' public careers pages, and every listing links
 | `data/jobs.json` | Today's jobs (written automatically, don't edit) |
 | `data/run-log.json` | What the last update found and any problems (written automatically) |
 | `scripts/update.mjs` | The daily robot |
+| `scripts/discover.mjs` | Finds more sponsor companies to check |
 | `.github/workflows/update.yml` | Runs the robot every morning |
 
 ## Sources
