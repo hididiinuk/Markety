@@ -135,7 +135,11 @@
   .soon-card { background: var(--card); border: 1px dashed var(--line-strong); border-radius: var(--radius); padding: 18px; }
   .soon-card b { display: block; font-size: 16px; margin-bottom: 4px; }
   .soon-card span { color: var(--muted); font-size: 14.5px; }
-  .about { max-width: 640px; }
+  .about { max-width: 680px; }
+  .about-grid { display: grid; grid-template-columns: minmax(0, 680px) minmax(0, 1fr); gap: 64px; align-items: start; }
+  .about-photo { margin: 8px 0 0; position: sticky; top: 96px; }
+  .about-photo img { width: 100%; max-width: 380px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; display: block; }
+  @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 24px; } .about-photo { position: static; order: -1; } .about-photo img { max-width: 220px; } }
   .about p { font-size: 17px; line-height: 1.7; margin: 0 0 18px; }
   .about .aphorism { font-size: 21px; font-weight: 650; letter-spacing: -0.01em; color: var(--ink); margin: 6px 0 22px; }
   .about a { text-underline-offset: 3px; }
@@ -221,6 +225,8 @@
   </section>
 
   <section id="view-about" class="page" hidden>
+    <div class="about-grid">
+    <div>
     <h1>Why I built Markety</h1>
     <div class="prose about">
       <p>If we haven't met, I'm Didi, a marketer and an immigrant building a life in the UK. I arrived in the summer of 2024 to study for a master's in Digital Marketing at the University of Salford. After that I switched to a Graduate visa and spent nine months job hunting before landing my first UK role, in London.</p>
@@ -233,6 +239,10 @@
       <p>I'm working on more free tools to help marketers grow their careers. If you'd like to test them, have ideas or want to collaborate, <a href="https://www.linkedin.com/in/idongesitinuk/" target="_blank" rel="noopener">message me on LinkedIn</a> (and follow along while you're there).</p>
       <p>I hope Markety saves you some of the hours it cost me. Most of all, I hope it helps you land the role you've been working towards and build the life that made you pack everything into three suitcases and move to a whole different country.</p>
       <p class="signoff"><span class="closing">Wishing you all the best in your search,</span><br>Didi</p>
+    </div>
+    </div>
+    <figure class="about-photo" id="about-photo" hidden><img id="about-img" alt="Didi, the creator of Markety"></figure>
+    </div>
     </div>
   </section>
 
@@ -420,6 +430,7 @@
   Promise.all(['jobs', 'rules', 'config', 'resources'].map(load)).then(([data, rules, config, resources]) => {
     Object.assign(state, { data, rules, config, resources });
     if (config.siteName) $('#site-name').textContent = config.siteName;
+    if (config.photo) { $('#about-img').src = config.photo; $('#about-photo').hidden = false; }
     renderBanners(); renderNewsletter(); renderResources(); route();
   }).catch(() => {
     $('#list').innerHTML = '<div class="empty"><b>Couldn’t load jobs</b>Please refresh the page in a moment.</div>';
