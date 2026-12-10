@@ -199,7 +199,7 @@
   <div class="wrap">
     <a class="brand" href="#jobs"><span class="brand-dot"></span><span id="site-name">Markety</span></a>
     <nav class="tabs" aria-label="Sections">
-      <a href="#jobs" data-tab="jobs">Jobs<span class="count" id="n-all"></span></a>
+      <a href="#jobs" data-tab="jobs">Jobs</a>
       <a href="#check" data-tab="check">Check a company</a>
       <a href="#resources" data-tab="resources">Resources</a>
       <a href="#about" data-tab="about">About</a>
@@ -382,7 +382,6 @@
     const jobs = state.data.jobs || [];
     const main = jobs.filter(j => j.verdict !== 'no_salary');
     const nosal = jobs.filter(j => j.verdict === 'no_salary');
-    $('#n-all').textContent = jobs.length;
     $('#n-jobs').textContent = main.length;
     $('#n-nosal').textContent = nosal.length;
     const onNoSal = state.sub === 'nosal';
