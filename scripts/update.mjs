@@ -214,9 +214,13 @@ async function writeCheckerFiles(csv, url) {
 // ---------- careers pages ----------
 
 const getJson = async (url) => {
-  const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.json();
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 15000);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: ctrl.signal });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json();
+  } finally { clearTimeout(t); }
 };
 
 const BOARDS = {
@@ -291,7 +295,7 @@ async function main() {
   const nowIso = new Date().toISOString();
   const today = new Date();
 
-  for (const company of companies) {
+  const processCompany = async (company) => {
     const entry = { name: company.name, slug: company.slug };
     const sponsor = findSponsor(company, register);
     entry.sponsor = sponsor ? { name: sponsor.name, match: sponsor.match } : null;
@@ -299,11 +303,11 @@ async function main() {
     entry.ats = ats; entry.jobsFound = jobs.length;
     if (errors && !ats) entry.problem = 'Careers page not found: ' + errors.join('; ');
     log.companies.push(entry);
-    if (!ats) continue;
+    if (!ats) return;
     if (!sponsor || ![...sponsor.routes].some(r => /skilled worker/i.test(r))) {
       entry.problem = sponsor ? 'On the register, but not for Skilled Worker' : 'Not found on the sponsor register (add registerName if it should be)';
       jobs.forEach(() => skip('company not a Skilled Worker sponsor'));
-      continue;
+      return;
     }
     for (const j of jobs) {
       if (!j.title || !j.url) { skip('missing title or link'); continue; }
@@ -330,7 +334,9 @@ async function main() {
       const last = out[out.length - 1];
       last.firstSeen = previous.get(last.id) || (firstRun ? (last.posted || nowIso) : nowIso);
     }
-  }
+  };
+  let ci = 0;
+  await Promise.all(Array.from({ length: 8 }, async () => { while (ci < companies.length) await processCompany(companies[ci++]); }));
 
   out.sort((a, b) => (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)) || (new Date(b.posted || 0) - new Date(a.posted || 0)));
   log.finishedAt = new Date().toISOString();

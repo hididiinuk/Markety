@@ -1,0 +1,178 @@
+// Markety discovery robot.
+// Works through every Skilled Worker sponsor on the Home Office register, in batches,
+// and checks whether the company has a public careers page on a common hiring system.
+// A company is only added when the careers page clearly belongs to that sponsor.
+// New finds are added to data/companies.json (marked "auto": true).
+
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import { parseCsv, normName } from './update.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const REGISTER_PAGE = 'https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers';
+const UA = 'MarketyBot/1.0 (free UK sponsorship job board; links back to original ads)';
+const BATCH = Number(process.env.DISCOVERY_BATCH || 1500);
+const CONCURRENCY = 16;
+
+// Sponsors very unlikely to advertise marketing roles go to the back of the queue.
+const LOW_PRIORITY = /\b(care|carers|nursing|homecare|healthcare|dental|surgery|pharmacy|medical practice|gp|restaurant|takeaway|kebab|pizza|curry|nhs|trust|church|mosque|temple|gurdwara|school|academy|nursery|farm|farms|construction|builders|plumbing|mechanics|garage|cleaning|security services|transport|haulage|taxi|barber|salon)\b/;
+
+// Stricter than normName: only legal suffixes are removed, so "UK Wise Group" stays different from "Wise".
+export function strictNorm(s = '') {
+  return String(s).toLowerCase().replace(/&/g, ' and ').replace(/\.com\b/g, '').replace(/['\u2019`.]/g, '')
+    .replace(/[^a-z0-9 ]+/g, ' ').replace(/\b(limited|ltd|plc|llp|lp|inc|incorporated|llc|the|co)\b/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const splitTA = (n) => n.split(/\bt\/a\b|\btrading as\b/i).map(x => x.trim()).filter(Boolean);
+
+export function slugCandidates(orgName) {
+  const out = new Set();
+  for (const p of splitTA(orgName).reverse()) {           // trading name first
+    for (const words of [strictNorm(p).split(' '), normName(p).split(' ')].map(w => w.filter(Boolean))) {
+      if (!words.length) continue;
+      const joined = words.join('');
+      if (joined.length >= 3) out.add(joined);
+      if (words.length > 1) out.add(words.join('-'));
+    }
+    const first = normName(p).split(' ')[0];
+    if (first && first.length >= 4) out.add(first);
+  }
+  return [...out].slice(0, 5);
+}
+
+const SAFE_EXTRA = new Set(['bank', 'technology', 'technologies', 'tech', 'platform', 'payments', 'ai', 'labs', 'digital', 'software',
+  'systems', 'solutions', 'global', 'europe', 'operations', 'ventures', 'health', 'learning', 'finance', 'financial', 'media', 'studio',
+  'studios', 'and', 'hq', 'app', 'io']);
+
+// Does the company name shown on a careers page belong to this register entry?
+export function namesMatch(boardName, orgName) {
+  const b = strictNorm(boardName);
+  if (!b) return false;
+  const candidates = splitTA(orgName).map(strictNorm);
+  for (const o of candidates) {
+    if (!o) continue;
+    if (o === b || o.replace(/ /g, '') === b.replace(/ /g, '')) return true;
+    const [short, long] = o.length < b.length ? [o, b] : [b, o];
+    if (short.length >= 3 && long.startsWith(short + ' ') && long.slice(short.length + 1).split(' ').every(w => SAFE_EXTRA.has(w))) return true;
+  }
+  return false;
+}
+
+async function getJson(url) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 10000);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: ctrl.signal });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch { return null; } finally { clearTimeout(t); }
+}
+
+// Each check returns { ats, slug, boardName, jobs } or null.
+const CHECKS = [
+  async (slug, org) => {
+    const d = await getJson(`https://boards-api.greenhouse.io/v1/boards/${slug}`);
+    if (!d || !d.name || !namesMatch(d.name, org)) return null;
+    return { ats: 'greenhouse', slug, boardName: d.name };
+  },
+  async (slug, org) => {
+    const d = await getJson(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+    if (!d || !d.name || !namesMatch(d.name, org)) return null;
+    return { ats: 'workable', slug, boardName: d.name };
+  },
+  // Ashby and Lever don't return a company name, so only accept an exact full-name slug with live jobs.
+  async (slug, org, exact) => {
+    if (!exact) return null;
+    const d = await getJson(`https://api.ashbyhq.com/posting-api/job-board/${slug}`);
+    if (!d || !Array.isArray(d.jobs) || !d.jobs.length) return null;
+    return { ats: 'ashby', slug, boardName: null };
+  },
+  async (slug, org, exact) => {
+    if (!exact) return null;
+    const d = await getJson(`https://api.lever.co/v0/postings/${slug}?mode=json&limit=1`);
+    if (!Array.isArray(d) || !d.length) return null;
+    return { ats: 'lever', slug, boardName: null };
+  },
+];
+
+async function checkOrg(org) {
+  const cands = slugCandidates(org);
+  const fulls = new Set(splitTA(org).flatMap(p => [normName(p), strictNorm(p)]).map(x => x.replace(/ /g, '')));
+  for (const slug of cands) {
+    const exact = fulls.has(slug) && slug.length >= 5;
+    for (const check of CHECKS) {
+      const hit = await check(slug, org, exact);
+      if (hit) return hit;
+    }
+  }
+  return null;
+}
+
+async function pool(items, n, fn) {
+  const results = [];
+  let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => {
+    while (i < items.length) { const idx = i++; results[idx] = await fn(items[idx]); }
+  }));
+  return results;
+}
+
+function displayName(org, boardName) {
+  if (boardName) return boardName.trim();
+  const ta = org.split(/\bt\/a\b|\btrading as\b/i);
+  const base = (ta.length > 1 ? ta[ta.length - 1] : org).trim();
+  return base.replace(/\b(limited|ltd\.?|plc|llp)\s*$/i, '').trim();
+}
+
+async function main() {
+  const page = await (await fetch(REGISTER_PAGE, { headers: { 'User-Agent': UA } })).text();
+  const link = page.match(/https:\/\/assets\.publishing\.service\.gov\.uk\/[^"']+\.csv/);
+  if (!link) throw new Error('Register CSV link not found');
+  const rows = parseCsv(await (await fetch(link[0], { headers: { 'User-Agent': UA } })).text());
+  const header = rows[0].map(h => h.trim().toLowerCase());
+  const iName = header.findIndex(h => h.startsWith('organisation'));
+  const iRoute = header.findIndex(h => h === 'route');
+  const sponsors = new Set();
+  for (const r of rows.slice(1)) if (/skilled worker/i.test(r[iRoute] || '') && (r[iName] || '').trim()) sponsors.add(r[iName].trim());
+  const all = [...sponsors].sort((a, b) => {
+    const la = LOW_PRIORITY.test(a.toLowerCase()), lb = LOW_PRIORITY.test(b.toLowerCase());
+    return (la - lb) || a.localeCompare(b);
+  });
+
+  const statePath = path.join(DATA, 'discovery-state.json');
+  let state = { cursor: 0, rounds: 0, checked: 0, found: 0 };
+  try { state = { ...state, ...JSON.parse(await readFile(statePath, 'utf8')) }; } catch {}
+
+  const companiesPath = path.join(DATA, 'companies.json');
+  const file = JSON.parse(await readFile(companiesPath, 'utf8'));
+  const known = new Set(file.companies.map(c => `${c.ats || ''}:${c.slug}`));
+  const knownReg = new Set(file.companies.map(c => normName(c.registerName || '')).filter(Boolean));
+
+  if (state.cursor >= all.length) { state.cursor = 0; state.rounds++; }
+  const batch = all.slice(state.cursor, state.cursor + BATCH).filter(o => !knownReg.has(normName(o)));
+  const hits = await pool(batch, CONCURRENCY, async (org) => ({ org, hit: await checkOrg(org) }));
+
+  let added = 0;
+  for (const { org, hit } of hits) {
+    if (!hit) continue;
+    const key = `${hit.ats}:${hit.slug}`;
+    if (known.has(key)) continue;
+    known.add(key);
+    file.companies.push({ name: displayName(org, hit.boardName), slug: hit.slug, ats: hit.ats, registerName: org, auto: true });
+    added++;
+  }
+
+  state.cursor += BATCH;
+  state.checked += batch.length;
+  state.found += added;
+  state.total = all.length;
+  state.lastRun = new Date().toISOString();
+  await writeFile(companiesPath, JSON.stringify(file, null, 2));
+  await writeFile(statePath, JSON.stringify(state, null, 1));
+  console.log(`Checked ${batch.length} sponsors (${state.cursor}/${all.length}); added ${added} companies.`);
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch(e => { console.error(e); process.exit(1); });
+}
