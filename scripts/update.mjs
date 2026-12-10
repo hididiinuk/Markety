@@ -324,6 +324,7 @@ async function main() {
     }
     for (const j of jobs) {
       if (!j.title || !j.url) { skip('missing title or link'); continue; }
+      if (j.posted && Date.now() - new Date(j.posted).getTime() > (rules.maxAgeDays || 30) * 864e5) { skip('posted too long ago'); continue; }
       if (!isUk(j.location)) { skip('not UK-based'); continue; }
       const code = classifyTitle(j.title, rules);
       if (!code) { skip('not a marketing role'); continue; }
@@ -351,7 +352,7 @@ async function main() {
   let ci = 0;
   await Promise.all(Array.from({ length: 8 }, async () => { while (ci < companies.length) await processCompany(companies[ci++]); }));
 
-  out.sort((a, b) => (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)) || (new Date(b.posted || 0) - new Date(a.posted || 0)));
+  out.sort((a, b) => (new Date(b.posted || 0) - new Date(a.posted || 0)) || (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)));
   log.finishedAt = new Date().toISOString();
   log.kept = out.length;
   await writeFile(path.join(DATA, 'jobs.json'), JSON.stringify({ generatedAt: log.finishedAt, rulesChecked: rules.lastChecked, demo: false, jobs: out }, null, 1));
