@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markety: UK marketing jobs that can sponsor your visa</title>
+<meta name="description" content="A free board of UK marketing jobs at licensed visa sponsors, in job types that still qualify, with every listed salary checked against the Skilled Worker threshold.">
+<style>
+  :root {
+    --bg: #fafaf7; --card: #ffffff; --ink: #16181d; --muted: #5f6673; --faint: #8a909b;
+    --line: #e7e6e0; --line-strong: #d6d4cc;
+    --green: #1d6b47; --green-bg: #e9f4ee; --amber: #8a5a00; --amber-bg: #fcf1dc;
+    --blue: #24508f; --blue-bg: #eaf0fa; --radius: 14px;
+    --font: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.55; }
+  a { color: inherit; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header.top { border-bottom: 1px solid var(--line); background: rgba(250,250,247,.92); backdrop-filter: blur(8px); position: sticky; top: 0; z-index: 10; }
+  header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+  .brand { font-weight: 750; font-size: 20px; letter-spacing: -0.02em; text-decoration: none; display: flex; align-items: center; gap: 8px; }
+  .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); display: inline-block; }
+  nav.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+  nav.tabs::-webkit-scrollbar { display: none; }
+  nav.tabs a { text-decoration: none; color: var(--muted); font-size: 14.5px; padding: 8px 12px; border-radius: 999px; white-space: nowrap; }
+  nav.tabs a:hover { color: var(--ink); background: #efeee8; }
+  nav.tabs a[aria-current="page"] { color: var(--ink); background: #e9e8e1; font-weight: 600; }
+  header.top .wrap { position: relative; }
+  nav.tabs { margin-left: auto; }
+  .nav-cta { flex: none; text-decoration: none; font-size: 14.5px; padding: 8px 14px; border-radius: 999px; color: #fff; background: var(--ink); font-weight: 600; white-space: nowrap; }
+  .nav-cta:hover { background: #2b2f37; }
+  .count { color: var(--faint); font-weight: 500; margin-left: 4px; }
+
+  /* Hero */
+  .hero { padding: 56px 0 28px; }
+  .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 16px; font-weight: 750; max-width: 680px; }
+  .hero p.lede { font-size: 18px; color: var(--muted); margin: 0 0 18px; max-width: 640px; }
+  .meta { font-size: 13.5px; color: var(--faint); display: flex; gap: 14px; flex-wrap: wrap; }
+
+  .banner { border-radius: var(--radius); padding: 14px 18px; font-size: 14.5px; margin: 0 0 14px; display: flex; gap: 12px; align-items: flex-start; }
+  .banner.notice { background: var(--amber-bg); color: #5c3d00; }
+  .banner.demo { background: var(--blue-bg); color: #1c3d6e; }
+  .banner b { font-weight: 650; }
+
+  /* Filters */
+  .subtabs { display: inline-flex; gap: 4px; padding: 4px; background: #efeee8; border-radius: 12px; margin: 8px 0 0; }
+  .subtab { border: 0; background: transparent; font: inherit; font-size: 14.5px; color: var(--muted); padding: 8px 14px; border-radius: 9px; cursor: pointer; }
+  .subtab:hover { color: var(--ink); }
+  .subtab[aria-selected="true"] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(20,20,10,.08); }
+  .sub-help { color: var(--muted); font-size: 14.5px; margin: 14px 0 0; max-width: 640px; }
+  .filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 22px 0 20px; }
+  .search { flex: 1 1 220px; position: relative; }
+  .search input { width: 100%; height: 46px; border: 1px solid var(--line-strong); border-radius: 12px; padding: 0 14px 0 40px; font: inherit; font-size: 15px; background: var(--card); outline: none; }
+  .search input:focus, select:focus { border-color: var(--ink); }
+  .search svg { position: absolute; left: 14px; top: 15px; color: var(--faint); }
+  select { height: 46px; border: 1px solid var(--line-strong); border-radius: 12px; padding: 0 36px 0 14px; font: inherit; font-size: 15px; background: var(--card); appearance: none; -webkit-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235f6673' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center; cursor: pointer; }
+  .toggle { white-space: nowrap; height: 46px; display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--card); font: inherit; font-size: 15px; cursor: pointer; color: var(--ink); }
+  .toggle[aria-pressed="true"] { background: var(--amber-bg); border-color: #e6c88f; color: #5c3d00; font-weight: 600; }
+  .result-line { font-size: 14px; color: var(--muted); margin: 0 0 12px; }
+
+  /* Job cards */
+  .list { display: flex; flex-direction: column; gap: 12px; }
+  .job { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 18px; transition: border-color .15s, box-shadow .15s; }
+  .job:hover { border-color: var(--line-strong); box-shadow: 0 2px 10px rgba(20,20,10,.04); }
+  .job-top { display: flex; gap: 18px; justify-content: space-between; align-items: flex-start; }
+  .job h3 { margin: 0 0 4px; font-size: 18px; line-height: 1.3; letter-spacing: -0.01em; font-weight: 650; }
+  .job h3 a { text-decoration: none; }
+  .job h3 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .job .sub { color: var(--muted); font-size: 15px; }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; align-items: center; }
+  .chip { font-size: 13px; padding: 4px 10px; border-radius: 999px; background: #f1f0ea; color: #3d424b; white-space: nowrap; }
+  .pill { font-size: 13px; padding: 4px 10px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+  .pill.ok { background: var(--green-bg); color: var(--green); }
+  .pill.grad { background: var(--amber-bg); color: var(--amber); }
+  .pill.new { background: var(--ink); color: #fff; }
+  .pill.ask { background: var(--blue-bg); color: var(--blue); }
+  .apply { flex: none; display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border-radius: 10px; background: var(--ink); color: #fff; text-decoration: none; font-size: 14.5px; font-weight: 600; }
+  .apply:hover { background: #2b2f37; }
+  .apply-bottom { display: none !important; }
+  details.why { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.why summary { cursor: pointer; font-size: 14px; color: var(--muted); list-style: none; display: inline-flex; align-items: center; gap: 6px; user-select: none; }
+  details.why summary::-webkit-details-marker { display: none; }
+  details.why summary::before { content: ""; width: 7px; height: 7px; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: rotate(-45deg); transition: transform .15s; margin-right: 2px; }
+  details.why[open] summary::before { transform: rotate(45deg); }
+  details.why summary:hover { color: var(--ink); }
+  .checks { display: grid; gap: 10px; margin-top: 12px; }
+  .check { display: grid; grid-template-columns: 22px 92px 1fr; gap: 6px; font-size: 14.5px; align-items: start; }
+  .check .ic { color: var(--green); font-weight: 700; }
+  .check .ic.q { color: var(--blue); }
+  .check .lbl { color: var(--faint); }
+  .check small { display: block; color: var(--faint); font-size: 13px; }
+
+  .empty { text-align: center; padding: 56px 20px; color: var(--muted); background: var(--card); border: 1px dashed var(--line-strong); border-radius: var(--radius); }
+  .empty b { color: var(--ink); display: block; font-size: 17px; margin-bottom: 6px; }
+
+  /* Newsletter */
+  .newsletter { margin: 40px 0 0; background: var(--ink); color: #f3f3ef; border-radius: 18px; padding: 32px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; }
+  .newsletter h2 { margin: 0 0 10px; font-size: 24px; letter-spacing: -0.02em; }
+  .newsletter p { margin: 0; color: #c9cac4; font-size: 15px; }
+  .nl-soon { background: rgba(255,255,255,.08); border: 1px dashed rgba(255,255,255,.25); border-radius: 12px; padding: 20px; }
+  .nl-soon b { display: block; color: #fff; font-size: 16px; margin-bottom: 4px; }
+  .nl-soon span { color: #c9cac4; font-size: 14.5px; }
+  .newsletter iframe { width: 100%; height: 150px; border: 0; border-radius: 12px; background: #fff; }
+
+  /* Pages */
+  .page { padding: 48px 0 8px; }
+  .page h1 { font-size: clamp(28px, 4.5vw, 38px); letter-spacing: -0.03em; margin: 0 0 12px; line-height: 1.15; }
+  .page > p.lede { color: var(--muted); font-size: 17.5px; margin: 0 0 32px; max-width: 640px; }
+  .section { margin: 0 0 36px; }
+  .section h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); margin: 0 0 14px; font-weight: 650; }
+  .res { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+  .res a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; text-decoration: none; transition: border-color .15s; }
+  .res a:hover { border-color: var(--line-strong); }
+  .res b { display: block; font-size: 16px; margin-bottom: 4px; }
+  .res span { color: var(--muted); font-size: 14.5px; }
+  .steps { display: grid; gap: 12px; counter-reset: s; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px 20px 64px; position: relative; }
+  .step::before { counter-increment: s; content: counter(s); position: absolute; left: 22px; top: 20px; width: 28px; height: 28px; border-radius: 50%; background: var(--green-bg); color: var(--green); font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+  .step h3 { margin: 0 0 4px; font-size: 17px; }
+  .step p { margin: 0; color: var(--muted); font-size: 15px; }
+  .prose p, .prose li { color: #343841; font-size: 15.5px; }
+  .prose ul { padding-left: 20px; }
+
+  .soon { margin: 44px 0 0; }
+  .soon h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); margin: 0 0 14px; font-weight: 650; }
+  .soon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .soon-card { background: var(--card); border: 1px dashed var(--line-strong); border-radius: var(--radius); padding: 18px; }
+  .soon-card b { display: block; font-size: 16px; margin-bottom: 4px; }
+  .soon-card span { color: var(--muted); font-size: 14.5px; }
+  .about { max-width: 640px; }
+  .about p { font-size: 17px; line-height: 1.7; margin: 0 0 18px; }
+  .about .aphorism { font-size: 21px; font-weight: 650; letter-spacing: -0.01em; color: var(--ink); margin: 6px 0 22px; }
+  .about a { text-underline-offset: 3px; }
+  .about .signoff { margin-top: 28px; font-weight: 600; }
+  .about .signoff .closing { font-weight: 400; }
+  footer { margin-top: 64px; border-top: 1px solid var(--line); padding: 28px 0 48px; color: var(--faint); font-size: 13.5px; }
+  footer p { margin: 0 0 6px; max-width: 680px; }
+  footer .fine { font-size: 12px; line-height: 1.5; }
+  footer .credit { margin-top: 16px; color: var(--muted); }
+  footer .credit a { color: var(--ink); font-weight: 600; text-underline-offset: 3px; }
+  [hidden] { display: none !important; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 0 18px; }
+    header.top .wrap { height: auto; padding-top: 12px; padding-bottom: 10px; flex-direction: column; align-items: flex-start; gap: 8px; }
+    nav.tabs { width: 100%; margin-left: -12px; }
+    .nav-cta { position: absolute; right: 18px; top: 10px; padding: 7px 13px; font-size: 14px; }
+    .hero { padding: 36px 0 20px; }
+    .job { padding: 18px; }
+    .job-top { flex-direction: column; gap: 14px; }
+    .job-top .apply { display: none; }
+    .apply-bottom { display: flex !important; width: 100%; justify-content: center; margin-top: 14px; }
+    .search { flex-basis: 100%; }
+    .check { grid-template-columns: 22px 1fr; }
+    .check .lbl { grid-column: 2; margin-bottom: -6px; }
+    .check .val { grid-column: 2; }
+    .newsletter { grid-template-columns: 1fr; padding: 24px; }
+    select { flex: 1 1 40%; min-width: 0; }
+    .toggle { flex: 1 1 100%; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#jobs"><span class="brand-dot"></span><span id="site-name">Markety</span></a>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#jobs" data-tab="jobs">Jobs<span class="count" id="n-all"></span></a>
+      <a href="#resources" data-tab="resources">Resources</a>
+      <a href="#about" data-tab="about">About</a>
+    </nav>
+    <a href="#newsletter" class="nav-cta" id="nav-newsletter">Newsletter</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- Jobs + Salary not listed share one view -->
+  <section id="view-board">
+    <div class="hero">
+      <h1 id="hero-title">UK marketing jobs that can actually sponsor your visa.</h1>
+      <p class="lede" id="hero-lede">Every role here is at a licensed visa sponsor, in a job type that likely still qualifies. Where the salary is listed, we check it against the threshold for that role, so you know where you stand before you apply.</p>
+    </div>
+    <div id="banners"></div>
+    <div class="subtabs" role="tablist" aria-label="Job lists">
+      <button type="button" role="tab" class="subtab" data-sub="listed" aria-selected="true">Salary listed<span class="count" id="n-jobs"></span></button>
+      <button type="button" role="tab" class="subtab" data-sub="nosal" aria-selected="false">Salary not listed<span class="count" id="n-nosal"></span></button>
+    </div>
+    <p class="sub-help" id="sub-help" hidden>These roles are at licensed sponsors, in job types that qualify, but the ad doesn’t show the pay. Each one shows the minimum it would need to pay, so you know what to ask.</p>
+    <div class="filters">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search role or company" autocomplete="off" aria-label="Search role or company">
+      </label>
+<select id="loc" aria-label="Location"><option value="">All of the UK</option></select>
+      <select id="fresh" aria-label="Date posted">
+        <option value="">Posted any time</option>
+        <option value="1">Last 24 hours</option>
+        <option value="3">Last 3 days</option>
+        <option value="7">Last 7 days</option>
+        <option value="30">Last 30 days</option>
+      </select>
+      <button class="toggle" id="grad" type="button" aria-pressed="false" title="Show roles that qualify at the lower new entrant salary rate, which covers most graduates">🎓 Graduate-friendly</button>
+    </div>
+    <p class="result-line" id="result-line"></p>
+    <div class="list" id="list"></div>
+    <div id="newsletter-slot"></div>
+  </section>
+
+  <section id="view-resources" class="page" hidden>
+    <h1>Resources</h1>
+    <p class="lede">Free tools, courses and communities to help you understand the rules and level up into a sponsorable role.</p>
+    <div id="resources"></div>
+  </section>
+
+  <section id="view-about" class="page" hidden>
+    <h1>Why I built Markety</h1>
+    <div class="prose about">
+      <p>If we haven't met, I'm Didi, a marketer and an immigrant building a life in the UK. I arrived in the summer of 2024 to study for a master's in Digital Marketing at the University of Salford. After that I switched to a Graduate visa and spent nine months job hunting before landing my first UK role, in London.</p>
+      <p>Less than a year later, on a Tuesday morning while I was getting ready for work, I found out I'd been laid off. I'd been hoping that job would sponsor my visa. Instead, I was back at the start of my search.</p>
+      <p>That search has only got harder, because the rules keep shifting. Since July 2025, most newly sponsored roles have had to be at degree level, which quietly closed the door on a lot of marketing jobs. Marketing executive roles can only be sponsored until the end of 2026, and government advisers have recommended cutting that temporary list from 52 job types to 28, with marketing left off. From 1 January 2027, new Graduate visas drop from two years to 18 months, leaving even less time to find your feet.</p>
+      <p>Behind every one of those changes is an immigrant refreshing a job board late at night, counting the months they have left and wondering whether the life they've built here will get to stay.</p>
+      <p>When I looked for tools that could show me sponsorable jobs and save me hours of filtering, the most promising ones were behind paywalls. When you're job hunting, you're on a tight budget, and every new cost has to earn its place next to the bills you already have. So I promised myself I'd build something free for anyone in my situation.</p>
+      <p>That's Markety. It only shows UK marketing jobs at licensed sponsors, in roles that still qualify, paying enough to meet the salary threshold. Sponsorship isn't the only route to a UK visa, but it's the one Markety is here to make easier.</p>
+      <p>I've also built a few tools for my own marketing job search, and I've kept them running so I can share what they find with the community. <a href="#newsletter" class="nl-link">Join the newsletter</a> to see those roles. I'll keep them as fresh and relevant as I can, because speed matters. But it isn't everything. The people who get noticed apply early and apply well, with a CV tailored to the role.</p>
+      <p>I'm working on more free tools to help marketers grow their careers. If you'd like to test them, have ideas or want to collaborate, <a href="https://www.linkedin.com/in/idongesitinuk/" target="_blank" rel="noopener">message me on LinkedIn</a> (and follow along while you're there).</p>
+      <p>I hope Markety saves you some of the hours it cost me. Most of all, I hope it helps you land the role you've been working towards and build the life that made you pack everything into three suitcases and move to a whole different country.</p>
+      <p class="signoff"><span class="closing">Wishing you all the best in your search,</span><br>Didi</p>
+    </div>
+  </section>
+
+  <footer>
+    <p class="fine"><b>General information, not legal advice.</b> Markety estimates whether a job can be sponsored. Only the employer decides, and rules change. For advice about your own situation, speak to a regulated immigration adviser.</p>
+    <p class="fine">Markety is free and not affiliated with any employer, job board or the Home Office.</p>
+    <p class="credit">Created by <a href="https://www.linkedin.com/in/idongesitinuk/" target="_blank" rel="noopener">Didi</a></p>
+  </footer>
+</main>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const state = { tab: 'jobs', sub: 'listed', fresh: 0, q: '', loc: '', grad: false, data: null, rules: null, config: null, resources: null };
+  const gbp = (n) => '£' + Math.round(n).toLocaleString('en-GB');
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmtDate = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  function ago(d) {
+    if (!d) return '';
+    const days = Math.floor((Date.now() - new Date(d)) / 864e5);
+    if (days <= 0) return 'Posted today';
+    if (days === 1) return 'Posted yesterday';
+    if (days < 30) return `Posted ${days} days ago`;
+    return 'Posted ' + fmtDate(d);
+  }
+
+  async function load(name) {
+    const pre = window.__MARKETY_PREVIEW;
+    if (pre && pre[name]) return pre[name];
+    const res = await fetch(`data/${name}.json?v=${Date.now()}`);
+    if (!res.ok) throw new Error(name);
+    return res.json();
+  }
+
+  function ratingText(r) {
+    const m = String(r || '').match(/\b([AB])\b[^,]*rating/i);
+    return m ? ` · ${m[1].toUpperCase()}-rated` : '';
+  }
+
+  const CITIES = ['London', 'Manchester', 'Birmingham', 'Bristol', 'Leeds', 'Edinburgh', 'Glasgow', 'Cardiff', 'Belfast',
+    'Cambridge', 'Oxford', 'Brighton', 'Liverpool', 'Newcastle', 'Nottingham', 'Sheffield', 'Reading', 'Leicester', 'Southampton', 'Milton Keynes'];
+  function places(j) {
+    const l = (j.location || '').toLowerCase();
+    const found = CITIES.filter(c => l.includes(c.toLowerCase()));
+    if (/remote/.test(l)) found.push('Remote');
+    if (!found.length) found.push('Elsewhere in the UK');
+    return found;
+  }
+  function buildLocationOptions(jobs) {
+    const counts = {};
+    jobs.forEach(j => places(j).forEach(p => counts[p] = (counts[p] || 0) + 1));
+    const order = [...CITIES, 'Remote', 'Elsewhere in the UK'];
+    const opts = order.map(p => `<option value="${esc(p)}">${esc(p === 'Remote' ? 'Remote (UK)' : p)}${counts[p] ? ` (${counts[p]})` : ''}</option>`);
+    $('#loc').innerHTML = `<option value="">All of the UK (${jobs.length})</option>` + opts.join('');
+    $('#loc').value = state.loc;
+  }
+  function locMatch(j) { return !state.loc || places(j).includes(state.loc); }
+  function freshMatch(j) { return !state.fresh || (j.posted && (Date.now() - new Date(j.posted)) <= state.fresh * 864e5); }
+  const isNew = (j) => j.posted && (Date.now() - new Date(j.posted)) <= 2 * 864e5;
+
+  function jobCard(j) {
+    const tslNote = j.codeStatus === 'tsl' && j.tslUntil
+      ? `<small>On the Temporary Shortage List: the employer must issue the sponsorship certificate by ${fmtDate(j.tslUntil)}.</small>` : '';
+    let pill, salaryLine;
+    if (j.verdict === 'meets') {
+      pill = '<span class="pill ok">✓ Meets threshold</span>';
+      salaryLine = `<span class="ic">✓</span><span class="lbl">Salary</span><span class="val">Advertised from ${gbp(j.salaryMin)}. The threshold for this role is ${gbp(j.bars.standard)}.</span>`;
+    } else if (j.verdict === 'new_entrant') {
+      pill = '<span class="pill grad">🎓 New entrant rate</span>';
+      salaryLine = `<span class="ic">✓</span><span class="lbl">Salary</span><span class="val">Advertised from ${gbp(j.salaryMin)}. That meets the new entrant rate of ${gbp(j.bars.newEntrant)}, but not the standard ${gbp(j.bars.standard)}.<small>New entrants include most people switching from a Graduate or Student visa, and people under 26.</small></span>`;
+    } else {
+      pill = `<span class="pill ask">Ask for ${gbp(j.bars.standard)}+</span>`;
+      salaryLine = `<span class="ic q">?</span><span class="lbl">Salary</span><span class="val">Not listed in the ad. To qualify it needs to pay at least ${gbp(j.bars.standard)}, or ${gbp(j.bars.newEntrant)} if you're a new entrant.</span>`;
+    }
+    const salaryChip = j.salaryMin ? `<span class="chip">From ${gbp(j.salaryMin)}</span>` : '';
+    const match = j.sponsor.match === 'partial' ? ` <small>Matched by name. Check it's the same company.</small>` : '';
+    return `<article class="job">
+      <div class="job-top">
+        <div>
+          <h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+          <div class="sub">${esc(j.company)} · ${esc(j.location || 'UK')}</div>
+        </div>
+        <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">Apply<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="chips">${isNew(j) ? '<span class="pill new">New</span>' : ''}${pill}${salaryChip}<span class="chip">${esc(ago(j.posted))}</span></div>
+      <details class="why">
+        <summary>Why it's here</summary>
+        <div class="checks">
+          <div class="check"><span class="ic">✓</span><span class="lbl">Company</span><span class="val">Licensed sponsor: ${esc(j.sponsor.name)}${ratingText(j.sponsor.rating)}${match}</span></div>
+          <div class="check"><span class="ic">✓</span><span class="lbl">Job code</span><span class="val">Likely ${esc(j.code)}, ${esc(j.codeName)}<small>Ads don't state the job code, so we estimate it from the title. The employer makes the final decision.</small>${tslNote}</span></div>
+          <div class="check">${salaryLine}</div>
+        </div>
+      </details>
+      <a class="apply apply-bottom" href="${esc(j.url)}" target="_blank" rel="noopener">Apply on company site<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </article>`;
+  }
+
+  function renderBoard() {
+    const jobs = state.data.jobs || [];
+    const main = jobs.filter(j => j.verdict !== 'no_salary');
+    const nosal = jobs.filter(j => j.verdict === 'no_salary');
+    $('#n-all').textContent = jobs.length;
+    $('#n-jobs').textContent = main.length;
+    $('#n-nosal').textContent = nosal.length;
+    const onNoSal = state.sub === 'nosal';
+    document.querySelectorAll('.subtab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.sub === state.sub)));
+    $('#sub-help').hidden = !onNoSal;
+    $('#grad').hidden = onNoSal;
+
+    const q = state.q.trim().toLowerCase();
+    const pool = onNoSal ? nosal : main;
+    buildLocationOptions(pool);
+    const shown = pool.filter(j =>
+      (!q || (j.title + ' ' + j.company).toLowerCase().includes(q)) &&
+      locMatch(j) && freshMatch(j) &&
+      (onNoSal || !state.grad || j.verdict === 'new_entrant'));
+
+    const filtered = q || state.loc || state.fresh || (state.grad && !onNoSal);
+    $('#result-line').textContent = pool.length
+      ? (filtered ? `Showing ${shown.length} of ${pool.length} roles` : `${pool.length} role${pool.length === 1 ? '' : 's'}`) : '';
+    $('#list').innerHTML = shown.length ? shown.map(jobCard).join('') :
+      `<div class="empty"><b>${pool.length ? 'No roles match those filters' : 'No roles right now'}</b>${pool.length ? 'Try clearing the search, or changing the location or date.' : 'New roles are added every morning. Check back tomorrow.'}</div>`;
+  }
+
+  function renderBanners() {
+    const today = new Date();
+    const notices = (state.rules.notices || []).filter(n => !n.until || new Date(n.until + 'T23:59:59Z') >= today);
+    let html = '';
+    if (state.data.demo) html += `<div class="banner demo"><span>👀</span><span><b>Preview with sample jobs.</b> Real roles appear after the first daily update.</span></div>`;
+    html += notices.map(n => `<div class="banner notice"><span>⏳</span><span>${esc(n.text)}</span></div>`).join('');
+    $('#banners').innerHTML = html;
+  }
+
+  function renderNewsletter() {
+    const url = (state.config.substackUrl || '').replace(/\/+$/, '');
+    const form = url
+      ? `<iframe src="${esc(url)}/embed" title="Sign up for the newsletter" scrolling="no"></iframe>`
+      : `<div class="nl-soon"><b>Launching soon</b><span>The first issue is on its way. Check back shortly to sign up.</span></div>`;
+    $('#newsletter-slot').innerHTML = `<section class="newsletter" id="newsletter">
+      <div><h2>Want even more roles?</h2>
+      <p>This board updates automatically from public company careers pages. Some great sponsorable roles only appear on sites that need a login, so we hand-pick those and send them straight to your inbox. It's free, and the earlier you see a role, the better your chances.</p></div>
+      ${form}
+    </section>`;
+    document.querySelectorAll('#nav-newsletter, .nl-link').forEach(a => {
+      if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+      else a.addEventListener('click', (e) => { e.preventDefault(); goNewsletter(); });
+    });
+  }
+
+  function goNewsletter() {
+    if (location.hash !== '#jobs') { location.hash = '#jobs'; }
+    setTimeout(() => document.getElementById('newsletter')?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 60);
+  }
+
+  function renderResources() {
+    $('#resources').innerHTML = (state.resources.sections || []).filter(s => s.items && s.items.length).map(s => `
+      <div class="section"><h2>${esc(s.title)}</h2><div class="res">
+        ${s.items.map(i => `<a href="${esc(i.url)}" target="_blank" rel="noopener"><b>${esc(i.name)}</b><span>${esc(i.note)}</span></a>`).join('')}
+      </div></div>`).join('');
+  }
+
+  function route() {
+    let h = (location.hash || '#jobs').slice(1);
+    if (h === 'newsletter') { h = 'jobs'; setTimeout(goNewsletter, 60); }
+    if (h === 'salary-not-listed') { h = 'jobs'; state.sub = 'nosal'; }
+    state.tab = ['jobs', 'resources', 'about'].includes(h) ? h : 'jobs';
+    document.querySelectorAll('nav.tabs a').forEach(a => {
+      if (a.dataset.tab === state.tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    const board = state.tab === 'jobs';
+    $('#view-board').hidden = !board;
+    $('#view-resources').hidden = state.tab !== 'resources';
+    $('#view-about').hidden = state.tab !== 'about';
+    if (board && state.data) renderBoard();
+    window.scrollTo({ top: 0 });
+  }
+
+  $('#q').addEventListener('input', e => { state.q = e.target.value; renderBoard(); });
+  $('#loc').addEventListener('change', e => { state.loc = e.target.value; renderBoard(); });
+  $('#fresh').addEventListener('change', e => { state.fresh = Number(e.target.value) || 0; renderBoard(); });
+  $('#grad').addEventListener('click', e => { state.grad = !state.grad; e.currentTarget.setAttribute('aria-pressed', state.grad); renderBoard(); });
+  document.querySelectorAll('.subtab').forEach(b => b.addEventListener('click', () => { state.sub = b.dataset.sub; renderBoard(); }));
+  window.addEventListener('hashchange', route);
+
+  Promise.all(['jobs', 'rules', 'config', 'resources'].map(load)).then(([data, rules, config, resources]) => {
+    Object.assign(state, { data, rules, config, resources });
+    if (config.siteName) $('#site-name').textContent = config.siteName;
+    renderBanners(); renderNewsletter(); renderResources(); route();
+  }).catch(() => {
+    $('#list').innerHTML = '<div class="empty"><b>Couldn’t load jobs</b>Please refresh the page in a moment.</div>';
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Markety
+
+A free board of UK marketing jobs that can actually sponsor a Skilled Worker visa.
+
+A job only appears when it passes three checks:
+
+1. **The company is a licensed sponsor.** It is matched against the Home Office register of licensed sponsors, downloaded every day.
+2. **The job type still qualifies.** The likely occupation code is estimated from the job title and checked against the current rules.
+3. **The salary is high enough.** It must meet the threshold for that code. Roles that only meet the lower new entrant rate are tagged 🎓. Roles with no salary listed are shown separately.
+
+Jobs come straight from employers' public careers pages, and every listing links back to the original ad.
+
+*General information, not legal advice.*
+
+## How it's organised
+
+| File | What it does |
+|---|---|
+| `index.html` | The website |
+| `data/rules.json` | Job codes, going rates and thresholds. Edit this when the rules change. |
+| `data/companies.json` | The companies checked every day. Add more here. |
+| `data/resources.json` | The Resources page |
+| `data/config.json` | Site name and newsletter address |
+| `data/jobs.json` | Today's jobs (written automatically, don't edit) |
+| `data/run-log.json` | What the last update found and any problems (written automatically) |
+| `scripts/update.mjs` | The daily robot |
+| `.github/workflows/update.yml` | Runs the robot every morning |
+
+## Sources
+
+- [Register of licensed sponsors: workers](https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers)
+- [Immigration Rules: Appendix Skilled Occupations](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations)
