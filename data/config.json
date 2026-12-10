@@ -1,0 +1,6 @@
+{
+  "_readme": "Site settings. Paste your Substack address into substackUrl (e.g. https://markety.substack.com) to switch on the newsletter sign-up box.",
+  "siteName": "Markety",
+  "tagline": "UK marketing jobs that can actually sponsor your visa.",
+  "substackUrl": ""
+}

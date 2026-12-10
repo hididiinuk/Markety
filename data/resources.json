@@ -1,0 +1,26 @@
+{
+  "_readme": "The Resources page. Add, remove or reorder items here. Each section has a title and a list of items with name, url and a one-line note.",
+  "sections": [
+    {
+      "title": "Understand the rules",
+      "items": [
+        { "name": "Skilled Worker visa", "url": "https://www.gov.uk/skilled-worker-visa", "note": "The official overview: eligibility, salary rules and how to apply." },
+        { "name": "Register of licensed sponsors", "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers", "note": "The government's full list of employers who can sponsor, updated every working day." },
+        { "name": "Eligible job codes and going rates", "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-occupations", "note": "Which occupation codes can be sponsored, and the minimum salary for each." }
+      ]
+    },
+    {
+      "title": "Free courses to level up",
+      "items": [
+        { "name": "HubSpot Academy", "url": "https://academy.hubspot.com/", "note": "Free certifications in inbound, content, email and social media marketing." },
+        { "name": "Google Skillshop", "url": "https://skillshop.withgoogle.com/", "note": "Free Google Ads and Google Analytics training and certifications." },
+        { "name": "Semrush Academy", "url": "https://www.semrush.com/academy/", "note": "Free SEO, content and competitive research courses." },
+        { "name": "Meta Blueprint", "url": "https://www.facebook.com/business/learn", "note": "Free courses on advertising across Facebook and Instagram." }
+      ]
+    },
+    {
+      "title": "Communities to join",
+      "items": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "_readme": "Companies Markety checks every day. To add one, copy a line and change it. 'slug' is the company's name in its careers-page web address (e.g. jobs.ashbyhq.com/synthesia -> synthesia). 'ats' is optional: greenhouse, ashby, lever, lever-eu or workable. Leave it out and the robot tries each one. 'registerName' is optional: the company's exact name on the sponsor register, if the robot can't match it by itself.",
+  "companies": [
+    { "name": "Monzo", "slug": "monzo", "registerName": "Monzo Bank Limited" },
+    { "name": "GoCardless", "slug": "gocardless" },
+    { "name": "Checkout.com", "slug": "checkoutcom", "registerName": "Checkout Ltd" },
+    { "name": "Synthesia", "slug": "synthesia" },
+    { "name": "ElevenLabs", "slug": "elevenlabs" },
+    { "name": "Deliveroo", "slug": "deliveroo", "registerName": "Roofoods Ltd t/a Deliveroo" },
+    { "name": "Wise", "slug": "wise" },
+    { "name": "Cleo", "slug": "cleo" },
+    { "name": "Multiverse", "slug": "multiverse" },
+    { "name": "Paddle", "slug": "paddle" },
+    { "name": "Thought Machine", "slug": "thoughtmachine" },
+    { "name": "Marshmallow", "slug": "marshmallow" },
+    { "name": "Zilch", "slug": "zilch" },
+    { "name": "Pleo", "slug": "pleo" },
+    { "name": "Tide", "slug": "tide" },
+    { "name": "Moonpig", "slug": "moonpig" },
+    { "name": "Depop", "slug": "depop" },
+    { "name": "Onfido", "slug": "onfido" },
+    { "name": "Unmind", "slug": "unmind" },
+    { "name": "Bloom & Wild", "slug": "bloomandwild" },
+    { "name": "Gousto", "slug": "gousto" },
+    { "name": "Snyk", "slug": "snyk" },
+    { "name": "Beauty Pie", "slug": "beautypie" }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+ "generatedAt": "2026-12-10T00:05:16.847Z",
+ "rulesChecked": "2026-12-10",
+ "demo": true,
+ "jobs": [
+  {
+   "id": "sample-Content Marketing Manager",
+   "title": "Content Marketing Manager",
+   "company": "Sample Fintech",
+   "location": "London, UK",
+   "url": "https://example.com",
+   "posted": "2026-12-10T00:05:16.839Z",
+   "salaryMin": 55000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "SAMPLE FINTECH LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "sample-Social Media Manager",
+   "title": "Social Media Manager",
+   "company": "Sample Studio",
+   "location": "Manchester, UK",
+   "url": "https://example.com",
+   "posted": "2026-12-09T00:05:16.847Z",
+   "salaryMin": 42000,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "SAMPLE STUDIO LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "sample-Product Marketing Manager",
+   "title": "Product Marketing Manager",
+   "company": "Sample Software",
+   "location": "London · Remote (UK)",
+   "url": "https://example.com",
+   "posted": "2026-12-08T00:05:16.847Z",
+   "salaryMin": 38000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "SAMPLE SOFTWARE LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "sample-Marketing Executive",
+   "title": "Marketing Executive",
+   "company": "Sample Retail",
+   "location": "Birmingham, UK",
+   "url": "https://example.com",
+   "posted": "2026-12-07T00:05:16.847Z",
+   "salaryMin": 42500,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "SAMPLE RETAIL LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "sample-PR & Communications Manager",
+   "title": "PR & Communications Manager",
+   "company": "Sample Health",
+   "location": "London, UK",
+   "url": "https://example.com",
+   "posted": "2026-12-06T00:05:16.847Z",
+   "salaryMin": 35000,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "SAMPLE HEALTH LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "sample-Growth Marketing Lead",
+   "title": "Growth Marketing Lead",
+   "company": "Sample AI",
+   "location": "London, UK",
+   "url": "https://example.com",
+   "posted": "2026-12-09T00:05:16.847Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SAMPLE AI LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  },
+  {
+   "id": "sample-Brand Designer",
+   "title": "Brand Designer",
+   "company": "Sample Agency",
+   "location": "Bristol, UK",
+   "url": "https://example.com",
+   "posted": "2026-12-05T00:05:16.847Z",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SAMPLE AGENCY LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "sample"
+  }
+ ]
+}
