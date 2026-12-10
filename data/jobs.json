@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T00:49:03.651Z",
+ "generatedAt": "2026-12-10T00:50:49.250Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -21,9 +21,9 @@
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Tide Energy Ltd",
+    "name": "Tide Platform Ltd",
     "rating": "Worker (A rating)",
-    "match": "partial"
+    "match": "exact"
    },
    "source": "greenhouse"
   },
@@ -412,30 +412,6 @@
    "source": "ashby"
   },
   {
-   "id": "ashby:paddle:iMTg5M2M0NTVmMWI",
-   "title": "Director of Demand Generation",
-   "company": "Paddle",
-   "location": "UK · Toronto",
-   "url": "https://jobs.ashbyhq.com/paddle/c2d94c17-9f67-4dc5-a8db-b1893c455f1b",
-   "posted": "2026-11-03T16:41:20.360+00:00",
-   "salaryMin": null,
-   "code": "1132",
-   "codeName": "Marketing, sales and advertising directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 87300,
-    "newEntrant": 61100
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Paddle.com Market Limited",
-    "rating": "Worker (A rating)",
-    "match": "partial"
-   },
-   "source": "ashby"
-  },
-  {
    "id": "greenhouse:deliveroo:pvYnMvODM0OTczNQ",
    "title": "Senior Marketing Manager, Commercial Marketing (Restaurants)",
    "company": "Deliveroo",
@@ -501,9 +477,9 @@
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Tide Energy Ltd",
+    "name": "Tide Platform Ltd",
     "rating": "Worker (A rating)",
-    "match": "partial"
+    "match": "exact"
    },
    "source": "greenhouse"
   },

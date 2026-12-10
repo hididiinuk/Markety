@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-10T00:48:55.394Z",
+ "startedAt": "2026-12-10T00:50:41.803Z",
  "companies": [
   {
    "name": "Monzo",
@@ -30,7 +30,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Synthesia",
@@ -64,7 +64,7 @@
    "name": "Wise",
    "slug": "wise",
    "sponsor": {
-    "name": "UK Wise Group Ltd",
+    "name": "Wise Payments Limited",
     "match": "exact"
    },
    "ats": "greenhouse",
@@ -93,12 +93,10 @@
   {
    "name": "Paddle",
    "slug": "paddle",
-   "sponsor": {
-    "name": "Paddle.com Market Limited",
-    "match": "partial"
-   },
+   "sponsor": null,
    "ats": "ashby",
-   "jobsFound": 12
+   "jobsFound": 12,
+   "problem": "Not found on the sponsor register (add registerName if it should be)"
   },
   {
    "name": "Thought Machine",
@@ -109,7 +107,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Marshmallow",
@@ -145,8 +143,8 @@
    "name": "Tide",
    "slug": "tide",
    "sponsor": {
-    "name": "Tide Energy Ltd",
-    "match": "partial"
+    "name": "Tide Platform Ltd",
+    "match": "exact"
    },
    "ats": "greenhouse",
    "jobsFound": 89
@@ -170,7 +168,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Onfido",
@@ -181,7 +179,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Unmind",
@@ -192,7 +190,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: no jobs; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: no jobs; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Bloom & Wild",
@@ -203,7 +201,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Gousto",
@@ -214,7 +212,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   },
   {
    "name": "Snyk",
@@ -235,18 +233,18 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
   }
  ],
  "skipped": {
-  "not a marketing role": 264,
-  "not UK-based": 244,
-  "company not a Skilled Worker sponsor": 87
+  "not a marketing role": 255,
+  "not UK-based": 242,
+  "company not a Skilled Worker sponsor": 99
  },
  "register": {
   "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
   "organisations": 142654
  },
- "finishedAt": "2026-12-10T00:49:03.651Z",
- "kept": 28
+ "finishedAt": "2026-12-10T00:50:49.250Z",
+ "kept": 27
 }
