@@ -344,13 +344,6 @@
       "auto": true
     },
     {
-      "name": "Accelerate",
-      "slug": "accelerate",
-      "ats": "teamtailor",
-      "registerName": "Accelerate Ventures",
-      "auto": true
-    },
-    {
       "name": "Achilles Group",
       "slug": "AchillesGroup",
       "ats": "smartrecruiters",
@@ -365,13 +358,6 @@
       "auto": true
     },
     {
-      "name": "Adage",
-      "slug": "adage",
-      "ats": "teamtailor",
-      "registerName": "Adage Digital Ltd",
-      "auto": true
-    },
-    {
       "name": "Adaptive Financial Consulting",
       "slug": "adaptivefinancialconsulting",
       "ats": "greenhouse",
@@ -383,13 +369,6 @@
       "slug": "adjust",
       "ats": "recruitee",
       "registerName": "Adjust Software Limited",
-      "auto": true
-    },
-    {
-      "name": "Agency",
-      "slug": "Agency",
-      "ats": "smartrecruiters",
-      "registerName": "Agency Inc Ltd",
       "auto": true
     },
     {
@@ -439,20 +418,6 @@
       "slug": "amberlabs",
       "ats": "pinpoint",
       "registerName": "Amber Labs",
-      "auto": true
-    },
-    {
-      "name": "AMR Group",
-      "slug": "AMRGroup",
-      "ats": "smartrecruiters",
-      "registerName": "AMR Group Ltd T/A Sofra Turkish Cuisine",
-      "auto": true
-    },
-    {
-      "name": "Angelina",
-      "slug": "Angelina",
-      "ats": "smartrecruiters",
-      "registerName": "Angelina Studio Limited",
       "auto": true
     },
     {
@@ -544,13 +509,6 @@
       "slug": "assured",
       "ats": "ashby",
       "registerName": "Assured Group Ltd",
-      "auto": true
-    },
-    {
-      "name": "Domino's",
-      "slug": "Dominos",
-      "ats": "smartrecruiters",
-      "registerName": "ASTORIA FOODS LIMITED T/A DOMINOS",
       "auto": true
     },
     {
@@ -740,6 +698,447 @@
       "slug": "clearly",
       "ats": "recruitee",
       "registerName": "Clearly Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "CleverTouchMarketing",
+      "slug": "clevertouchmarketing",
+      "ats": "workable",
+      "registerName": "CleverTouch Marketing Limited",
+      "auto": true
+    },
+    {
+      "name": "Clientserver Technology Solutions",
+      "slug": "clientserver-technology-solutions",
+      "ats": "workable",
+      "registerName": "Clientserver Technology Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cloud Capital",
+      "slug": "cloudcapital",
+      "ats": "ashby",
+      "registerName": "Cloud Capital LLP",
+      "auto": true
+    },
+    {
+      "name": "Coatsink",
+      "slug": "coatsink",
+      "ats": "greenhouse",
+      "registerName": "Coatsink Software Ltd",
+      "auto": true
+    },
+    {
+      "name": "Combine",
+      "slug": "combine",
+      "ats": "teamtailor",
+      "registerName": "Combine AI Limited",
+      "auto": true
+    },
+    {
+      "name": "Community Brands UK",
+      "slug": "communitybrands",
+      "ats": "pinpoint",
+      "registerName": "Community Brands UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Companion Group",
+      "slug": "companiongroup",
+      "ats": "pinpoint",
+      "registerName": "Companion Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Comptoir Group",
+      "slug": "comptoirgroup",
+      "ats": "pinpoint",
+      "registerName": "Comptoir Group PLC",
+      "auto": true
+    },
+    {
+      "name": "Consumer Edge",
+      "slug": "consumeredge",
+      "ats": "greenhouse",
+      "registerName": "Consumer Edge Limited",
+      "auto": true
+    },
+    {
+      "name": "Control Risks Group",
+      "slug": "controlrisks",
+      "ats": "pinpoint",
+      "registerName": "Control Risks Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Crown Agents Bank",
+      "slug": "CrownAgentsBank",
+      "ats": "smartrecruiters",
+      "registerName": "Crown Agents Bank Ltd",
+      "auto": true
+    },
+    {
+      "name": "CRYSTAL GROUP SERVICES",
+      "slug": "crystal",
+      "ats": "pinpoint",
+      "registerName": "CRYSTAL GROUP SERVICES LTD",
+      "auto": true
+    },
+    {
+      "name": "CTI Digital",
+      "slug": "ctidigital",
+      "ats": "pinpoint",
+      "registerName": "CTI Digital Limited",
+      "auto": true
+    },
+    {
+      "name": "Cubitt House Group",
+      "slug": "cubitthouse",
+      "ats": "pinpoint",
+      "registerName": "Cubitt House Group",
+      "auto": true
+    },
+    {
+      "name": "Cusp AI",
+      "slug": "cuspai",
+      "ats": "ashby",
+      "registerName": "Cusp AI Limited",
+      "auto": true
+    },
+    {
+      "name": "Davies Group",
+      "slug": "davies",
+      "ats": "pinpoint",
+      "registerName": "Davies Group Limited",
+      "auto": true
+    },
+    {
+      "name": "DeciBio Consulting",
+      "slug": "decibio",
+      "ats": "greenhouse",
+      "registerName": "DeciBio Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Diffractive Labs",
+      "slug": "diffractivelabs",
+      "ats": "ashby",
+      "registerName": "Diffractive Labs Ltd",
+      "auto": true
+    },
+    {
+      "name": "Xapien",
+      "slug": "xapien",
+      "ats": "ashby",
+      "registerName": "Digital Insight Technologies Limited trading as Xapien",
+      "auto": true
+    },
+    {
+      "name": "Florence",
+      "slug": "florence",
+      "ats": "lever",
+      "registerName": "Digital Staff Solutions T/A Florence",
+      "auto": true
+    },
+    {
+      "name": "Digs",
+      "slug": "digs",
+      "ats": "greenhouse",
+      "registerName": "DIGS Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Dmg Events (UK)",
+      "slug": "dmgevents",
+      "ats": "pinpoint",
+      "registerName": "Dmg Events (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "dmg::ventures",
+      "slug": "dmgventures",
+      "ats": "greenhouse",
+      "registerName": "DMG VENTURES LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Dornier Group UK",
+      "slug": "dornier",
+      "ats": "pinpoint",
+      "registerName": "Dornier Group UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Duco",
+      "slug": "duco",
+      "ats": "greenhouse",
+      "registerName": "Duco Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "e.l.f. Beauty UK",
+      "slug": "elfbeauty",
+      "ats": "lever",
+      "registerName": "e.l.f. Beauty UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Egress",
+      "slug": "egress",
+      "ats": "greenhouse",
+      "registerName": "Egress Software Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Eleven Labs",
+      "slug": "elevenlabs",
+      "ats": "ashby",
+      "registerName": "Eleven Labs Ltd",
+      "auto": true
+    },
+    {
+      "name": "Encore",
+      "slug": "encore",
+      "ats": "greenhouse",
+      "registerName": "Encore Software Limited",
+      "auto": true
+    },
+    {
+      "name": "Engine",
+      "slug": "engine",
+      "ats": "greenhouse",
+      "registerName": "Engine AI Limited",
+      "auto": true
+    },
+    {
+      "name": "Epoch Capital",
+      "slug": "epochcapital",
+      "ats": "greenhouse",
+      "registerName": "Epoch Capital Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ethos",
+      "slug": "ethos",
+      "ats": "greenhouse",
+      "registerName": "Ethos-tech ltd",
+      "auto": true
+    },
+    {
+      "name": "Eurocell Group",
+      "slug": "eurocell",
+      "ats": "pinpoint",
+      "registerName": "Eurocell Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Farsight Consulting",
+      "slug": "FarsightConsulting",
+      "ats": "smartrecruiters",
+      "registerName": "Farsight Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Flagstone Group",
+      "slug": "flagstone",
+      "ats": "ashby",
+      "registerName": "Flagstone Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Flotek Group",
+      "slug": "flotek",
+      "ats": "pinpoint",
+      "registerName": "Flotek Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Foresight Group",
+      "slug": "foresight",
+      "ats": "ashby",
+      "registerName": "Foresight Group LLP",
+      "auto": true
+    },
+    {
+      "name": "Fortis Games",
+      "slug": "fortisgames",
+      "ats": "greenhouse",
+      "registerName": "Fortis Games Limited",
+      "auto": true
+    },
+    {
+      "name": "Found Group",
+      "slug": "found",
+      "ats": "ashby",
+      "registerName": "Found Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Found",
+      "slug": "found",
+      "ats": "greenhouse",
+      "registerName": "Found Studio Limited",
+      "auto": true
+    },
+    {
+      "name": "Frasers Group",
+      "slug": "FrasersGroup",
+      "ats": "smartrecruiters",
+      "registerName": "Frasers Group Plc",
+      "auto": true
+    },
+    {
+      "name": "Frasers Hospitality UK",
+      "slug": "frasershospitality",
+      "ats": "pinpoint",
+      "registerName": "Frasers Hospitality UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Freshworks",
+      "slug": "Freshworks",
+      "ats": "smartrecruiters",
+      "registerName": "FRESHWORKS TECHNOLOGIES UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Frontera Group",
+      "slug": "frontera",
+      "ats": "ashby",
+      "registerName": "Frontera Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "FRP Advisory Group",
+      "slug": "FRPAdvisory",
+      "ats": "smartrecruiters",
+      "registerName": "FRP Advisory Group PLC",
+      "auto": true
+    },
+    {
+      "name": "Fruitful",
+      "slug": "fruitful",
+      "ats": "greenhouse",
+      "registerName": "FRUITFUL SOFTWARE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Fusion Consulting",
+      "slug": "FusionConsulting",
+      "ats": "smartrecruiters",
+      "registerName": "Fusion Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Future",
+      "slug": "future",
+      "ats": "greenhouse",
+      "registerName": "Future Health Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Galaxi Consulting Group",
+      "slug": "GalaxiConsultingGroup",
+      "ats": "smartrecruiters",
+      "registerName": "Galaxi Consulting Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Peregrine",
+      "slug": "peregrine",
+      "ats": "greenhouse",
+      "registerName": "GC Studios Limited, t/a Peregrine",
+      "auto": true
+    },
+    {
+      "name": "Gelato Group UK",
+      "slug": "gelato",
+      "ats": "ashby",
+      "registerName": "Gelato Group UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Genki Group",
+      "slug": "genki",
+      "ats": "ashby",
+      "registerName": "Genki Group Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Genuine",
+      "slug": "genuine",
+      "ats": "greenhouse",
+      "registerName": "Genuine Technologies Ltd t/a TruthEngine",
+      "auto": true
+    },
+    {
+      "name": "Geordie AI",
+      "slug": "geordieai",
+      "ats": "ashby",
+      "registerName": "Geordie AI Ltd",
+      "auto": true
+    },
+    {
+      "name": "Gordon Murray Group",
+      "slug": "gordonmurraygroup",
+      "ats": "pinpoint",
+      "registerName": "Gordon Murray Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Grafana Labs",
+      "slug": "grafanalabs",
+      "ats": "greenhouse",
+      "registerName": "Grafana Labs Ltd",
+      "auto": true
+    },
+    {
+      "name": "Gram Games",
+      "slug": "gramgames",
+      "ats": "greenhouse",
+      "registerName": "Gram Games Limited",
+      "auto": true
+    },
+    {
+      "name": "Gravity",
+      "slug": "gravity",
+      "ats": "greenhouse",
+      "registerName": "Gravity the Studio LTD",
+      "auto": true
+    },
+    {
+      "name": "GREY",
+      "slug": "grey",
+      "ats": "greenhouse",
+      "registerName": "Grey Tech Limited",
+      "auto": true
+    },
+    {
+      "name": "Hales Group",
+      "slug": "halesgroup",
+      "ats": "pinpoint",
+      "registerName": "Hales Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Hammer Creative",
+      "slug": "hammercreative",
+      "ats": "pinpoint",
+      "registerName": "Hammer Creative Ltd",
+      "auto": true
+    },
+    {
+      "name": "Harness Group UK",
+      "slug": "harness",
+      "ats": "pinpoint",
+      "registerName": "Harness Group UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Harts Group",
+      "slug": "hartsgroup",
+      "ats": "pinpoint",
+      "registerName": "Harts Group ltd.",
       "auto": true
     }
   ]
