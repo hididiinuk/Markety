@@ -138,8 +138,8 @@
   .about { max-width: 680px; }
   .about-grid { display: grid; grid-template-columns: minmax(0, 680px) minmax(0, 1fr); gap: 64px; align-items: start; }
   .about-photo { margin: 8px 0 0; position: sticky; top: 96px; }
-  .about-photo img { width: 100%; max-width: 380px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 20px; display: block; }
-  @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 24px; } .about-photo { position: static; order: -1; } .about-photo img { max-width: 220px; } }
+  .about-photo img { width: 100%; max-width: 380px; height: auto; border-radius: 20px; display: block; }
+  @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 24px; } .about-photo { position: static; order: -1; } .about-photo img { max-width: 240px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; } }
   .about p { font-size: 17px; line-height: 1.7; margin: 0 0 18px; }
   .about .aphorism { font-size: 21px; font-weight: 650; letter-spacing: -0.01em; color: var(--ink); margin: 6px 0 22px; }
   .about a { text-underline-offset: 3px; }
