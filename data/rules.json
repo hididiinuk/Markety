@@ -114,7 +114,7 @@
   "titleRules": [
     {
       "_note": "Not marketing jobs: always skipped",
-      "pattern": "\\bintern(ship)?\\b|\\bsdr\\b|\\bbdr\\b|sales development|business development rep|engineer|developer|recruiter|talent acquisition|\\bdata (director|scientist|lead|manager|analyst)|analytics engineer",
+      "pattern": "\\bintern(ship)?\\b|\\bsdr\\b|\\bbdr\\b|sales development|business development rep|engineer|developer|recruiter|talent acquisition|\\bdata (director|scientist|lead|manager|analyst)|analytics engineer|account executive|partner account manager|\\bsales (executive|manager|director|representative)\\b",
       "code": null
     },
     {
