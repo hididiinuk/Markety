@@ -281,6 +281,14 @@ async function main() {
 
   const register = await loadRegister(log);
   const out = [];
+  // Remember when Markety first found each job, so new ones can be tagged.
+  let previous = new Map();
+  let firstRun = true;
+  try {
+    const prev = JSON.parse(await readFile(path.join(DATA, 'jobs.json'), 'utf8'));
+    if (!prev.demo) { firstRun = false; previous = new Map(prev.jobs.map(j => [j.id, j.firstSeen || j.posted])); }
+  } catch {}
+  const nowIso = new Date().toISOString();
   const today = new Date();
 
   for (const company of companies) {
@@ -319,10 +327,12 @@ async function main() {
         sponsor: { name: sponsor.name, rating: [...sponsor.ratings].join(', '), match: sponsor.match },
         source: ats,
       });
+      const last = out[out.length - 1];
+      last.firstSeen = previous.get(last.id) || (firstRun ? (last.posted || nowIso) : nowIso);
     }
   }
 
-  out.sort((a, b) => new Date(b.posted || 0) - new Date(a.posted || 0));
+  out.sort((a, b) => (new Date(b.firstSeen || 0) - new Date(a.firstSeen || 0)) || (new Date(b.posted || 0) - new Date(a.posted || 0)));
   log.finishedAt = new Date().toISOString();
   log.kept = out.length;
   await writeFile(path.join(DATA, 'jobs.json'), JSON.stringify({ generatedAt: log.finishedAt, rulesChecked: rules.lastChecked, demo: false, jobs: out }, null, 1));
