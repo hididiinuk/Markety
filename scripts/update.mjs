@@ -131,12 +131,24 @@ export function buildRegister(csv) {
   return { map, count: rows.length - 1 };
 }
 
+// Words a company's legal name often adds to its brand name (e.g. Monzo -> Monzo Bank).
+const SAFE_EXTRA = new Set(['bank', 'technology', 'technologies', 'tech', 'platform', 'payments', 'ai', 'labs', 'digital', 'software',
+  'systems', 'solutions', 'global', 'europe', 'operations', 'ventures', 'health', 'learning', 'finance', 'financial', 'media', 'studio', 'studios']);
+
 export function findSponsor(company, register) {
-  const keys = [company.registerName, company.name].filter(Boolean).map(normName);
-  for (const k of keys) if (register.has(k)) return { ...register.get(k), match: 'exact' };
+  // If registerName is set, trust only that exact name.
+  if (company.registerName) {
+    const k = normName(company.registerName);
+    return register.has(k) ? { ...register.get(k), match: 'exact' } : null;
+  }
   const k = normName(company.name);
-  if (k.length >= 4) {
-    for (const [key, e] of register) if (key.startsWith(k + ' ')) return { ...e, match: 'partial' };
+  if (register.has(k)) return { ...register.get(k), match: 'exact' };
+  if (k.length >= 3) {
+    for (const [key, e] of register) {
+      if (!key.startsWith(k + ' ')) continue;
+      const extra = key.slice(k.length + 1).split(' ');
+      if (extra.every(w => SAFE_EXTRA.has(w))) return { ...e, match: 'partial' };
+    }
   }
   return null;
 }
