@@ -65,6 +65,22 @@ export function namesMatch(boardName, orgName) {
   return false;
 }
 
+// Stricter check for systems where any slug guess is tried (SmartRecruiters, Recruitee, Personio, Teamtailor).
+// The careers page must carry the sponsor's own legal name, not just its trading name: this stops a franchisee's
+// licence (e.g. "X Foods Ltd T/A Dominos") being attached to the brand's head-office jobs.
+const STRICT_EXTRA = new Set(['software', 'technology', 'technologies', 'tech', 'labs', 'payments', 'bank', 'platform', 'ai', 'uk']);
+const GENERIC = new Set(['agency', 'studio', 'studios', 'digital', 'media', 'group', 'labs', 'creative', 'marketing', 'consulting',
+  'solutions', 'partners', 'ventures', 'global', 'tech', 'technology', 'software', 'services', 'holdings', 'brands', 'capital', 'design']);
+export function strictNamesMatch(boardName, orgName) {
+  if (splitTA(orgName).length > 1) return false; // trading under another name: too easy to confuse with someone else
+  const b = strictNorm(boardName);
+  const o = strictNorm(splitTA(orgName)[0] || '');
+  if (!b || !o || b.replace(/ /g, '').length < 4 || GENERIC.has(b)) return false;
+  if (o === b || o.replace(/ /g, '') === b.replace(/ /g, '')) return true;
+  return o.startsWith(b + ' ') && o.slice(b.length + 1).split(' ').every(w => STRICT_EXTRA.has(w));
+}
+export const NAME_CHECKED = new Set(['smartrecruiters', 'recruitee', 'personio', 'teamtailor']);
+
 async function getText(url) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 10000);
@@ -112,28 +128,28 @@ const CHECKS = [
   },
   // These four show the company's name, so any likely slug can be tried safely.
   async (slug, org) => {
-    const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${slug}/postings?limit=1`);
+    const d = await getJson(`https://api.smartrecruiters.com/v1/companies/${slug}/postings?country=gb&limit=1`);
     const name = d?.content?.[0]?.company?.name;
-    if (!name || !namesMatch(name, org)) return null;
+    if (!name || !strictNamesMatch(name, org)) return null;
     return { ats: 'smartrecruiters', slug: d.content[0].company.identifier || slug, boardName: name };
   },
   async (slug, org) => {
     const d = await getJson(`https://${slug}.recruitee.com/api/offers/`);
     const name = d?.offers?.[0]?.company_name;
-    if (!name || !namesMatch(name, org)) return null;
+    if (!name || !strictNamesMatch(name, org)) return null;
     return { ats: 'recruitee', slug, boardName: name };
   },
   async (slug, org) => {
     const xml = await getText(`https://${slug}.jobs.personio.de/xml?language=en`);
     const name = xml && xmlBlocks(xml, 'position').map(p => xmlTag(p, 'subcompany')).find(Boolean);
-    if (!name || !namesMatch(name, org)) return null;
+    if (!name || !strictNamesMatch(name, org)) return null;
     return { ats: 'personio', slug, boardName: name };
   },
   async (slug, org) => {
     const xml = await getText(`https://${slug}.teamtailor.com/jobs.rss`);
     if (!xml || !xmlBlocks(xml, 'item').length) return null;
     const name = xmlTag(xml, 'title');
-    if (!name || !namesMatch(name, org)) return null;
+    if (!name || !strictNamesMatch(name, org)) return null;
     return { ats: 'teamtailor', slug, boardName: name };
   },
   // Pinpoint doesn't return a company name, so only accept an exact full-name slug with live jobs.
@@ -193,6 +209,11 @@ async function main() {
 
   const companiesPath = path.join(DATA, 'companies.json');
   const file = JSON.parse(await readFile(companiesPath, 'utf8'));
+  // Remove earlier automatic finds that don't pass the stricter name check.
+  const before = file.companies.length;
+  file.companies = file.companies.filter(c => !(c.auto && NAME_CHECKED.has(c.ats) && !strictNamesMatch(c.name, c.registerName || '')));
+  const removed = before - file.companies.length;
+  if (removed) console.log(`Removed ${removed} automatic finds that failed the stricter name check.`);
   const known = new Set(file.companies.map(c => `${c.ats || ''}:${c.slug}`));
   const knownReg = new Set(file.companies.map(c => normName(c.registerName || '')).filter(Boolean));
 

@@ -9,6 +9,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { strictNamesMatch, NAME_CHECKED } from './discover.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'data');
@@ -375,7 +376,9 @@ async function fetchCompanyJobs(company) {
 
 async function main() {
   const rules = JSON.parse(await readFile(path.join(DATA, 'rules.json'), 'utf8'));
-  const { companies } = JSON.parse(await readFile(path.join(DATA, 'companies.json'), 'utf8'));
+  const { companies: allCompanies } = JSON.parse(await readFile(path.join(DATA, 'companies.json'), 'utf8'));
+  // Skip automatic finds that fail the stricter name check (the discovery robot removes them from the list).
+  const companies = allCompanies.filter(c => !(c.auto && NAME_CHECKED.has(c.ats) && !strictNamesMatch(c.name, c.registerName || '')));
   const log = { startedAt: new Date().toISOString(), companies: [], skipped: {} };
   const skip = (why) => { log.skipped[why] = (log.skipped[why] || 0) + 1; };
 
