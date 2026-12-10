@@ -25,6 +25,10 @@ jobs:
           node-version: 22
       - name: Collect and check jobs
         run: node scripts/update.mjs
+        env:
+          # Optional: add these two secrets in GitHub (Settings > Secrets and variables > Actions) to include Adzuna jobs.
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
       - name: Find more sponsor companies (they join the board on the next run)
         run: node scripts/discover.mjs
         continue-on-error: true
