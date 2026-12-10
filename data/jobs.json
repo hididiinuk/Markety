@@ -1,8 +1,83 @@
 {
- "generatedAt": "2026-12-10T02:19:29.399Z",
+ "generatedAt": "2026-12-10T03:00:57.518Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "smartrecruiters:FrasersGroup:AwMDE2NTk0MDQwOQ",
+   "title": "Digital Personalisation Specialist",
+   "company": "Frasers Group",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000165940409",
+   "posted": "2026-12-08T09:43:10.631Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "oracle:sainsburys:b2IvNDAwMTAyOTY2",
+   "title": "Digital Marketing Associate",
+   "company": "Sainsbury's",
+   "location": "London, London, United Kingdom",
+   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400102966",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "J Sainsbury Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "oracle",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "workday:salesforce:dG9yX0pSMzYxMDc4",
+   "title": "Digital Account Executive - SLED",
+   "company": "Salesforce",
+   "location": "New York - Remote · New Jersey - Remote",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---Remote/Digital-Account-Executive---Public-Sector_JR361078",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Salesforce UK Limited",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "workday",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
   {
    "id": "greenhouse:tide:zLzgyMTkyMDUwMDM",
    "title": "CRM Lead - Payment Services",
@@ -27,6 +102,106 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-04T09:14:09-05:00"
+  },
+  {
+   "id": "smartrecruiters:FrasersGroup:AwMDE2NTE4NDM2OQ",
+   "title": "Social Media Lead - Premium & Luxury",
+   "company": "Frasers Group",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000165184369",
+   "posted": "2026-12-04T08:24:17.364Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "smartrecruiters:FrasersGroup:AwMDE2NTE4NDExOQ",
+   "title": "Social Media Executive - Content Creation, AI & Design",
+   "company": "Frasers Group",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000165184119",
+   "posted": "2026-12-04T08:23:44.587Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "oracle:sainsburys:b2IvNDAwMTAxNDQ1",
+   "title": "SEO Lead - 12m FTC",
+   "company": "Sainsbury's",
+   "location": "London, London, United Kingdom",
+   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101445",
+   "posted": "2026-12-04T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "J Sainsbury Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "oracle",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "workday:salesforce:yX0pSMzY5NTgwLTE",
+   "title": "Regulated Content Management Lead, Senior Director: Global Life Sciences Acceleration Hub.",
+   "company": "Salesforce",
+   "location": "United Kingdom - London · United Kingdom",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Regulated-Content-Management--Practice-Director_JR369580-1",
+   "posted": "2026-12-04T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Salesforce UK Limited",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "workday",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "ashby:airwallex:wNTJlOTBlOTYxNTc",
@@ -104,6 +279,31 @@
    "firstSeen": "2026-12-10T01:45:55.105Z"
   },
   {
+   "id": "ashby:flagstone:3ZGU2ZmVjNDQzZjY",
+   "title": "Brand Marketing Lead - 12 month FTC",
+   "company": "Flagstone Group",
+   "location": "London Office · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/flagstone/94bb40a7-077a-4afa-9056-7de6fec443f6",
+   "posted": "2026-12-02T17:45:42.446+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Flagstone Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
    "id": "greenhouse:deliveroo:pvYnMvODQzNzEyNw",
    "title": "Growth Strategy & Operations Manager, New Verticals",
    "company": "Deliveroo",
@@ -127,6 +327,131 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-02T10:26:43-05:00"
+  },
+  {
+   "id": "workday:salesforce:aW8tX0pSMzY4NDU0",
+   "title": "Product Marketing Director",
+   "company": "Salesforce",
+   "location": "California - San Francisco · New York - New York",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director--Product-Marketing--Field-Service-Portfolio-_JR368454",
+   "posted": "2026-12-02T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Salesforce UK Limited",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "workday",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "greenhouse:grey:zLzQ3NTgzMjgwMDU",
+   "title": "Associate Creative Director, Art",
+   "company": "GREY",
+   "location": "New York, United States",
+   "url": "https://job-boards.greenhouse.io/grey/jobs/4758328005",
+   "posted": "2026-12-01T12:12:13-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Grey Tech Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "greenhouse:grey:zLzQ3NTgzMzIwMDU",
+   "title": "Associate Creative Director, Copy",
+   "company": "GREY",
+   "location": "New York, United States",
+   "url": "https://job-boards.greenhouse.io/grey/jobs/4758332005",
+   "posted": "2026-12-01T12:12:10-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Grey Tech Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "workday:salesforce:5hbF9KUjM2OTE0OQ",
+   "title": "Digital Partner Account Manager International",
+   "company": "Salesforce",
+   "location": "United Kingdom - London · United Kingdom",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Kingdom---London/Digital-Partner-Account-Manager-International_JR369149",
+   "posted": "2026-12-01T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Salesforce UK Limited",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "workday",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "ashby:foresight:wNTY5MDcwZWNkZGU",
+   "title": "Founding Marketing Manager",
+   "company": "Foresight Group",
+   "location": "New York City Metro · San Francisco, California",
+   "url": "https://jobs.ashbyhq.com/Foresight/59b37cea-1a61-4e85-8813-0569070ecdde",
+   "posted": "2026-11-30T20:29:39.052+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Foresight Group LLP",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "greenhouse:acumen:MvODk2NDMwNTAwMg",
@@ -279,6 +604,81 @@
    "firstSeen": "2026-11-26T06:00:22-05:00"
   },
   {
+   "id": "greenhouse:grey:zLzQ3NTc5OTIwMDU",
+   "title": "Creative Director, Art",
+   "company": "GREY",
+   "location": "New York, United States",
+   "url": "https://job-boards.greenhouse.io/grey/jobs/4757992005",
+   "posted": "2026-11-24T09:25:32-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Grey Tech Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "greenhouse:grey:zLzQ3NTgwMDQwMDU",
+   "title": "Creative Director, Copy",
+   "company": "GREY",
+   "location": "New York, United States",
+   "url": "https://job-boards.greenhouse.io/grey/jobs/4758004005",
+   "posted": "2026-11-24T09:25:28-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Grey Tech Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "greenhouse:grey:zLzQ3NTU2MTIwMDU",
+   "title": "Associate Creative Director, Art",
+   "company": "GREY",
+   "location": "New York, United States",
+   "url": "https://job-boards.greenhouse.io/grey/jobs/4755612005",
+   "posted": "2026-11-24T09:05:10-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Grey Tech Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
    "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
    "title": "Senior Marketing Manager, Retail",
    "company": "Deliveroo",
@@ -304,6 +704,31 @@
    "firstSeen": "2026-11-24T07:01:01-05:00"
   },
   {
+   "id": "workday:salesforce:aXR5X0pSMzY0MTU2",
+   "title": "Small, Medium and Growth Business - Account Executive - New York City",
+   "company": "Salesforce",
+   "location": "New York - New York · United States of America",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Small--Medium-and-Growth-Business---Account-Executive---New-York-City_JR364156",
+   "posted": "2026-11-24T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Salesforce UK Limited",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "workday",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
    "id": "ashby:alternativepayments:MmM2MTg3MTAyOTkz",
    "title": "Senior Product Marketing Manager",
    "company": "Alternative Payments",
@@ -327,6 +752,31 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-10T01:57:16.089Z"
+  },
+  {
+   "id": "smartrecruiters:FrasersGroup:AwMDE2MjMxNzUyMw",
+   "title": "Senior Digital Trading Manager",
+   "company": "Frasers Group",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000162317523",
+   "posted": "2026-11-18T14:49:39.861Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "greenhouse:monzo:am9icy84Mzk2MTM2",
@@ -454,6 +904,56 @@
    "firstSeen": "2026-11-13T14:48:28.543Z"
   },
   {
+   "id": "greenhouse:peregrine:MvNDcyOTM2NzAwNg",
+   "title": "SEO Service Manager",
+   "company": "Peregrine",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/peregrine/jobs/4729367006",
+   "posted": "2026-11-13T07:44:50-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "GC Studios Limited, t/a Peregrine",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "ashby:xapien:hY2I3NjI3YjUyZGE",
+   "title": "Campaign Manager",
+   "company": "Xapien",
+   "location": "Xapien London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/xapien/ad341cee-5256-462d-b08e-acb7627b52da",
+   "posted": "2026-11-12T14:44:45.551+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Digital Insight Technologies Limited trading as Xapien",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
    "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
    "title": "Internal Communications Manager",
    "company": "Multiverse",
@@ -477,6 +977,56 @@
    },
    "source": "ashby",
    "firstSeen": "2026-11-12T14:05:59.575+00:00"
+  },
+  {
+   "id": "greenhouse:grafanalabs:cy82MjU0MjgyMDA0",
+   "title": "Product Marketing Operations Manager | UK | Remote",
+   "company": "Grafana Labs",
+   "location": "United Kingdom (Remote)",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6254282004",
+   "posted": "2026-11-10T13:29:54-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Grafana Labs Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
+  },
+  {
+   "id": "pinpoint:davies:NmMyYjRhN2M3Y2M1",
+   "title": "Head of Proposition - Motor",
+   "company": "Davies Group",
+   "location": "Home United Kingdom · Home",
+   "url": "https://davies.pinpointhq.com/en/postings/2eba4e9e-904f-4f3c-8a9b-6c2b4a7c7cc5",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Davies Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-10T03:00:05.718Z"
   }
  ]
 }

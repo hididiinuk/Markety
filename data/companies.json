@@ -1140,6 +1140,398 @@
       "ats": "pinpoint",
       "registerName": "Harts Group ltd.",
       "auto": true
+    },
+    {
+      "name": "HoistGroup",
+      "slug": "HoistGroup",
+      "ats": "smartrecruiters",
+      "registerName": "Hoist Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Hook",
+      "slug": "hook",
+      "ats": "greenhouse",
+      "registerName": "HOOK TECHNOLOGY LTD",
+      "auto": true
+    },
+    {
+      "name": "Hops",
+      "slug": "hops",
+      "ats": "greenhouse",
+      "registerName": "HOPS HQ Limited",
+      "auto": true
+    },
+    {
+      "name": "Howden Group Holdings",
+      "slug": "howden",
+      "ats": "pinpoint",
+      "registerName": "Howden Group Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Hypixel Studios",
+      "slug": "hypixelstudios",
+      "ats": "pinpoint",
+      "registerName": "Hypixel Studios Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ignition Group",
+      "slug": "ignition",
+      "ats": "ashby",
+      "registerName": "Ignition Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Immersive Labs Holdings",
+      "slug": "immersivelabs",
+      "ats": "ashby",
+      "registerName": "Immersive Labs Holdings",
+      "auto": true
+    },
+    {
+      "name": "Impellam Group",
+      "slug": "impellam",
+      "ats": "pinpoint",
+      "registerName": "Impellam Group",
+      "auto": true
+    },
+    {
+      "name": "Impression Digital",
+      "slug": "impressiondigital",
+      "ats": "teamtailor",
+      "registerName": "IMPRESSION DIGITAL LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Indigo",
+      "slug": "indigo",
+      "ats": "greenhouse",
+      "registerName": "Indigo Platform Limited",
+      "auto": true
+    },
+    {
+      "name": "Infinite Group",
+      "slug": "infinite",
+      "ats": "ashby",
+      "registerName": "Infinite Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Insight",
+      "slug": "insight",
+      "ats": "greenhouse",
+      "registerName": "Insight Technology Ltd",
+      "auto": true
+    },
+    {
+      "name": "International Crisis Group",
+      "slug": "crisis",
+      "ats": "pinpoint",
+      "registerName": "International Crisis Group",
+      "auto": true
+    },
+    {
+      "name": "International Medical Group",
+      "slug": "medical",
+      "ats": "pinpoint",
+      "registerName": "International Medical Group Limited",
+      "auto": true
+    },
+    {
+      "name": "INTEROP.IO UK",
+      "slug": "interopio",
+      "ats": "pinpoint",
+      "registerName": "INTEROP.IO UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Interrupt Labs",
+      "slug": "interruptlabs",
+      "ats": "pinpoint",
+      "registerName": "Interrupt Labs Ltd",
+      "auto": true
+    },
+    {
+      "name": "Isomorphic Labs",
+      "slug": "isomorphiclabs",
+      "ats": "greenhouse",
+      "registerName": "Isomorphic Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Itchen Group Holdings",
+      "slug": "itchen",
+      "ats": "pinpoint",
+      "registerName": "Itchen Group Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "January Group",
+      "slug": "january",
+      "ats": "ashby",
+      "registerName": "January Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Jellyfish Group",
+      "slug": "jellyfish",
+      "ats": "ashby",
+      "registerName": "Jellyfish Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "JSK Consulting services",
+      "slug": "jskconsulting",
+      "ats": "pinpoint",
+      "registerName": "JSK Consulting services ltd",
+      "auto": true
+    },
+    {
+      "name": "Juno",
+      "slug": "juno",
+      "ats": "greenhouse",
+      "registerName": "Juno Media Limited",
+      "auto": true
+    },
+    {
+      "name": "Kalibrate",
+      "slug": "kalibrate",
+      "ats": "recruitee",
+      "registerName": "Kalibrate Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Kingston",
+      "slug": "kingston",
+      "ats": "greenhouse",
+      "registerName": "KINGSTON TECHNOLOGY EUROPE CO LLP",
+      "auto": true
+    },
+    {
+      "name": "Kobalt Music Group",
+      "slug": "kobaltmusic",
+      "ats": "pinpoint",
+      "registerName": "Kobalt Music Group Limited",
+      "auto": true
+    },
+    {
+      "name": "KUBRICK GROUP",
+      "slug": "kubrickgroup",
+      "ats": "pinpoint",
+      "registerName": "KUBRICK GROUP LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Latent Labs",
+      "slug": "latentlabs",
+      "ats": "ashby",
+      "registerName": "Latent Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Latent",
+      "slug": "latent",
+      "ats": "greenhouse",
+      "registerName": "Latent Technology Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lattice",
+      "slug": "lattice",
+      "ats": "greenhouse",
+      "registerName": "Lattice Labs Ltd.",
+      "auto": true
+    },
+    {
+      "name": "SILHOUETTE UK",
+      "slug": "silhouette",
+      "ats": "lever",
+      "registerName": "LIGHTSOUT MEDIA LTD T/A SILHOUETTE UK",
+      "auto": true
+    },
+    {
+      "name": "Linnk Group",
+      "slug": "linnk",
+      "ats": "pinpoint",
+      "registerName": "Linnk Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Lucid Games",
+      "slug": "lucidgames",
+      "ats": "recruitee",
+      "registerName": "Lucid Games Ltd",
+      "auto": true
+    },
+    {
+      "name": "Magic",
+      "slug": "magic",
+      "ats": "greenhouse",
+      "registerName": "MAGIC TECH LTD",
+      "auto": true
+    },
+    {
+      "name": "Main Capital Partners UK",
+      "slug": "maincapitalpartners",
+      "ats": "pinpoint",
+      "registerName": "Main Capital Partners UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Marathon Capital",
+      "slug": "marathoncapital",
+      "ats": "pinpoint",
+      "registerName": "Marathon Capital Ltd",
+      "auto": true
+    },
+    {
+      "name": "Marks and Spencer Group",
+      "slug": "marksandspencer",
+      "ats": "pinpoint",
+      "registerName": "Marks and Spencer Group Plc",
+      "auto": true
+    },
+    {
+      "name": "Maven - Technology",
+      "slug": "maventechnology",
+      "ats": "greenhouse",
+      "registerName": "Maven Technology Limited",
+      "auto": true
+    },
+    {
+      "name": "Maxwell",
+      "slug": "maxwell",
+      "ats": "greenhouse",
+      "registerName": "MAXWELL TECH SOLUTIONS LTD",
+      "auto": true
+    },
+    {
+      "name": "Mears Group",
+      "slug": "mearsgroup",
+      "ats": "pinpoint",
+      "registerName": "Mears Group PLC",
+      "auto": true
+    },
+    {
+      "name": "Merit Group",
+      "slug": "merit",
+      "ats": "ashby",
+      "registerName": "Merit Group Plc",
+      "auto": true
+    },
+    {
+      "name": "Mesh",
+      "slug": "mesh",
+      "ats": "greenhouse",
+      "registerName": "MESH AI LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Metropolis International Group",
+      "slug": "metropolis",
+      "ats": "pinpoint",
+      "registerName": "Metropolis International Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mia-Platform",
+      "slug": "miaplatform",
+      "ats": "recruitee",
+      "registerName": "Mia-Platform UK",
+      "auto": true
+    },
+    {
+      "name": "MiQ Digital",
+      "slug": "miqdigital",
+      "ats": "greenhouse",
+      "registerName": "MiQ Digital Limited",
+      "auto": true
+    },
+    {
+      "name": "Morson Group",
+      "slug": "morson",
+      "ats": "pinpoint",
+      "registerName": "Morson Group",
+      "auto": true
+    },
+    {
+      "name": "Multiverse Group",
+      "slug": "multiverse",
+      "ats": "ashby",
+      "registerName": "Multiverse Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Nascent Group",
+      "slug": "nascent",
+      "ats": "ashby",
+      "registerName": "Nascent Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "NATIONAL",
+      "slug": "national",
+      "ats": "greenhouse",
+      "registerName": "National Bank Financial Inc.",
+      "auto": true
+    },
+    {
+      "name": "NCC Group",
+      "slug": "nccgroup",
+      "ats": "pinpoint",
+      "registerName": "NCC Group plc",
+      "auto": true
+    },
+    {
+      "name": "NECTAR GROUP",
+      "slug": "nectar",
+      "ats": "ashby",
+      "registerName": "NECTAR GROUP LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Capital on Tap",
+      "slug": "capitalontap",
+      "ats": "greenhouse",
+      "registerName": "New Wave Capital Ltd t/a Capital on Tap",
+      "auto": true
+    },
+    {
+      "name": "Newly Weds Foods",
+      "slug": "newlywedsfoods",
+      "ats": "pinpoint",
+      "registerName": "Newly Weds Foods Limited",
+      "auto": true
+    },
+    {
+      "name": "NEXT Ventures",
+      "slug": "nextventures",
+      "ats": "recruitee",
+      "registerName": "Next Ventures Limited",
+      "auto": true
+    },
+    {
+      "name": "Nexxen Group",
+      "slug": "nexxen",
+      "ats": "ashby",
+      "registerName": "Nexxen Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "NIRAS Group (UK)",
+      "slug": "niras",
+      "ats": "pinpoint",
+      "registerName": "NIRAS Group (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "August",
+      "slug": "august",
+      "ats": "ashby",
+      "registerName": "NM Five Group Limited t/a August",
+      "auto": true
     }
   ]
 }
