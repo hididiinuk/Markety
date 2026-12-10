@@ -1,0 +1,25 @@
+{
+ "registerDate": "2026-12-09",
+ "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
+ "organisations": 127604,
+ "routes": [
+  "Skilled Worker",
+  "Tier 2 Ministers of Religion",
+  "Global Business Mobility: UK Expansion Worker",
+  "Creative Worker",
+  "Global Business Mobility: Senior or Specialist Worker",
+  "International Agreement",
+  "Scale-up",
+  "Global Business Mobility: Graduate Trainee",
+  "Global Business Mobility: Service Supplier",
+  "Charity Worker",
+  "Religious Worker",
+  "International Sportsperson",
+  "Government Authorised Exchange",
+  "Seasonal Worker",
+  "Global Business Mobility: Secondment Worker",
+  "Intra-company Routes",
+  "Intra Company Transfers (ICT)",
+  "Tier 2 General"
+ ]
+}

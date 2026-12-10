@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-10T00:50:41.803Z",
+ "startedAt": "2026-12-10T01:11:56.551Z",
  "companies": [
   {
    "name": "Monzo",
@@ -30,7 +30,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
   },
   {
    "name": "Synthesia",
@@ -107,7 +107,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "Marshmallow",
@@ -168,7 +168,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "Onfido",
@@ -179,7 +179,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "Unmind",
@@ -190,7 +190,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: no jobs; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: no jobs; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "Bloom & Wild",
@@ -201,7 +201,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   },
   {
    "name": "Gousto",
@@ -212,7 +212,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 404"
   },
   {
    "name": "Snyk",
@@ -233,7 +233,7 @@
    },
    "ats": null,
    "jobsFound": 0,
-   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: HTTP 429"
+   "problem": "Careers page not found: greenhouse: HTTP 404; ashby: HTTP 404; lever: HTTP 404; lever-eu: HTTP 404; workable: no jobs"
   }
  ],
  "skipped": {
@@ -245,6 +245,6 @@
   "url": "https://assets.publishing.service.gov.uk/media/6b191bc3011dafcc5116683c/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-09.csv",
   "organisations": 142654
  },
- "finishedAt": "2026-12-10T00:50:49.250Z",
+ "finishedAt": "2026-12-10T01:12:12.512Z",
  "kept": 27
 }
