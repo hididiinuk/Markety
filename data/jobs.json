@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-10T18:25:06.717Z",
+ "generatedAt": "2026-12-11T09:16:21.947Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "smartrecruiters:FrasersGroup:AwMDE2NjU5NjQ1Mw",
+   "title": "Influencer Lead",
+   "company": "Frasers Group",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000166596453",
+   "posted": "2026-12-11T08:12:45.773Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
   {
    "id": "adzuna:ferrero:yY2U9NWE1NWQ4ZmY",
    "title": "Senior Brand Manager - Premium Chocolate Seasonal & Exclusive Range | FTC 6 Months",
@@ -3039,31 +3064,6 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
-   "id": "oracle:sainsburys:b2IvNDAwMTAxNDQ1",
-   "title": "SEO Lead - 12m FTC",
-   "company": "Sainsbury's",
-   "location": "London, London, United Kingdom",
-   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101445",
-   "posted": "2026-12-04T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "J Sainsbury Plc",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "oracle",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
    "id": "smartrecruiters:TelefonicaTech:MDAwMTY1MDYzNDE5",
    "title": "Marketing Manager - Technology - Cyber Security",
    "company": "Telefonica Tech",
@@ -3789,12 +3789,87 @@
    "firstSeen": "2026-11-12T14:05:59.575+00:00"
   },
   {
-   "id": "greenhouse:grafanalabs:cy82MjU0MjgyMDA0",
-   "title": "Product Marketing Operations Manager | UK | Remote",
-   "company": "Grafana Labs",
-   "location": "United Kingdom (Remote)",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6254282004",
-   "posted": "2026-11-10T13:29:54-05:00",
+   "id": "greenhouse:akqa:9qaWQ9ODM3ODA2Ng",
+   "title": "Communications Manager",
+   "company": "AKQA",
+   "location": "London",
+   "url": "https://www.akqa.com/jobs/8378066/?gh_jid=8378066",
+   "posted": "2026-11-11T06:23:18-05:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "AKQA Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:ageuk:zNzc4NGVmYThiOTQ",
+   "title": "Marketing Manager",
+   "company": "Age UK",
+   "location": "Blackpool · Blackpool",
+   "url": "https://ageuk.pinpointhq.com/en/postings/7b02f226-6c0c-48cc-8bfb-37784efa8b94",
+   "posted": null,
+   "salaryMin": 71000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Age UK",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:ageuk:5NDY2NGY1ZmFiN2Y",
+   "title": "Marketing Executive",
+   "company": "Age UK",
+   "location": "Blackpool · Blackpool",
+   "url": "https://ageuk.pinpointhq.com/en/postings/1b5a86de-49bf-4efa-ab46-94664f5fab7f",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Age UK",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:algomarketing:kyMmE1OWI1ZDkwNQ",
+   "title": "Product Marketing Manager - French Market - Remote",
+   "company": "Algomarketing",
+   "location": "EMEA - Flexible Locations · London ",
+   "url": "https://algomarketing.pinpointhq.com/en/postings/dc7f9565-c4eb-4451-98af-922a59b5d905",
+   "posted": null,
    "salaryMin": null,
    "code": "2432",
    "codeName": "Marketing and commercial managers",
@@ -3806,12 +3881,112 @@
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Grafana Labs Ltd",
+    "name": "Algomarketing Ltd",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:algomarketing:YxOWFmOGMxMjY4NA",
+   "title": "Digital Program Lead - B2B SaaS",
+   "company": "Algomarketing",
+   "location": "EMEA - Flexible Locations · London ",
+   "url": "https://algomarketing.pinpointhq.com/en/postings/ca010dc9-23bc-4480-bae9-619af8c12684",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Algomarketing Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:algomarketing:czYjA5MzM5Y2E3NA",
+   "title": "Field Marketer - UK",
+   "company": "Algomarketing",
+   "location": "UK · Remote / Hybrid / Onsite",
+   "url": "https://algomarketing.pinpointhq.com/en/postings/639c62d8-d8c6-4624-bc6d-73b09339ca74",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Algomarketing Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:algomarketing:EwYTEzMjg4MmQ4Zg",
+   "title": "EMEA Partner Marketing Manager, Group Accounts",
+   "company": "Algomarketing",
+   "location": "UK · Remote / Hybrid / Onsite",
+   "url": "https://algomarketing.pinpointhq.com/en/postings/f177d731-92a8-4c0a-aba0-a0a132882d8f",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Algomarketing Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
+  },
+  {
+   "id": "pinpoint:algomarketing:FiNzNlMzI4YWM0Yg",
+   "title": "Forward Deployed Marketer, Marketing Operations and Campaigns",
+   "company": "Algomarketing",
+   "location": "UK · Remote / Hybrid / Onsite",
+   "url": "https://algomarketing.pinpointhq.com/en/postings/e83a5c39-12e5-4c1a-847a-1b73e328ac4b",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Algomarketing Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-11T09:14:07.715Z"
   },
   {
    "id": "pinpoint:refybeauty:ZjNGFjMmRkODQ0Zg",

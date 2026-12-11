@@ -2799,6 +2799,524 @@
       "ats": "pinpoint",
       "registerName": "AMICA HOLDINGS LIMITED",
       "auto": true
+    },
+    {
+      "name": "Amphenol",
+      "slug": "amphenol",
+      "ats": "workable",
+      "registerName": "Amphenol Limited",
+      "auto": true
+    },
+    {
+      "name": "Analysys Mason",
+      "slug": "analysysmason",
+      "ats": "pinpoint",
+      "registerName": "Analysys Mason Limited",
+      "auto": true
+    },
+    {
+      "name": "Analytic Partners U.K.",
+      "slug": "analyticpartners",
+      "ats": "lever",
+      "registerName": "Analytic Partners U.K. Limited",
+      "auto": true
+    },
+    {
+      "name": "Anaplan",
+      "slug": "anaplan",
+      "ats": "greenhouse",
+      "registerName": "Anaplan Limited",
+      "auto": true
+    },
+    {
+      "name": "ANCEP",
+      "slug": "ancep",
+      "ats": "ashby",
+      "registerName": "ANCEP LTD",
+      "auto": true
+    },
+    {
+      "name": "ANDigital",
+      "slug": "ANDigital",
+      "ats": "smartrecruiters",
+      "registerName": "ANDigital Limited",
+      "auto": true
+    },
+    {
+      "name": "ANDRITZ",
+      "slug": "andritz",
+      "ats": "pinpoint",
+      "registerName": "ANDRITZ Limited",
+      "auto": true
+    },
+    {
+      "name": "Andromeda",
+      "slug": "andromeda",
+      "ats": "ashby",
+      "registerName": "Andromeda Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ankorstore",
+      "slug": "ankorstore",
+      "ats": "ashby",
+      "registerName": "Ankorstore Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ann Summers",
+      "slug": "annsummers",
+      "ats": "pinpoint",
+      "registerName": "Ann Summers Ltd",
+      "auto": true
+    },
+    {
+      "name": "Anomali",
+      "slug": "anomali",
+      "ats": "lever",
+      "registerName": "Anomali Ltd",
+      "auto": true
+    },
+    {
+      "name": "Anomaly UK",
+      "slug": "anomaly",
+      "ats": "lever",
+      "registerName": "Anomaly UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Anterior",
+      "slug": "anterior",
+      "ats": "ashby",
+      "registerName": "Anterior LTD",
+      "auto": true
+    },
+    {
+      "name": "Anthropic",
+      "slug": "anthropic",
+      "ats": "greenhouse",
+      "registerName": "Anthropic Limited",
+      "auto": true
+    },
+    {
+      "name": "Antithesis UK",
+      "slug": "antithesis",
+      "ats": "ashby",
+      "registerName": "Antithesis UK Limited",
+      "auto": true
+    },
+    {
+      "name": "AnyVan",
+      "slug": "anyvan",
+      "ats": "ashby",
+      "registerName": "AnyVan Ltd",
+      "auto": true
+    },
+    {
+      "name": "Anywhereworks",
+      "slug": "anywhereworks",
+      "ats": "pinpoint",
+      "registerName": "Anywhereworks Ltd",
+      "auto": true
+    },
+    {
+      "name": "Apadmi",
+      "slug": "apadmi",
+      "ats": "greenhouse",
+      "registerName": "Apadmi Limited",
+      "auto": true
+    },
+    {
+      "name": "Apertum Online",
+      "slug": "apertumonline",
+      "ats": "greenhouse",
+      "registerName": "APERTUM ONLINE LTD",
+      "auto": true
+    },
+    {
+      "name": "Appen",
+      "slug": "appen",
+      "ats": "greenhouse",
+      "registerName": "Appen (Europe) LTD",
+      "auto": true
+    },
+    {
+      "name": "Appinio",
+      "slug": "appinio",
+      "ats": "greenhouse",
+      "registerName": "Appinio Limited",
+      "auto": true
+    },
+    {
+      "name": "Appspace",
+      "slug": "appspace",
+      "ats": "greenhouse",
+      "registerName": "Appspace Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "Appvia",
+      "slug": "appvia",
+      "ats": "pinpoint",
+      "registerName": "Appvia Ltd",
+      "auto": true
+    },
+    {
+      "name": "AppViewX",
+      "slug": "appviewx",
+      "ats": "greenhouse",
+      "registerName": "AppviewX Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Appzen UK",
+      "slug": "appzen",
+      "ats": "lever",
+      "registerName": "Appzen UK LTD",
+      "auto": true
+    },
+    {
+      "name": "April Holdings",
+      "slug": "april",
+      "ats": "ashby",
+      "registerName": "April Holdings Ltd",
+      "auto": true
+    },
+    {
+      "name": "Aptem",
+      "slug": "aptem",
+      "ats": "pinpoint",
+      "registerName": "Aptem Ltd",
+      "auto": true
+    },
+    {
+      "name": "Aquatic Deepwater",
+      "slug": "aquaticdeepwater",
+      "ats": "pinpoint",
+      "registerName": "Aquatic Deepwater Ltd",
+      "auto": true
+    },
+    {
+      "name": "Aquent LLC",
+      "slug": "aquent",
+      "ats": "pinpoint",
+      "registerName": "Aquent LLC",
+      "auto": true
+    },
+    {
+      "name": "Aramark",
+      "slug": "Aramark",
+      "ats": "smartrecruiters",
+      "registerName": "Aramark Ltd",
+      "auto": true
+    },
+    {
+      "name": "Arcadis",
+      "slug": "arcadis",
+      "ats": "pinpoint",
+      "registerName": "Arcadis LLP",
+      "auto": true
+    },
+    {
+      "name": "Arista Networks",
+      "slug": "AristaNetworks",
+      "ats": "smartrecruiters",
+      "registerName": "ARISTA NETWORKS UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Armira UK",
+      "slug": "armira",
+      "ats": "ashby",
+      "registerName": "Armira UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Arondite",
+      "slug": "arondite",
+      "ats": "pinpoint",
+      "registerName": "Arondite Ltd",
+      "auto": true
+    },
+    {
+      "name": "Arrow Global",
+      "slug": "arrowglobal",
+      "ats": "pinpoint",
+      "registerName": "Arrow Global Limited",
+      "auto": true
+    },
+    {
+      "name": "ART.SY UK,",
+      "slug": "artsy",
+      "ats": "ashby",
+      "registerName": "ART.SY UK, LTD",
+      "auto": true
+    },
+    {
+      "name": "ARTERA",
+      "slug": "artera",
+      "ats": "lever",
+      "registerName": "ARTERA LTD",
+      "auto": true
+    },
+    {
+      "name": "Articulate International",
+      "slug": "articulate",
+      "ats": "lever",
+      "registerName": "Articulate International Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ascenti Physio",
+      "slug": "ascentiphysio",
+      "ats": "greenhouse",
+      "registerName": "Ascenti Physio Limited",
+      "auto": true
+    },
+    {
+      "name": "Ashoka Services",
+      "slug": "ashoka",
+      "ats": "lever",
+      "registerName": "Ashoka Services Ltd",
+      "auto": true
+    },
+    {
+      "name": "ASM",
+      "slug": "asm",
+      "ats": "greenhouse",
+      "registerName": "ASM Limited T/A West Nine Food & Wine",
+      "auto": true
+    },
+    {
+      "name": "ASOS",
+      "slug": "ASOS",
+      "ats": "smartrecruiters",
+      "registerName": "ASOS.com",
+      "auto": true
+    },
+    {
+      "name": "Asset Reality",
+      "slug": "assetreality",
+      "ats": "greenhouse",
+      "registerName": "Asset Reality Ltd",
+      "auto": true
+    },
+    {
+      "name": "ASSOCIATION OF INTERNATIONAL CERTIFIED PROFESSIONAL ACCOUNTANTS (UK)",
+      "slug": "ASSOCIATIONOFINTERNATIONALCERTIFIEDPROFESSIONALACCOUNTANTSUK",
+      "ats": "smartrecruiters",
+      "registerName": "Association of International Certified Professional Accountants (UK)",
+      "auto": true
+    },
+    {
+      "name": "Astreya",
+      "slug": "astreya",
+      "ats": "lever",
+      "registerName": "Astreya Limited",
+      "auto": true
+    },
+    {
+      "name": "Ataccama UK",
+      "slug": "ataccama",
+      "ats": "lever",
+      "registerName": "Ataccama UK Ltd.",
+      "auto": true
+    },
+    {
+      "name": "ATHENEUM",
+      "slug": "atheneum",
+      "ats": "pinpoint",
+      "registerName": "ATHENEUM LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Atlas Air",
+      "slug": "atlasair",
+      "ats": "greenhouse",
+      "registerName": "Atlas Air, Inc",
+      "auto": true
+    },
+    {
+      "name": "Attentive Mobile UK",
+      "slug": "attentivemobile",
+      "ats": "pinpoint",
+      "registerName": "Attentive Mobile UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Attio",
+      "slug": "attio",
+      "ats": "ashby",
+      "registerName": "Attio Limited",
+      "auto": true
+    },
+    {
+      "name": "Audinate",
+      "slug": "audinate",
+      "ats": "lever",
+      "registerName": "Audinate Ltd",
+      "auto": true
+    },
+    {
+      "name": "Audiomob",
+      "slug": "audiomob",
+      "ats": "greenhouse",
+      "registerName": "AudioMob",
+      "auto": true
+    },
+    {
+      "name": "Aura",
+      "slug": "aura",
+      "ats": "greenhouse",
+      "registerName": "Aura Financial LLP",
+      "auto": true
+    },
+    {
+      "name": "AutogenAI",
+      "slug": "autogenai",
+      "ats": "greenhouse",
+      "registerName": "AutogenAI Ltd",
+      "auto": true
+    },
+    {
+      "name": "Autolomous",
+      "slug": "autolomous",
+      "ats": "pinpoint",
+      "registerName": "Autolomous Ltd",
+      "auto": true
+    },
+    {
+      "name": "Autosmart International",
+      "slug": "autosmart",
+      "ats": "pinpoint",
+      "registerName": "Autosmart International Ltd",
+      "auto": true
+    },
+    {
+      "name": "Autotrader",
+      "slug": "autotrader",
+      "ats": "greenhouse",
+      "registerName": "Autotrader Limited",
+      "auto": true
+    },
+    {
+      "name": "Avado",
+      "slug": "avadolearning",
+      "ats": "greenhouse",
+      "registerName": "Avado Learning Limited",
+      "auto": true
+    },
+    {
+      "name": "Avantis Marine",
+      "slug": "avantismarine",
+      "ats": "pinpoint",
+      "registerName": "Avantis Marine Limited",
+      "auto": true
+    },
+    {
+      "name": "Aveni",
+      "slug": "aveni",
+      "ats": "ashby",
+      "registerName": "Aveni Ltd",
+      "auto": true
+    },
+    {
+      "name": "Avida Supported Living",
+      "slug": "avida",
+      "ats": "ashby",
+      "registerName": "Avida LTD trading as Avida Supported Living",
+      "auto": true
+    },
+    {
+      "name": "Avove",
+      "slug": "avove",
+      "ats": "pinpoint",
+      "registerName": "Avove Ltd",
+      "auto": true
+    },
+    {
+      "name": "Awin",
+      "slug": "awin",
+      "ats": "greenhouse",
+      "registerName": "Awin Ltd",
+      "auto": true
+    },
+    {
+      "name": "Axicom",
+      "slug": "axicom",
+      "ats": "greenhouse",
+      "registerName": "AxiCom Limited",
+      "auto": true
+    },
+    {
+      "name": "Axion (uk)",
+      "slug": "axion",
+      "ats": "ashby",
+      "registerName": "Axion (uk) ltd",
+      "auto": true
+    },
+    {
+      "name": "Ayming",
+      "slug": "Ayming",
+      "ats": "smartrecruiters",
+      "registerName": "Ayming UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Azets Holdings",
+      "slug": "azets",
+      "ats": "pinpoint",
+      "registerName": "Azets Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "B-Stock",
+      "slug": "bstocksolutions",
+      "ats": "greenhouse",
+      "registerName": "B-Stock Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "B2C2",
+      "slug": "b2c2",
+      "ats": "greenhouse",
+      "registerName": "B2C2 Ltd",
+      "auto": true
+    },
+    {
+      "name": "Back Market UK",
+      "slug": "backmarket",
+      "ats": "ashby",
+      "registerName": "Back Market UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Bactobio",
+      "slug": "bactobio",
+      "ats": "pinpoint",
+      "registerName": "Bactobio Ltd",
+      "auto": true
+    },
+    {
+      "name": "Baillie Gifford",
+      "slug": "bailliegifford",
+      "ats": "pinpoint",
+      "registerName": "Baillie Gifford",
+      "auto": true
+    },
+    {
+      "name": "Baily Garner",
+      "slug": "bailygarner",
+      "ats": "pinpoint",
+      "registerName": "Baily Garner LLP",
+      "auto": true
+    },
+    {
+      "name": "BakerHicks",
+      "slug": "bakerhicks",
+      "ats": "greenhouse",
+      "registerName": "Baker Hicks Limited",
+      "auto": true
     }
   ]
 }
