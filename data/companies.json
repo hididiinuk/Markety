@@ -3317,6 +3317,307 @@
       "ats": "greenhouse",
       "registerName": "Baker Hicks Limited",
       "auto": true
+    },
+    {
+      "name": "Balchem",
+      "slug": "balchem",
+      "ats": "recruitee",
+      "registerName": "Balchem Limited",
+      "auto": true
+    },
+    {
+      "name": "Bamford Collection",
+      "slug": "bamfordcollection",
+      "ats": "teamtailor",
+      "registerName": "Bamford Collection Limited",
+      "auto": true
+    },
+    {
+      "name": "Oscar Health",
+      "slug": "oscar",
+      "ats": "greenhouse",
+      "registerName": "BAO YAN T/A OSCAR",
+      "auto": true
+    },
+    {
+      "name": "BARK",
+      "slug": "bark",
+      "ats": "greenhouse",
+      "registerName": "Bark.com Global Limited",
+      "auto": true
+    },
+    {
+      "name": "Barnes International",
+      "slug": "barnes",
+      "ats": "ashby",
+      "registerName": "Barnes International Limited",
+      "auto": true
+    },
+    {
+      "name": "Barrie Knitwear",
+      "slug": "barrieknitwear",
+      "ats": "teamtailor",
+      "registerName": "Barrie Knitwear Ltd",
+      "auto": true
+    },
+    {
+      "name": "Basis",
+      "slug": "basis",
+      "ats": "lever",
+      "registerName": "Basis Ltd",
+      "auto": true
+    },
+    {
+      "name": "Bath College",
+      "slug": "bathcollege",
+      "ats": "pinpoint",
+      "registerName": "Bath College",
+      "auto": true
+    },
+    {
+      "name": "Baya Systems",
+      "slug": "bayasystems",
+      "ats": "greenhouse",
+      "registerName": "Baya Systems Limited",
+      "auto": true
+    },
+    {
+      "name": "Bazaarvoice",
+      "slug": "bazaarvoice",
+      "ats": "lever",
+      "registerName": "Bazaarvoice Limited",
+      "auto": true
+    },
+    {
+      "name": "Beamup",
+      "slug": "beamup",
+      "ats": "greenhouse",
+      "registerName": "Beam up Ltd",
+      "auto": true
+    },
+    {
+      "name": "Beamery",
+      "slug": "beamery",
+      "ats": "ashby",
+      "registerName": "Beamery Ltd",
+      "auto": true
+    },
+    {
+      "name": "Beauhurst",
+      "slug": "beauhurst",
+      "ats": "greenhouse",
+      "registerName": "Beauhurst",
+      "auto": true
+    },
+    {
+      "name": "Bedell Cristin",
+      "slug": "bedellcristin",
+      "ats": "pinpoint",
+      "registerName": "Bedell Cristin",
+      "auto": true
+    },
+    {
+      "name": "Behavox",
+      "slug": "behavox",
+      "ats": "greenhouse",
+      "registerName": "Behavox Ltd",
+      "auto": true
+    },
+    {
+      "name": "Benchling UK",
+      "slug": "benchling",
+      "ats": "ashby",
+      "registerName": "Benchling UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Benivo",
+      "slug": "Benivo",
+      "ats": "smartrecruiters",
+      "registerName": "Benivo",
+      "auto": true
+    },
+    {
+      "name": "Bennetts International",
+      "slug": "bennetts",
+      "ats": "pinpoint",
+      "registerName": "Bennetts International",
+      "auto": true
+    },
+    {
+      "name": "Berlin Packaging",
+      "slug": "berlinpackaging",
+      "ats": "greenhouse",
+      "registerName": "Berlin Packaging",
+      "auto": true
+    },
+    {
+      "name": "BetterUp UK",
+      "slug": "betterup",
+      "ats": "ashby",
+      "registerName": "BetterUp UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Beyond",
+      "slug": "beyond",
+      "ats": "greenhouse",
+      "registerName": "Beyond Health Limited",
+      "auto": true
+    },
+    {
+      "name": "BeyondMath",
+      "slug": "beyondmath",
+      "ats": "ashby",
+      "registerName": "BeyondMath Ltd",
+      "auto": true
+    },
+    {
+      "name": "BeZero Carbon",
+      "slug": "bezerocarbon",
+      "ats": "pinpoint",
+      "registerName": "BeZero Carbon Ltd",
+      "auto": true
+    },
+    {
+      "name": "BigChange",
+      "slug": "bigchange",
+      "ats": "pinpoint",
+      "registerName": "BigChange Limited",
+      "auto": true
+    },
+    {
+      "name": "Billups",
+      "slug": "billups",
+      "ats": "ashby",
+      "registerName": "Billups Limited",
+      "auto": true
+    },
+    {
+      "name": "Binance",
+      "slug": "binance",
+      "ats": "greenhouse",
+      "registerName": "Binance Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "biomodal",
+      "slug": "biomodal",
+      "ats": "greenhouse",
+      "registerName": "Biomodal Limited",
+      "auto": true
+    },
+    {
+      "name": "Biorelate",
+      "slug": "biorelate",
+      "ats": "pinpoint",
+      "registerName": "Biorelate Ltd",
+      "auto": true
+    },
+    {
+      "name": "Planet Organic",
+      "slug": "planetorganic",
+      "ats": "pinpoint",
+      "registerName": "Bioren Ltd trading as Planet Organic",
+      "auto": true
+    },
+    {
+      "name": "Birketts",
+      "slug": "birketts",
+      "ats": "pinpoint",
+      "registerName": "Birketts LLP",
+      "auto": true
+    },
+    {
+      "name": "Bisnow",
+      "slug": "bisnow",
+      "ats": "lever",
+      "registerName": "Bisnow Ltd",
+      "auto": true
+    },
+    {
+      "name": "bit.bio",
+      "slug": "bitbio",
+      "ats": "greenhouse",
+      "registerName": "Bit Bio Limited",
+      "auto": true
+    },
+    {
+      "name": "Blend360",
+      "slug": "Blend360",
+      "ats": "smartrecruiters",
+      "registerName": "Blend360 UK Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Blinq",
+      "slug": "blinq",
+      "ats": "lever",
+      "registerName": "Blinq Ltd",
+      "auto": true
+    },
+    {
+      "name": "Blue Light Card",
+      "slug": "bluelightcard",
+      "ats": "pinpoint",
+      "registerName": "Blue Light Card Limited",
+      "auto": true
+    },
+    {
+      "name": "Blue Zoo Productions",
+      "slug": "BlueZooProductions",
+      "ats": "smartrecruiters",
+      "registerName": "Blue Zoo Productions Ltd",
+      "auto": true
+    },
+    {
+      "name": "BlueOptima",
+      "slug": "BlueOptima",
+      "ats": "smartrecruiters",
+      "registerName": "BlueOptima Limited",
+      "auto": true
+    },
+    {
+      "name": "Board Intelligence",
+      "slug": "boardintelligence",
+      "ats": "lever",
+      "registerName": "Board Intelligence Ltd",
+      "auto": true
+    },
+    {
+      "name": "Boltz",
+      "slug": "boltz",
+      "ats": "ashby",
+      "registerName": "Boltz Ltd",
+      "auto": true
+    },
+    {
+      "name": "Bone Daddies",
+      "slug": "BoneDaddies",
+      "ats": "smartrecruiters",
+      "registerName": "Bone Daddies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Boomi Corporation",
+      "slug": "boomi",
+      "ats": "pinpoint",
+      "registerName": "Boomi Corporation Limited",
+      "auto": true
+    },
+    {
+      "name": "Botify",
+      "slug": "botify",
+      "ats": "pinpoint",
+      "registerName": "Botify Limited",
+      "auto": true
+    },
+    {
+      "name": "Bounteous UK",
+      "slug": "bounteous",
+      "ats": "lever",
+      "registerName": "Bounteous UK Ltd",
+      "auto": true
     }
   ]
 }
