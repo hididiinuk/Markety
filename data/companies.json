@@ -3618,6 +3618,328 @@
       "ats": "lever",
       "registerName": "Bounteous UK Ltd",
       "auto": true
+    },
+    {
+      "name": "Brabners",
+      "slug": "Brabners",
+      "ats": "smartrecruiters",
+      "registerName": "Brabners LLP",
+      "auto": true
+    },
+    {
+      "name": "Brainco",
+      "slug": "brainco",
+      "ats": "ashby",
+      "registerName": "Brainco limited",
+      "auto": true
+    },
+    {
+      "name": "BrainStation",
+      "slug": "brainstation",
+      "ats": "greenhouse",
+      "registerName": "BRAINSTATION LEARNING LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Brandpie",
+      "slug": "brandpie",
+      "ats": "teamtailor",
+      "registerName": "Brandpie Limited",
+      "auto": true
+    },
+    {
+      "name": "Brands2Life",
+      "slug": "brands2life",
+      "ats": "pinpoint",
+      "registerName": "Brands2Life Limited",
+      "auto": true
+    },
+    {
+      "name": "Brave Bison",
+      "slug": "BraveBison",
+      "ats": "smartrecruiters",
+      "registerName": "Brave Bison Limited",
+      "auto": true
+    },
+    {
+      "name": "Braze",
+      "slug": "braze",
+      "ats": "greenhouse",
+      "registerName": "Braze Limited",
+      "auto": true
+    },
+    {
+      "name": "Brightmode",
+      "slug": "brightmode",
+      "ats": "greenhouse",
+      "registerName": "BRIGHT MODE LTD",
+      "auto": true
+    },
+    {
+      "name": "BROTHER HOLDINGS",
+      "slug": "brother",
+      "ats": "pinpoint",
+      "registerName": "BROTHER HOLDINGS LTD",
+      "auto": true
+    },
+    {
+      "name": "Browne Jacobson",
+      "slug": "brownejacobson",
+      "ats": "pinpoint",
+      "registerName": "Browne Jacobson LLP",
+      "auto": true
+    },
+    {
+      "name": "Brunel International UK",
+      "slug": "brunel",
+      "ats": "pinpoint",
+      "registerName": "Brunel International UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Bubble",
+      "slug": "bubble",
+      "ats": "ashby",
+      "registerName": "Bubble Ltd",
+      "auto": true
+    },
+    {
+      "name": "Burson Buchanan",
+      "slug": "bursonbuchanan",
+      "ats": "greenhouse",
+      "registerName": "Burson Buchanan Limited",
+      "auto": true
+    },
+    {
+      "name": "Proxima",
+      "slug": "proxima",
+      "ats": "ashby",
+      "registerName": "BuyingTeam Limited T/A Proxima",
+      "auto": true
+    },
+    {
+      "name": "Buzzacott",
+      "slug": "buzzacott",
+      "ats": "pinpoint",
+      "registerName": "Buzzacott",
+      "auto": true
+    },
+    {
+      "name": "Buzzworks Holdings",
+      "slug": "buzzworks",
+      "ats": "pinpoint",
+      "registerName": "Buzzworks Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Bynder",
+      "slug": "bynder",
+      "ats": "ashby",
+      "registerName": "Bynder Limited",
+      "auto": true
+    },
+    {
+      "name": "Amber",
+      "slug": "amber",
+      "ats": "ashby",
+      "registerName": "Cafe Nar Ltd t/a Amber",
+      "auto": true
+    },
+    {
+      "name": "Cairneagle",
+      "slug": "cairneagle",
+      "ats": "greenhouse",
+      "registerName": "Cairneagle Limited",
+      "auto": true
+    },
+    {
+      "name": "Callosum",
+      "slug": "callosum",
+      "ats": "ashby",
+      "registerName": "Callosum Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cameron Mackintosh",
+      "slug": "cameronmackintosh",
+      "ats": "pinpoint",
+      "registerName": "Cameron Mackintosh Ltd",
+      "auto": true
+    },
+    {
+      "name": "CanDo Laundry Services",
+      "slug": "CanDoLaundryServices",
+      "ats": "smartrecruiters",
+      "registerName": "CanDo Laundry Services",
+      "auto": true
+    },
+    {
+      "name": "Canopius Services",
+      "slug": "canopius",
+      "ats": "pinpoint",
+      "registerName": "Canopius Services Limited",
+      "auto": true
+    },
+    {
+      "name": "Capchase UK",
+      "slug": "capchase",
+      "ats": "ashby",
+      "registerName": "Capchase UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Home Instead",
+      "slug": "homeinstead",
+      "ats": "greenhouse",
+      "registerName": "Carescot Ltd t/a Home Instead",
+      "auto": true
+    },
+    {
+      "name": "Care Staff Solutions",
+      "slug": "CareStaffSolutions",
+      "ats": "smartrecruiters",
+      "registerName": "Carestaff Solutions LTD",
+      "auto": true
+    },
+    {
+      "name": "Carlisle Mencap",
+      "slug": "carlislemencap",
+      "ats": "recruitee",
+      "registerName": "Carlisle Mencap",
+      "auto": true
+    },
+    {
+      "name": "CARMA International",
+      "slug": "carma",
+      "ats": "pinpoint",
+      "registerName": "CARMA International Limited",
+      "auto": true
+    },
+    {
+      "name": "Carmody Groarke",
+      "slug": "carmodygroarke",
+      "ats": "pinpoint",
+      "registerName": "Carmody Groarke Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Cartesian",
+      "slug": "cartesian",
+      "ats": "pinpoint",
+      "registerName": "Cartesian Limited",
+      "auto": true
+    },
+    {
+      "name": "carwow",
+      "slug": "carwow",
+      "ats": "ashby",
+      "registerName": "carwow Ltd.",
+      "auto": true
+    },
+    {
+      "name": "CASTLE HOLDINGS U.K.",
+      "slug": "castle",
+      "ats": "ashby",
+      "registerName": "CASTLE HOLDINGS U.K. LTD.",
+      "auto": true
+    },
+    {
+      "name": "Catapult Sports",
+      "slug": "catapultsports",
+      "ats": "greenhouse",
+      "registerName": "Catapult Sports Limited",
+      "auto": true
+    },
+    {
+      "name": "Redemption Roasters",
+      "slug": "redemptionroasters",
+      "ats": "pinpoint",
+      "registerName": "Catimor Ltd t/a Redemption Roasters",
+      "auto": true
+    },
+    {
+      "name": "Causaly",
+      "slug": "causaly",
+      "ats": "ashby",
+      "registerName": "Causaly Ltd",
+      "auto": true
+    },
+    {
+      "name": "CEDAR HEALTH AND WELLBEING",
+      "slug": "cedarhealthandwellbeing",
+      "ats": "pinpoint",
+      "registerName": "CEDAR HEALTH AND WELLBEING LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Celerion GB",
+      "slug": "celerion",
+      "ats": "lever",
+      "registerName": "Celerion GB Ltd",
+      "auto": true
+    },
+    {
+      "name": "Celonis",
+      "slug": "celonis",
+      "ats": "greenhouse",
+      "registerName": "Celonis Ltd",
+      "auto": true
+    },
+    {
+      "name": "Centre for Effective Altruism UK",
+      "slug": "centreforeffectivealtruism",
+      "ats": "ashby",
+      "registerName": "Centre for Effective Altruism UK",
+      "auto": true
+    },
+    {
+      "name": "Cezanne HR",
+      "slug": "CezanneHR",
+      "ats": "smartrecruiters",
+      "registerName": "Cezanne HR Limited",
+      "auto": true
+    },
+    {
+      "name": "CFC UNDERWRITING",
+      "slug": "cfcunderwriting",
+      "ats": "pinpoint",
+      "registerName": "CFC UNDERWRITING LIMITED",
+      "auto": true
+    },
+    {
+      "name": "CFP Energy (UK)",
+      "slug": "cfpenergy",
+      "ats": "pinpoint",
+      "registerName": "CFP Energy (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Chainguard",
+      "slug": "chainguard",
+      "ats": "greenhouse",
+      "registerName": "Chainguard Ltd",
+      "auto": true
+    },
+    {
+      "name": "Charity Entrepreneurship",
+      "slug": "charityentrepreneurship",
+      "ats": "pinpoint",
+      "registerName": "Charity Entrepreneurship",
+      "auto": true
+    },
+    {
+      "name": "GEEIQ",
+      "slug": "geeiq",
+      "ats": "pinpoint",
+      "registerName": "CHECKPOINT GG LTD/ trading as GEEIQ",
+      "auto": true
+    },
+    {
+      "name": "CHELSEA FC HOLDINGS",
+      "slug": "chelseafc",
+      "ats": "pinpoint",
+      "registerName": "CHELSEA FC HOLDINGS LIMITED",
+      "auto": true
     }
   ]
 }

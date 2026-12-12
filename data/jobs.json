@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:33:41.609Z",
+ "generatedAt": "2026-12-12T18:09:38.620Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -1787,6 +1787,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-12T02:30:04.040Z"
+  },
+  {
+   "id": "teamtailor:bamfordcollection:tY29vcmRpbmF0b3I",
+   "title": "Brand & VM Coordinator",
+   "company": "Bamford Collection",
+   "location": "Moreton-in-Marsh, United Kingdom",
+   "url": "https://careers.bamfordcollection.com/jobs/8866604-brand-vm-coordinator",
+   "posted": "2026-12-10T11:10:05.000Z",
+   "salaryMin": 35000,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "Bamford Collection Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-12T18:06:40.811Z"
   },
   {
    "id": "adzuna:hsbc:yY2U9NWE1NWQ4ZmY",
@@ -5162,13 +5187,38 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
-   "id": "teamtailor:impressiondigital:by1zdHJhdGVnaXN0",
-   "title": "Senior SEO Strategist",
-   "company": "Impression Digital",
-   "location": "Manchester, United Kingdom",
-   "url": "https://careers.impressiondigital.com/jobs/8718614-senior-seo-strategist",
-   "posted": "2026-11-12T15:56:39.000Z",
-   "salaryMin": 37900,
+   "id": "pinpoint:bluelightcard:AwZjM2ZjI2NjhhNw",
+   "title": "Marketing Executive",
+   "company": "Blue Light Card",
+   "location": "Cossington · Cossington",
+   "url": "https://bluelightcard.pinpointhq.com/en/postings/a0e716e5-33d9-4d40-8eb8-00f36f2668a7",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Blue Light Card Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-12T18:06:40.811Z"
+  },
+  {
+   "id": "pinpoint:bluelightcard:FjNThkZGIxNzIzMA",
+   "title": "Member Marketing Manager - Defence Discount Service",
+   "company": "Blue Light Card",
+   "location": "Cossington · Cossington",
+   "url": "https://bluelightcard.pinpointhq.com/en/postings/227cfdf7-aec5-4d80-b13f-1c58ddb17230",
+   "posted": null,
+   "salaryMin": 42000,
    "code": "2432",
    "codeName": "Marketing and commercial managers",
    "codeStatus": "eligible",
@@ -5179,112 +5229,12 @@
    },
    "verdict": "new_entrant",
    "sponsor": {
-    "name": "IMPRESSION DIGITAL LIMITED",
+    "name": "Blue Light Card Limited",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "teamtailor",
-   "firstSeen": "2026-12-10T03:50:30.021Z"
-  },
-  {
-   "id": "teamtailor:impressiondigital:by1zdHJhdGVnaXN0",
-   "title": "Senior SEO Strategist",
-   "company": "Impression Digital",
-   "location": "London, United Kingdom",
-   "url": "https://careers.impressiondigital.com/jobs/8718606-senior-seo-strategist",
-   "posted": "2026-11-12T15:56:15.000Z",
-   "salaryMin": 37900,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "new_entrant",
-   "sponsor": {
-    "name": "IMPRESSION DIGITAL LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "teamtailor",
-   "firstSeen": "2026-12-10T03:50:30.021Z"
-  },
-  {
-   "id": "ashby:xapien:hY2I3NjI3YjUyZGE",
-   "title": "Campaign Manager",
-   "company": "Xapien",
-   "location": "Xapien London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/xapien/ad341cee-5256-462d-b08e-acb7627b52da",
-   "posted": "2026-11-12T14:44:45.551+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Digital Insight Technologies Limited trading as Xapien",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
-   "title": "Internal Communications Manager",
-   "company": "Multiverse",
-   "location": "London · UK",
-   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
-   "posted": "2026-11-12T14:05:59.575+00:00",
-   "salaryMin": null,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Multiverse Group Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-11-12T14:05:59.575+00:00"
-  },
-  {
-   "id": "ashby:multiverse:OWE4MGY2MTVmODAy",
-   "title": "Internal Communications Manager",
-   "company": "Multiverse Group",
-   "location": "London · UK",
-   "url": "https://jobs.ashbyhq.com/multiverse/46e691c0-3042-4118-8d2e-9a80f615f802",
-   "posted": "2026-11-12T14:05:59.575+00:00",
-   "salaryMin": null,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Multiverse Group Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-11-12T14:05:59.575+00:00"
+   "source": "pinpoint",
+   "firstSeen": "2026-12-12T18:06:40.811Z"
   },
   {
    "id": "pinpoint:itchen:MGExODJhNmM5NTc3",
