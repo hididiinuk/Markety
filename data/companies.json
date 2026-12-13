@@ -3940,6 +3940,412 @@
       "ats": "pinpoint",
       "registerName": "CHELSEA FC HOLDINGS LIMITED",
       "auto": true
+    },
+    {
+      "name": "Chisholm Hunter",
+      "slug": "ChisholmHunter",
+      "ats": "smartrecruiters",
+      "registerName": "Chisholm Hunter Limited",
+      "auto": true
+    },
+    {
+      "name": "Ci&T UK",
+      "slug": "ciandt",
+      "ats": "lever",
+      "registerName": "Ci&T UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Cielo Talent",
+      "slug": "cielotalent",
+      "ats": "pinpoint",
+      "registerName": "Cielo Talent Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cinder",
+      "slug": "cinder",
+      "ats": "ashby",
+      "registerName": "Cinder Restaurants Limited T/A Cinder",
+      "auto": true
+    },
+    {
+      "name": "Cintra Corporation UK",
+      "slug": "cintra",
+      "ats": "pinpoint",
+      "registerName": "Cintra Corporation UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cinven",
+      "slug": "cinven",
+      "ats": "pinpoint",
+      "registerName": "Cinven Limited",
+      "auto": true
+    },
+    {
+      "name": "CircuitHub",
+      "slug": "circuithub",
+      "ats": "ashby",
+      "registerName": "CircuitHub Limited",
+      "auto": true
+    },
+    {
+      "name": "Cisilion",
+      "slug": "cisilion",
+      "ats": "pinpoint",
+      "registerName": "Cisilion Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Citian",
+      "slug": "citian",
+      "ats": "greenhouse",
+      "registerName": "CITIAN LTD",
+      "auto": true
+    },
+    {
+      "name": "Citizen UK Holding",
+      "slug": "citizen",
+      "ats": "ashby",
+      "registerName": "Citizen UK Holding Limited",
+      "auto": true
+    },
+    {
+      "name": "City Health Clinic",
+      "slug": "CityHealthClinic",
+      "ats": "smartrecruiters",
+      "registerName": "City Health Clinic Limited",
+      "auto": true
+    },
+    {
+      "name": "Claimsorted",
+      "slug": "claimsorted",
+      "ats": "ashby",
+      "registerName": "Claimsorted Ltd",
+      "auto": true
+    },
+    {
+      "name": "Classic Lodges",
+      "slug": "ClassicLodges",
+      "ats": "smartrecruiters",
+      "registerName": "CLASSIC LODGES LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Clearroute UK",
+      "slug": "clearroute",
+      "ats": "pinpoint",
+      "registerName": "Clearroute UK Limited",
+      "auto": true
+    },
+    {
+      "name": "ClearView Research",
+      "slug": "clearviewresearch",
+      "ats": "pinpoint",
+      "registerName": "ClearView Research",
+      "auto": true
+    },
+    {
+      "name": "Clevry",
+      "slug": "Clevry",
+      "ats": "smartrecruiters",
+      "registerName": "Clevry UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Clifford Chance",
+      "slug": "CliffordChance",
+      "ats": "smartrecruiters",
+      "registerName": "Clifford Chance LLP",
+      "auto": true
+    },
+    {
+      "name": "CloudBees UK",
+      "slug": "cloudbees",
+      "ats": "ashby",
+      "registerName": "CloudBees UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Cloudflare",
+      "slug": "cloudflare",
+      "ats": "greenhouse",
+      "registerName": "Cloudflare Limited",
+      "auto": true
+    },
+    {
+      "name": "Cloudinary UK",
+      "slug": "cloudinary",
+      "ats": "lever",
+      "registerName": "Cloudinary UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Coalition Development",
+      "slug": "CoalitionDevelopment",
+      "ats": "smartrecruiters",
+      "registerName": "Coalition Development Ltd",
+      "auto": true
+    },
+    {
+      "name": "Codat",
+      "slug": "codat",
+      "ats": "ashby",
+      "registerName": "Codat Limited",
+      "auto": true
+    },
+    {
+      "name": "Codio",
+      "slug": "codio",
+      "ats": "ashby",
+      "registerName": "Codio Ltd",
+      "auto": true
+    },
+    {
+      "name": "Coefficient Giving UK",
+      "slug": "coefficientgiving",
+      "ats": "ashby",
+      "registerName": "Coefficient Giving UK",
+      "auto": true
+    },
+    {
+      "name": "Coefficient",
+      "slug": "coefficient",
+      "ats": "greenhouse",
+      "registerName": "Coefficient Systems Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cognisess",
+      "slug": "Cognisess",
+      "ats": "smartrecruiters",
+      "registerName": "Cognisess Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cognism",
+      "slug": "cognism",
+      "ats": "greenhouse",
+      "registerName": "Cognism Limited",
+      "auto": true
+    },
+    {
+      "name": "Cohere UK",
+      "slug": "cohere",
+      "ats": "ashby",
+      "registerName": "Cohere UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Collabora",
+      "slug": "collabora",
+      "ats": "lever",
+      "registerName": "Collabora Limited",
+      "auto": true
+    },
+    {
+      "name": "commercetools",
+      "slug": "commercetools",
+      "ats": "greenhouse",
+      "registerName": "Commercetools Ltd",
+      "auto": true
+    },
+    {
+      "name": "Commvault",
+      "slug": "commvault",
+      "ats": "greenhouse",
+      "registerName": "Commvault Systems Ltd",
+      "auto": true
+    },
+    {
+      "name": "Companial UK",
+      "slug": "companial",
+      "ats": "lever",
+      "registerName": "Companial UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Condukt",
+      "slug": "condukt",
+      "ats": "ashby",
+      "registerName": "Condukt Ltd",
+      "auto": true
+    },
+    {
+      "name": "Conga",
+      "slug": "conga",
+      "ats": "greenhouse",
+      "registerName": "CONGA EUROPE LTD",
+      "auto": true
+    },
+    {
+      "name": "‎ConnectWise",
+      "slug": "connectwise",
+      "ats": "greenhouse",
+      "registerName": "ConnectWise Ltd",
+      "auto": true
+    },
+    {
+      "name": "Conran and Partners",
+      "slug": "conranandpartners",
+      "ats": "pinpoint",
+      "registerName": "Conran and Partners Ltd",
+      "auto": true
+    },
+    {
+      "name": "Contentsquare",
+      "slug": "contentsquare",
+      "ats": "lever",
+      "registerName": "Contentsquare",
+      "auto": true
+    },
+    {
+      "name": "Convelio",
+      "slug": "convelio",
+      "ats": "lever",
+      "registerName": "Convelio LTD",
+      "auto": true
+    },
+    {
+      "name": "Converge",
+      "slug": "converge",
+      "ats": "pinpoint",
+      "registerName": "Converge Ltd",
+      "auto": true
+    },
+    {
+      "name": "Conviva",
+      "slug": "conviva",
+      "ats": "greenhouse",
+      "registerName": "Conviva Ltd",
+      "auto": true
+    },
+    {
+      "name": "Coople",
+      "slug": "Coople",
+      "ats": "smartrecruiters",
+      "registerName": "Coople (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "CoppaFeel!",
+      "slug": "coppafeel",
+      "ats": "pinpoint",
+      "registerName": "CoppaFeel!",
+      "auto": true
+    },
+    {
+      "name": "Corsearch UK",
+      "slug": "corsearch",
+      "ats": "pinpoint",
+      "registerName": "Corsearch UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Cover Genius",
+      "slug": "covergenius",
+      "ats": "pinpoint",
+      "registerName": "Cover Genius Ltd",
+      "auto": true
+    },
+    {
+      "name": "Covey",
+      "slug": "covey",
+      "ats": "lever",
+      "registerName": "Covey Ltd",
+      "auto": true
+    },
+    {
+      "name": "CPRIME",
+      "slug": "cprime",
+      "ats": "lever",
+      "registerName": "CPRIME LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Cranswick",
+      "slug": "cranswick",
+      "ats": "pinpoint",
+      "registerName": "Cranswick PLC",
+      "auto": true
+    },
+    {
+      "name": "Crayon",
+      "slug": "crayon",
+      "ats": "greenhouse",
+      "registerName": "Crayon",
+      "auto": true
+    },
+    {
+      "name": "CRC Evans",
+      "slug": "crcevans",
+      "ats": "greenhouse",
+      "registerName": "CRC Evans Limited",
+      "auto": true
+    },
+    {
+      "name": "CreatorIQ International",
+      "slug": "creatoriq",
+      "ats": "ashby",
+      "registerName": "CreatorIQ International Limited",
+      "auto": true
+    },
+    {
+      "name": "Cresta",
+      "slug": "cresta",
+      "ats": "greenhouse",
+      "registerName": "CRESTA SOLUTIONS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Crossfuze",
+      "slug": "crossfuze",
+      "ats": "pinpoint",
+      "registerName": "Crossfuze Limited",
+      "auto": true
+    },
+    {
+      "name": "Crypto Quantique",
+      "slug": "CryptoQuantique",
+      "ats": "smartrecruiters",
+      "registerName": "Crypto Quantique Ltd",
+      "auto": true
+    },
+    {
+      "name": "Culture Amp",
+      "slug": "cultureamp",
+      "ats": "greenhouse",
+      "registerName": "Culture Amp Limited",
+      "auto": true
+    },
+    {
+      "name": "Current",
+      "slug": "current",
+      "ats": "greenhouse",
+      "registerName": "Current Health Limited",
+      "auto": true
+    },
+    {
+      "name": "Customuse",
+      "slug": "customuse",
+      "ats": "ashby",
+      "registerName": "Customuse Limited",
+      "auto": true
+    },
+    {
+      "name": "Cyber Chain Alliance",
+      "slug": "cyberchainalliance",
+      "ats": "pinpoint",
+      "registerName": "Cyber Chain Alliance Ltd",
+      "auto": true
+    },
+    {
+      "name": "CyberOwl",
+      "slug": "CyberOwl",
+      "ats": "smartrecruiters",
+      "registerName": "CYBEROWL LIMITED",
+      "auto": true
     }
   ]
 }
