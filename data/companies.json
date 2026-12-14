@@ -4731,6 +4731,328 @@
       "ats": "smartrecruiters",
       "registerName": "Echios",
       "auto": true
+    },
+    {
+      "name": "Edge View Homes",
+      "slug": "edgeviewhomes",
+      "ats": "pinpoint",
+      "registerName": "Edge View Homes Limited",
+      "auto": true
+    },
+    {
+      "name": "Edgefolio",
+      "slug": "edgefolio",
+      "ats": "teamtailor",
+      "registerName": "Edgefolio UK Limited",
+      "auto": true
+    },
+    {
+      "name": "edozo",
+      "slug": "edozo",
+      "ats": "workable",
+      "registerName": "EDOZO LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Education South West",
+      "slug": "educationsouthwest",
+      "ats": "pinpoint",
+      "registerName": "Education South West",
+      "auto": true
+    },
+    {
+      "name": "EisnerAmper (UK)",
+      "slug": "eisneramper",
+      "ats": "pinpoint",
+      "registerName": "EisnerAmper (UK) LLP",
+      "auto": true
+    },
+    {
+      "name": "Ekimetrics UK",
+      "slug": "ekimetrics",
+      "ats": "lever",
+      "registerName": "Ekimetrics UK Limited",
+      "auto": true
+    },
+    {
+      "name": "El Pastor",
+      "slug": "elpastor",
+      "ats": "teamtailor",
+      "registerName": "El Pastor Ltd",
+      "auto": true
+    },
+    {
+      "name": "Elemis",
+      "slug": "elemis",
+      "ats": "pinpoint",
+      "registerName": "Elemis",
+      "auto": true
+    },
+    {
+      "name": "Elexon",
+      "slug": "elexon",
+      "ats": "teamtailor",
+      "registerName": "Elexon Limited",
+      "auto": true
+    },
+    {
+      "name": "Elixirr International",
+      "slug": "elixirr",
+      "ats": "pinpoint",
+      "registerName": "Elixirr International Plc",
+      "auto": true
+    },
+    {
+      "name": "Embark",
+      "slug": "embark",
+      "ats": "pinpoint",
+      "registerName": "Embark LTD",
+      "auto": true
+    },
+    {
+      "name": "Emergn (UK)",
+      "slug": "emergn",
+      "ats": "pinpoint",
+      "registerName": "Emergn (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Enable International",
+      "slug": "enable",
+      "ats": "lever",
+      "registerName": "Enable International Ltd",
+      "auto": true
+    },
+    {
+      "name": "Endava",
+      "slug": "Endava",
+      "ats": "smartrecruiters",
+      "registerName": "Endava UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Endra",
+      "slug": "endra",
+      "ats": "ashby",
+      "registerName": "Endra Ltd",
+      "auto": true
+    },
+    {
+      "name": "Energy Aspects",
+      "slug": "energyaspects",
+      "ats": "pinpoint",
+      "registerName": "Energy Aspects Ltd",
+      "auto": true
+    },
+    {
+      "name": "ENIGEN UK",
+      "slug": "enigen",
+      "ats": "pinpoint",
+      "registerName": "ENIGEN UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "ENSEK",
+      "slug": "ensek",
+      "ats": "teamtailor",
+      "registerName": "Ensek Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ensono",
+      "slug": "ensono",
+      "ats": "greenhouse",
+      "registerName": "Ensono Limited",
+      "auto": true
+    },
+    {
+      "name": "Episode Six",
+      "slug": "episodesix",
+      "ats": "greenhouse",
+      "registerName": "Episode Six Limited",
+      "auto": true
+    },
+    {
+      "name": "Eptura International",
+      "slug": "eptura",
+      "ats": "pinpoint",
+      "registerName": "Eptura International Limited",
+      "auto": true
+    },
+    {
+      "name": "EQUATIV",
+      "slug": "equativ",
+      "ats": "lever",
+      "registerName": "EQUATIV LTD",
+      "auto": true
+    },
+    {
+      "name": "Equilend",
+      "slug": "equilend",
+      "ats": "greenhouse",
+      "registerName": "EquiLend Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Eqvilent UK",
+      "slug": "eqvilent",
+      "ats": "pinpoint",
+      "registerName": "Eqvilent UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Eraneos",
+      "slug": "eraneos",
+      "ats": "recruitee",
+      "registerName": "ERANEOS UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Ericsson",
+      "slug": "ericsson",
+      "ats": "pinpoint",
+      "registerName": "Ericsson Limited",
+      "auto": true
+    },
+    {
+      "name": "Esker",
+      "slug": "esker",
+      "ats": "teamtailor",
+      "registerName": "Esker Limited",
+      "auto": true
+    },
+    {
+      "name": "Esper",
+      "slug": "esper",
+      "ats": "lever",
+      "registerName": "Esper Ltd",
+      "auto": true
+    },
+    {
+      "name": "Esri",
+      "slug": "esri",
+      "ats": "greenhouse",
+      "registerName": "ESRI Global Inc.",
+      "auto": true
+    },
+    {
+      "name": "esure Services",
+      "slug": "esure",
+      "ats": "pinpoint",
+      "registerName": "esure Services Limited",
+      "auto": true
+    },
+    {
+      "name": "EUROMONITOR INTERNATIONAL",
+      "slug": "euromonitor",
+      "ats": "pinpoint",
+      "registerName": "EUROMONITOR INTERNATIONAL LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Evestia Clinical",
+      "slug": "evestiaclinical",
+      "ats": "teamtailor",
+      "registerName": "Evestia Clinical Limited",
+      "auto": true
+    },
+    {
+      "name": "Evident Insights",
+      "slug": "evidentinsights",
+      "ats": "pinpoint",
+      "registerName": "Evident Insights Limited",
+      "auto": true
+    },
+    {
+      "name": "Exactera",
+      "slug": "exactera",
+      "ats": "greenhouse",
+      "registerName": "Exactera Limited",
+      "auto": true
+    },
+    {
+      "name": "Exasol",
+      "slug": "exasol",
+      "ats": "teamtailor",
+      "registerName": "Exasol UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Exclaimer",
+      "slug": "exclaimer",
+      "ats": "greenhouse",
+      "registerName": "Exclaimer Limited",
+      "auto": true
+    },
+    {
+      "name": "Exegy UK",
+      "slug": "exegy",
+      "ats": "ashby",
+      "registerName": "Exegy UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Exiger",
+      "slug": "exiger",
+      "ats": "greenhouse",
+      "registerName": "Exiger Limited",
+      "auto": true
+    },
+    {
+      "name": "Exinity",
+      "slug": "Exinity",
+      "ats": "smartrecruiters",
+      "registerName": "Exinity UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Expensify",
+      "slug": "expensify",
+      "ats": "ashby",
+      "registerName": "Expensify Limited",
+      "auto": true
+    },
+    {
+      "name": "Expereo UK",
+      "slug": "expereo",
+      "ats": "pinpoint",
+      "registerName": "Expereo UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Experian",
+      "slug": "Experian",
+      "ats": "smartrecruiters",
+      "registerName": "EXPERIAN LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Expert Law",
+      "slug": "expertlaw",
+      "ats": "pinpoint",
+      "registerName": "Expert Law",
+      "auto": true
+    },
+    {
+      "name": "Explore",
+      "slug": "explore",
+      "ats": "greenhouse",
+      "registerName": "Explore Global Limited",
+      "auto": true
+    },
+    {
+      "name": "Explore Learning",
+      "slug": "explorelearning",
+      "ats": "pinpoint",
+      "registerName": "Explore Learning",
+      "auto": true
+    },
+    {
+      "name": "Exponential-e",
+      "slug": "exponentiale",
+      "ats": "greenhouse",
+      "registerName": "Exponential-e Ltd",
+      "auto": true
     }
   ]
 }
