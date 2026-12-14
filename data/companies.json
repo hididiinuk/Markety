@@ -4346,6 +4346,391 @@
       "ats": "smartrecruiters",
       "registerName": "CYBEROWL LIMITED",
       "auto": true
+    },
+    {
+      "name": "NISA LOCAL",
+      "slug": "nisa-local",
+      "ats": "workable",
+      "registerName": "Dabmoo Limited T/A Nisa Local",
+      "auto": true
+    },
+    {
+      "name": "DAC Beachcroft",
+      "slug": "dacbeachcroft",
+      "ats": "pinpoint",
+      "registerName": "DAC Beachcroft LLP",
+      "auto": true
+    },
+    {
+      "name": "DAC",
+      "slug": "dac",
+      "ats": "workable",
+      "registerName": "DAC Limited",
+      "auto": true
+    },
+    {
+      "name": "Dalkia UK Holding",
+      "slug": "dalkia",
+      "ats": "pinpoint",
+      "registerName": "Dalkia UK Holding Limited",
+      "auto": true
+    },
+    {
+      "name": "Boulevard",
+      "slug": "boulevard",
+      "ats": "greenhouse",
+      "registerName": "DAPV Limited T/A Boulevard",
+      "auto": true
+    },
+    {
+      "name": "Dashly",
+      "slug": "dashly",
+      "ats": "ashby",
+      "registerName": "Dashly Limited",
+      "auto": true
+    },
+    {
+      "name": "Dataiku",
+      "slug": "dataiku",
+      "ats": "greenhouse",
+      "registerName": "Dataiku Ltd",
+      "auto": true
+    },
+    {
+      "name": "Datamaran",
+      "slug": "datamaran",
+      "ats": "teamtailor",
+      "registerName": "Datamaran Limited",
+      "auto": true
+    },
+    {
+      "name": "DATAPAO",
+      "slug": "datapao",
+      "ats": "greenhouse",
+      "registerName": "DATAPAO LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Datapharm",
+      "slug": "datapharm",
+      "ats": "teamtailor",
+      "registerName": "Datapharm Ltd",
+      "auto": true
+    },
+    {
+      "name": "DATATONIC",
+      "slug": "datatonic",
+      "ats": "ashby",
+      "registerName": "DATATONIC LTD",
+      "auto": true
+    },
+    {
+      "name": "David Chipperfield Architects",
+      "slug": "davidchipperfieldarchitects",
+      "ats": "pinpoint",
+      "registerName": "David Chipperfield Architects Ltd",
+      "auto": true
+    },
+    {
+      "name": "Dechra",
+      "slug": "dechra",
+      "ats": "pinpoint",
+      "registerName": "Dechra Limited",
+      "auto": true
+    },
+    {
+      "name": "Deducta",
+      "slug": "deducta",
+      "ats": "ashby",
+      "registerName": "Deducta Ltd",
+      "auto": true
+    },
+    {
+      "name": "DeepFin Research",
+      "slug": "deepfinresearch",
+      "ats": "greenhouse",
+      "registerName": "Deepfin Research Limited",
+      "auto": true
+    },
+    {
+      "name": "Deepki UK",
+      "slug": "deepki",
+      "ats": "pinpoint",
+      "registerName": "Deepki UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "DeepL UK",
+      "slug": "deepl",
+      "ats": "ashby",
+      "registerName": "DeepL UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Degould",
+      "slug": "degould",
+      "ats": "pinpoint",
+      "registerName": "Degould Limited",
+      "auto": true
+    },
+    {
+      "name": "Delinea UK",
+      "slug": "delinea",
+      "ats": "ashby",
+      "registerName": "Delinea UK Limited",
+      "auto": true
+    },
+    {
+      "name": "DELIVERIES 4 U",
+      "slug": "DELIVERIES4U",
+      "ats": "smartrecruiters",
+      "registerName": "Deliveries 4 U Limited",
+      "auto": true
+    },
+    {
+      "name": "Carmel",
+      "slug": "carmel",
+      "ats": "pinpoint",
+      "registerName": "Dellbray Ltd T/A Carmel",
+      "auto": true
+    },
+    {
+      "name": "Delphi Services",
+      "slug": "delphi",
+      "ats": "ashby",
+      "registerName": "Delphi Services Ltd",
+      "auto": true
+    },
+    {
+      "name": "Delta Capita",
+      "slug": "deltacapita",
+      "ats": "pinpoint",
+      "registerName": "Delta Capita Ltd",
+      "auto": true
+    },
+    {
+      "name": "Delta Electronics",
+      "slug": "DeltaElectronics",
+      "ats": "smartrecruiters",
+      "registerName": "Delta Electronics (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Demandbase",
+      "slug": "demandbase",
+      "ats": "ashby",
+      "registerName": "Demandbase Limited",
+      "auto": true
+    },
+    {
+      "name": "Deposco UK",
+      "slug": "deposco",
+      "ats": "ashby",
+      "registerName": "Deposco UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Devoteam",
+      "slug": "Devoteam",
+      "ats": "smartrecruiters",
+      "registerName": "Devoteam UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Dexian UK",
+      "slug": "dexian",
+      "ats": "pinpoint",
+      "registerName": "Dexian UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Dexory",
+      "slug": "dexory",
+      "ats": "greenhouse",
+      "registerName": "DEXORY",
+      "auto": true
+    },
+    {
+      "name": "Diaceutics",
+      "slug": "diaceutics",
+      "ats": "pinpoint",
+      "registerName": "Diaceutics PLC",
+      "auto": true
+    },
+    {
+      "name": "digiLab",
+      "slug": "digilab",
+      "ats": "greenhouse",
+      "registerName": "digiLab Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ditto",
+      "slug": "ditto",
+      "ats": "ashby",
+      "registerName": "Ditto Ltd",
+      "auto": true
+    },
+    {
+      "name": "DKK Partners",
+      "slug": "dkkpartners",
+      "ats": "pinpoint",
+      "registerName": "DKK Partners Ltd",
+      "auto": true
+    },
+    {
+      "name": "Docebo UK",
+      "slug": "docebo",
+      "ats": "ashby",
+      "registerName": "Docebo UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Doctify",
+      "slug": "doctify",
+      "ats": "pinpoint",
+      "registerName": "Doctify Limited",
+      "auto": true
+    },
+    {
+      "name": "Butternut Box",
+      "slug": "butternutbox",
+      "ats": "greenhouse",
+      "registerName": "Dogmates Ltd t/a Butternut Box",
+      "auto": true
+    },
+    {
+      "name": "Dogs4Rescue",
+      "slug": "Dogs4Rescue",
+      "ats": "smartrecruiters",
+      "registerName": "Dogs4Rescue",
+      "auto": true
+    },
+    {
+      "name": "Dotmatics",
+      "slug": "dotmatics",
+      "ats": "greenhouse",
+      "registerName": "Dotmatics Limited",
+      "auto": true
+    },
+    {
+      "name": "DotSquares",
+      "slug": "dotsquares",
+      "ats": "pinpoint",
+      "registerName": "DotSquares Ltd",
+      "auto": true
+    },
+    {
+      "name": "DoubleVerify",
+      "slug": "doubleverify",
+      "ats": "greenhouse",
+      "registerName": "DoubleVerify Ltd",
+      "auto": true
+    },
+    {
+      "name": "DPDgroup UK",
+      "slug": "dpdgroup",
+      "ats": "pinpoint",
+      "registerName": "DPDgroup UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "DragonPass International",
+      "slug": "dragonpass",
+      "ats": "pinpoint",
+      "registerName": "DragonPass International",
+      "auto": true
+    },
+    {
+      "name": "Dremio",
+      "slug": "dremio",
+      "ats": "greenhouse",
+      "registerName": "Dremio Limited",
+      "auto": true
+    },
+    {
+      "name": "drivvn",
+      "slug": "drivvn",
+      "ats": "recruitee",
+      "registerName": "Drivvn limited",
+      "auto": true
+    },
+    {
+      "name": "Drumgrange",
+      "slug": "drumgrange",
+      "ats": "pinpoint",
+      "registerName": "Drumgrange Limited",
+      "auto": true
+    },
+    {
+      "name": "Dudley Building Society",
+      "slug": "dudleybuildingsociety",
+      "ats": "pinpoint",
+      "registerName": "Dudley Building Society",
+      "auto": true
+    },
+    {
+      "name": "Duetto Research",
+      "slug": "duettoresearch",
+      "ats": "greenhouse",
+      "registerName": "Duetto Research Limited",
+      "auto": true
+    },
+    {
+      "name": "dunnhumby",
+      "slug": "dunnhumby",
+      "ats": "greenhouse",
+      "registerName": "dunnhumby Limited",
+      "auto": true
+    },
+    {
+      "name": "durhamlane",
+      "slug": "durhamlane",
+      "ats": "pinpoint",
+      "registerName": "durhamlane",
+      "auto": true
+    },
+    {
+      "name": "Eagle International",
+      "slug": "eagle",
+      "ats": "ashby",
+      "registerName": "Eagle International Limited",
+      "auto": true
+    },
+    {
+      "name": "East west rail",
+      "slug": "eastwestrail",
+      "ats": "pinpoint",
+      "registerName": "East west rail",
+      "auto": true
+    },
+    {
+      "name": "Easysoft",
+      "slug": "easysoft",
+      "ats": "ashby",
+      "registerName": "Easysoft Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ebiquity",
+      "slug": "ebiquity",
+      "ats": "pinpoint",
+      "registerName": "Ebiquity Plc",
+      "auto": true
+    },
+    {
+      "name": "Ecare",
+      "slug": "ecare",
+      "ats": "recruitee",
+      "registerName": "ECare Limited",
+      "auto": true
+    },
+    {
+      "name": "Echios",
+      "slug": "Echios",
+      "ats": "smartrecruiters",
+      "registerName": "Echios",
+      "auto": true
     }
   ]
 }

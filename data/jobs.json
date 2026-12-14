@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-13T07:37:07.533Z",
+ "generatedAt": "2026-12-14T00:55:04.092Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "ashby:claimsorted:llMDc3YjA3NzM3Nw",
+   "title": "Founding Community Manager - London",
+   "company": "Claimsorted",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/claimsorted/09308d70-3801-457d-a285-9e077b077377",
+   "posted": "2026-12-13T16:06:32.191+00:00",
+   "salaryMin": 70000,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Claimsorted Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-14T00:52:49.804Z"
+  },
   {
    "id": "adzuna:starbucks:yY2U9NWE1NWQ4ZmY",
    "title": "Campaign Manager - 12 month FTC",
@@ -2340,6 +2365,31 @@
    "firstSeen": "2026-12-12T02:30:04.040Z"
   },
   {
+   "id": "greenhouse:conga:cy81MzIyMjY1MDA3",
+   "title": "Director, Marketing EMEA",
+   "company": "Conga",
+   "location": "United Kingdom",
+   "url": "https://job-boards.greenhouse.io/conga/jobs/5322265007",
+   "posted": "2026-12-11T04:29:37-05:00",
+   "salaryMin": null,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "CONGA EUROPE LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-14T00:52:49.804Z"
+  },
+  {
    "id": "smartrecruiters:FrasersGroup:AwMDE2NjU5NjQ1Mw",
    "title": "Influencer Lead",
    "company": "Frasers Group",
@@ -2493,31 +2543,6 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-12T02:30:04.040Z"
-  },
-  {
-   "id": "oracle:sainsburys:b2IvNDAwMTAxNDQ1",
-   "title": "SEO Lead - 12m FTC",
-   "company": "Sainsbury's",
-   "location": "London, London, United Kingdom",
-   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400101445",
-   "posted": "2026-12-11T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "J Sainsbury Plc",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "oracle",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "adzuna:vistra:BQjREQzg0RTI3OTc",
@@ -5838,6 +5863,31 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
+   "id": "greenhouse:commvault:MvNTQ5NjgwNzAwOA",
+   "title": "Marketing Manager (UKI)",
+   "company": "Commvault",
+   "location": "London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/commvault/jobs/5496807008",
+   "posted": "2026-12-03T10:22:17-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Commvault Systems Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-14T00:52:49.804Z"
+  },
+  {
    "id": "smartrecruiters:TelefonicaTech:MDAwMTY1MDYzNDE5",
    "title": "Marketing Manager - Technology - Cyber Security",
    "company": "Telefonica Tech",
@@ -5986,6 +6036,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-02T10:26:43-05:00"
+  },
+  {
+   "id": "smartrecruiters:CliffordChance:MDAwMTY0MzQyNDg3",
+   "title": "Business Development & Marketing Executive Manager - Disputes - 12 month FTC",
+   "company": "Clifford Chance",
+   "location": "London, , United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/CliffordChance/744000164342487",
+   "posted": "2026-11-30T15:59:19.407Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Clifford Chance LLP",
+    "rating": "Worker (A rating), Temporary Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-14T00:52:49.804Z"
   },
   {
    "id": "greenhouse:acumen:MvODk2NDMwNTAwMg",
@@ -6536,56 +6611,6 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-13T07:33:29.642Z"
-  },
-  {
-   "id": "lever:moonpig:NGI0YzQxMDZmNjgw",
-   "title": "Gift Cards Partnerships Manager",
-   "company": "Moonpig",
-   "location": "London · London",
-   "url": "https://jobs.lever.co/moonpig/1b71a9dc-ecd9-4d9c-8283-4b4c4106f680",
-   "posted": "2026-11-13T14:48:28.543Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Moonpig.com Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "lever",
-   "firstSeen": "2026-11-13T14:48:28.543Z"
-  },
-  {
-   "id": "greenhouse:peregrine:MvNDcyOTM2NzAwNg",
-   "title": "SEO Service Manager",
-   "company": "Peregrine",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/peregrine/jobs/4729367006",
-   "posted": "2026-11-13T07:44:50-05:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "GC Studios Limited, t/a Peregrine",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
    "id": "pinpoint:bluelightcard:AwZjM2ZjI2NjhhNw",
