@@ -5053,6 +5053,405 @@
       "ats": "greenhouse",
       "registerName": "Exponential-e Ltd",
       "auto": true
+    },
+    {
+      "name": "FACEGYM",
+      "slug": "facegym",
+      "ats": "teamtailor",
+      "registerName": "Facegym Limited",
+      "auto": true
+    },
+    {
+      "name": "Factor",
+      "slug": "factor",
+      "ats": "lever",
+      "registerName": "Factor Law Ltd t/a Factor",
+      "auto": true
+    },
+    {
+      "name": "Faculty Services",
+      "slug": "faculty",
+      "ats": "ashby",
+      "registerName": "Faculty Services Limited",
+      "auto": true
+    },
+    {
+      "name": "Faithfull",
+      "slug": "faithfull",
+      "ats": "workable",
+      "registerName": "Faithfull Limited",
+      "auto": true
+    },
+    {
+      "name": "FanDuel",
+      "slug": "fanduel",
+      "ats": "greenhouse",
+      "registerName": "FanDuel Limited",
+      "auto": true
+    },
+    {
+      "name": "Farfetch UK",
+      "slug": "farfetch",
+      "ats": "lever",
+      "registerName": "Farfetch UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Farmer J",
+      "slug": "farmerj",
+      "ats": "pinpoint",
+      "registerName": "Farmer J Limited",
+      "auto": true
+    },
+    {
+      "name": "Fastly",
+      "slug": "fastly",
+      "ats": "greenhouse",
+      "registerName": "Fastly Limited",
+      "auto": true
+    },
+    {
+      "name": "Fastrack",
+      "slug": "fastrack",
+      "ats": "teamtailor",
+      "registerName": "Fastrack Limited",
+      "auto": true
+    },
+    {
+      "name": "FDMUK",
+      "slug": "FDMUK",
+      "ats": "smartrecruiters",
+      "registerName": "FDMUK Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Fennies Day Nurseries Ltd",
+      "slug": "fenniesdaynurseries",
+      "ats": "greenhouse",
+      "registerName": "Fennies Day Nurseries Limited",
+      "auto": true
+    },
+    {
+      "name": "Fenris Creations UK",
+      "slug": "fenriscreations",
+      "ats": "pinpoint",
+      "registerName": "Fenris Creations UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ferovinum",
+      "slug": "ferovinum",
+      "ats": "ashby",
+      "registerName": "Ferovinum Limited",
+      "auto": true
+    },
+    {
+      "name": "Field International",
+      "slug": "field",
+      "ats": "pinpoint",
+      "registerName": "Field International Limited",
+      "auto": true
+    },
+    {
+      "name": "Figment",
+      "slug": "figment",
+      "ats": "greenhouse",
+      "registerName": "Figment Europe Ltd",
+      "auto": true
+    },
+    {
+      "name": "Filtronic",
+      "slug": "filtronic",
+      "ats": "pinpoint",
+      "registerName": "Filtronic plc",
+      "auto": true
+    },
+    {
+      "name": "Finning",
+      "slug": "finning",
+      "ats": "teamtailor",
+      "registerName": "Finning (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Finova",
+      "slug": "finova",
+      "ats": "teamtailor",
+      "registerName": "Finova",
+      "auto": true
+    },
+    {
+      "name": "Firecracker Works",
+      "slug": "firecrackerworks",
+      "ats": "teamtailor",
+      "registerName": "Firecracker Works Limited",
+      "auto": true
+    },
+    {
+      "name": "FireMon",
+      "slug": "firemon",
+      "ats": "lever",
+      "registerName": "FireMon Limited",
+      "auto": true
+    },
+    {
+      "name": "The Grapevine",
+      "slug": "grapevine",
+      "ats": "ashby",
+      "registerName": "First Developments Limited T/A The Grapevine",
+      "auto": true
+    },
+    {
+      "name": "First Response Finance",
+      "slug": "firstresponsefinance",
+      "ats": "teamtailor",
+      "registerName": "First Response Finance Ltd",
+      "auto": true
+    },
+    {
+      "name": "FirstMind",
+      "slug": "firstmind",
+      "ats": "greenhouse",
+      "registerName": "FirstMind Ltd",
+      "auto": true
+    },
+    {
+      "name": "Firstup UK",
+      "slug": "firstup",
+      "ats": "lever",
+      "registerName": "Firstup UK Limited",
+      "auto": true
+    },
+    {
+      "name": "FirstVet",
+      "slug": "firstvet",
+      "ats": "teamtailor",
+      "registerName": "FirstVet UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Fivesky",
+      "slug": "fivesky",
+      "ats": "greenhouse",
+      "registerName": "Fivesky Limited",
+      "auto": true
+    },
+    {
+      "name": "Flatirons Solutions",
+      "slug": "flatironssolutions",
+      "ats": "pinpoint",
+      "registerName": "Flatirons Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "Flatpay ApS",
+      "slug": "flatpay",
+      "ats": "teamtailor",
+      "registerName": "FLATPAY APS",
+      "auto": true
+    },
+    {
+      "name": "Fleetcraft",
+      "slug": "fleetcraft",
+      "ats": "ashby",
+      "registerName": "Fleetcraft Limited",
+      "auto": true
+    },
+    {
+      "name": "Flexjet",
+      "slug": "flexjet",
+      "ats": "pinpoint",
+      "registerName": "Flexjet Limited",
+      "auto": true
+    },
+    {
+      "name": "Flint Bishop",
+      "slug": "flintbishop",
+      "ats": "pinpoint",
+      "registerName": "Flint Bishop Limited",
+      "auto": true
+    },
+    {
+      "name": "Flock",
+      "slug": "flock",
+      "ats": "ashby",
+      "registerName": "Flock Limited",
+      "auto": true
+    },
+    {
+      "name": "Flokk",
+      "slug": "flokk",
+      "ats": "teamtailor",
+      "registerName": "Flokk Limited",
+      "auto": true
+    },
+    {
+      "name": "Floqast UK",
+      "slug": "floqast",
+      "ats": "lever",
+      "registerName": "Floqast UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Flourish",
+      "slug": "flourish",
+      "ats": "greenhouse",
+      "registerName": "Flourish",
+      "auto": true
+    },
+    {
+      "name": "Fluidstack",
+      "slug": "fluidstack",
+      "ats": "ashby",
+      "registerName": "Fluidstack Ltd",
+      "auto": true
+    },
+    {
+      "name": "Fluxx",
+      "slug": "fluxx",
+      "ats": "greenhouse",
+      "registerName": "Fluxx Limited",
+      "auto": true
+    },
+    {
+      "name": "FlyForm",
+      "slug": "flyform",
+      "ats": "pinpoint",
+      "registerName": "FlyForm Ltd",
+      "auto": true
+    },
+    {
+      "name": "Fnatic",
+      "slug": "fnatic",
+      "ats": "ashby",
+      "registerName": "Fnatic Ltd",
+      "auto": true
+    },
+    {
+      "name": "Foot Anstey LLP",
+      "slug": "footanstey",
+      "ats": "greenhouse",
+      "registerName": "Foot Anstey LLP",
+      "auto": true
+    },
+    {
+      "name": "forcast",
+      "slug": "forcast",
+      "ats": "workable",
+      "registerName": "Forcast Limited",
+      "auto": true
+    },
+    {
+      "name": "ForrestBrown",
+      "slug": "forrestbrown",
+      "ats": "pinpoint",
+      "registerName": "ForrestBrown Limited",
+      "auto": true
+    },
+    {
+      "name": "Forterro UK",
+      "slug": "forterro",
+      "ats": "pinpoint",
+      "registerName": "Forterro UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Fortrade",
+      "slug": "fortrade",
+      "ats": "recruitee",
+      "registerName": "Fortrade Limited",
+      "auto": true
+    },
+    {
+      "name": "Forvis Mazars",
+      "slug": "forvismazars",
+      "ats": "greenhouse",
+      "registerName": "Forvis Mazars LLP",
+      "auto": true
+    },
+    {
+      "name": "Assembly",
+      "slug": "assembly",
+      "ats": "ashby",
+      "registerName": "Forward3D Ltd trading as Assembly",
+      "auto": true
+    },
+    {
+      "name": "Fourier",
+      "slug": "fourier",
+      "ats": "ashby",
+      "registerName": "Fourier Ltd",
+      "auto": true
+    },
+    {
+      "name": "Fourth",
+      "slug": "fourth",
+      "ats": "pinpoint",
+      "registerName": "Fourth Limited",
+      "auto": true
+    },
+    {
+      "name": "FOXTONS",
+      "slug": "foxtons",
+      "ats": "pinpoint",
+      "registerName": "FOXTONS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Fractile",
+      "slug": "fractile",
+      "ats": "ashby",
+      "registerName": "Fractile Ltd",
+      "auto": true
+    },
+    {
+      "name": "Fractory",
+      "slug": "fractory",
+      "ats": "teamtailor",
+      "registerName": "Fractory Limited",
+      "auto": true
+    },
+    {
+      "name": "Framestore",
+      "slug": "framestore",
+      "ats": "pinpoint",
+      "registerName": "Framestore",
+      "auto": true
+    },
+    {
+      "name": "Franke UK",
+      "slug": "franke",
+      "ats": "pinpoint",
+      "registerName": "Franke UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Fred Perry Ltd",
+      "slug": "fredperry",
+      "ats": "teamtailor",
+      "registerName": "Fred Perry Limited",
+      "auto": true
+    },
+    {
+      "name": "Freetrade",
+      "slug": "freetrade",
+      "ats": "ashby",
+      "registerName": "Freetrade Limited",
+      "auto": true
+    },
+    {
+      "name": "THE HATCH",
+      "slug": "hatch",
+      "ats": "ashby",
+      "registerName": "FROM SNOUT TO TAIL LIMITED T/A THE HATCH",
+      "auto": true
+    },
+    {
+      "name": "Frontier Developments",
+      "slug": "frontierdevelopments",
+      "ats": "pinpoint",
+      "registerName": "Frontier Developments plc",
+      "auto": true
     }
   ]
 }
