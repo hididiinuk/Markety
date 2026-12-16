@@ -1,8 +1,58 @@
 {
- "generatedAt": "2026-12-15T15:29:26.092Z",
+ "generatedAt": "2026-12-16T08:33:17.645Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "greenhouse:monzo:am9icy84NDg4MDcw",
+   "title": "Supplier Ops Performance Manager, Vulnerable Customers",
+   "company": "Monzo",
+   "location": "Cardiff, London or Remote (UK)",
+   "url": "https://job-boards.greenhouse.io/monzo/jobs/8488070",
+   "posted": "2026-12-15T13:21:19-05:00",
+   "salaryMin": 41300,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "Monzo Bank Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
+   "id": "ashby:cosine:lYjE2YjBmYzIwZDY",
+   "title": "PR & Communications Manager",
+   "company": "Cosine",
+   "location": "London Office · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/cosine/59270cc7-a0d1-4bc8-9abb-eb16b0fc20d6",
+   "posted": "2026-12-15T17:16:29.230+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Buildt AI Limited t/a Cosine",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
   {
    "id": "adzuna:genetec:yY2U9NWE1NWQ4ZmY",
    "title": "Regional Marketing Manager, ANZ",
@@ -389,6 +439,31 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-15T15:25:32.499Z"
+  },
+  {
+   "id": "ashby:freetrade:kMjNhYzBiN2IyMTE",
+   "title": "Director of Marketing & Growth",
+   "company": "Freetrade",
+   "location": "London  · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/freetrade/e1fe31f8-0751-4e6d-83d4-d23ac0b7b211",
+   "posted": "2026-12-15T10:38:45.173+00:00",
+   "salaryMin": null,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Freetrade Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
   },
   {
    "id": "adzuna:euromonitor:yY2U9NWE1NWQ4ZmY",
@@ -8259,6 +8334,31 @@
    "firstSeen": "2026-12-02T10:26:43-05:00"
   },
   {
+   "id": "ashby:faculty:MTAyMmFlNzAwMmEz",
+   "title": "Senior Graphic Designer",
+   "company": "Faculty Services",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/faculty/3013c00c-3ada-4030-88d5-1022ae7002a3",
+   "posted": "2026-12-01T19:01:46.789+00:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Faculty Services Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
    "id": "smartrecruiters:CliffordChance:MDAwMTY0MzQyNDg3",
    "title": "Business Development & Marketing Executive Manager - Disputes - 12 month FTC",
    "company": "Clifford Chance",
@@ -8432,6 +8532,56 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "ashby:faculty:MjlkZDM1OTUzYmJh",
+   "title": "Lead Product Marketing Manager",
+   "company": "Faculty Services",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/faculty/4eef5b1f-f622-4993-9941-29dd35953bba",
+   "posted": "2026-11-27T13:45:19.652+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Faculty Services Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
+   "id": "lever:farfetch:U0NDVhYjNmZTI0Mw",
+   "title": "Senior Private Client Growth Manager",
+   "company": "Farfetch UK",
+   "location": "UK London, United Kingdom · UK London, United Kingdom",
+   "url": "https://jobs.lever.co/farfetch/ad4578e7-b171-46cc-974f-e445ab3fe243",
+   "posted": "2026-11-26T17:23:51.341Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Farfetch UK Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "lever",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxOTM1OQ",
@@ -8934,6 +9084,81 @@
    "firstSeen": "2026-12-13T07:33:29.642Z"
   },
   {
+   "id": "pinpoint:filtronic:YmQwN2FiZTFiYzlk",
+   "title": "Marketing Executive",
+   "company": "Filtronic",
+   "location": "Leeds · Leeds",
+   "url": "https://filtronic.pinpointhq.com/en/postings/d312a8e9-6945-411d-91b4-bd07abe1bc9d",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Filtronic plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
+   "id": "pinpoint:flintbishop:A5ZDliMjI2Y2JhYQ",
+   "title": "National Head of Private Client Services",
+   "company": "Flint Bishop",
+   "location": "Derby, UK · Derby",
+   "url": "https://careers.flintbishop.co.uk/en/postings/f14c4143-3411-48f0-aba1-09d9b226cbaa",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Flint Bishop Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
+   "id": "pinpoint:forterro:2NGE3Yzk5NWY1NjM",
+   "title": "Senior Campaign Marketing Manager",
+   "company": "Forterro UK",
+   "location": "UK, Lincoln · Saxilby",
+   "url": "https://forterro.pinpointhq.com/en/postings/66990826-3c84-47d7-86c7-64a7c995f563",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Forterro UK Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
    "id": "pinpoint:sumer:diZDJjZTM1ZGI1ZQ",
    "title": "Marketing Business Partner (Marketing Manager)",
    "company": "Sumer Group Holdings",
@@ -9077,31 +9302,6 @@
    "verdict": "meets",
    "sponsor": {
     "name": "Itchen Group Holdings Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-12T02:30:04.040Z"
-  },
-  {
-   "id": "pinpoint:arondite:hM2JkMGJkMmZlZmM",
-   "title": "Product Marketing Lead",
-   "company": "Arondite",
-   "location": "London",
-   "url": "https://arondite.pinpointhq.com/en/postings/7a319653-19bb-4023-9956-a3bd0bd2fefc",
-   "posted": null,
-   "salaryMin": 68000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Arondite Ltd",
     "rating": "Worker (A rating)",
     "match": "exact"
    },

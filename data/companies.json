@@ -5452,6 +5452,349 @@
       "ats": "pinpoint",
       "registerName": "Frontier Developments plc",
       "auto": true
+    },
+    {
+      "name": "Fullstory International UK",
+      "slug": "fullstory",
+      "ats": "ashby",
+      "registerName": "Fullstory International UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Fulwell 73",
+      "slug": "fulwell73",
+      "ats": "pinpoint",
+      "registerName": "Fulwell 73 Ltd",
+      "auto": true
+    },
+    {
+      "name": "FundApps",
+      "slug": "fundapps",
+      "ats": "workable",
+      "registerName": "FundApps Ltd",
+      "auto": true
+    },
+    {
+      "name": "FUNDING CIRCLE",
+      "slug": "fundingcircle",
+      "ats": "ashby",
+      "registerName": "FUNDING CIRCLE LTD",
+      "auto": true
+    },
+    {
+      "name": "Fuse Universal",
+      "slug": "fuseuniversal",
+      "ats": "pinpoint",
+      "registerName": "Fuse Universal Ltd",
+      "auto": true
+    },
+    {
+      "name": "Future Anthem",
+      "slug": "futureanthem",
+      "ats": "pinpoint",
+      "registerName": "Future Anthem Ltd",
+      "auto": true
+    },
+    {
+      "name": "FUTURE CAREERS",
+      "slug": "futurecareers",
+      "ats": "pinpoint",
+      "registerName": "FUTURE CAREERS LTD",
+      "auto": true
+    },
+    {
+      "name": "Future Electronics",
+      "slug": "futureelectronics",
+      "ats": "pinpoint",
+      "registerName": "Future Electronics Limited",
+      "auto": true
+    },
+    {
+      "name": "Gain Theory",
+      "slug": "gaintheory",
+      "ats": "greenhouse",
+      "registerName": "Gain Theory Limited",
+      "auto": true
+    },
+    {
+      "name": "Gainsight UK",
+      "slug": "gainsight",
+      "ats": "ashby",
+      "registerName": "Gainsight UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "GAMMA SERVICES",
+      "slug": "gamma",
+      "ats": "ashby",
+      "registerName": "GAMMA SERVICES LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Gattaca",
+      "slug": "gattaca",
+      "ats": "pinpoint",
+      "registerName": "Gattaca PLC",
+      "auto": true
+    },
+    {
+      "name": "GATWICK AIRPORT",
+      "slug": "gatwickairport",
+      "ats": "pinpoint",
+      "registerName": "GATWICK AIRPORT LIMITED",
+      "auto": true
+    },
+    {
+      "name": "GB News",
+      "slug": "gbnews",
+      "ats": "pinpoint",
+      "registerName": "GB News Limited",
+      "auto": true
+    },
+    {
+      "name": "Gearset",
+      "slug": "gearset",
+      "ats": "ashby",
+      "registerName": "Gearset Limited",
+      "auto": true
+    },
+    {
+      "name": "General Atlantic",
+      "slug": "generalatlantic",
+      "ats": "greenhouse",
+      "registerName": "GENERAL ATLANTIC LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Genomics England",
+      "slug": "GenomicsEngland",
+      "ats": "smartrecruiters",
+      "registerName": "Genomics England Limited",
+      "auto": true
+    },
+    {
+      "name": "Genomics",
+      "slug": "genomics",
+      "ats": "ashby",
+      "registerName": "Genomics Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Gentrack UK",
+      "slug": "gentrack",
+      "ats": "pinpoint",
+      "registerName": "Gentrack UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Geobear",
+      "slug": "geobear",
+      "ats": "pinpoint",
+      "registerName": "Geobear Ltd",
+      "auto": true
+    },
+    {
+      "name": "Gerald Edelman",
+      "slug": "geraldedelman",
+      "ats": "pinpoint",
+      "registerName": "Gerald Edelman LLP",
+      "auto": true
+    },
+    {
+      "name": "Getinge",
+      "slug": "getinge",
+      "ats": "pinpoint",
+      "registerName": "Getinge Limited",
+      "auto": true
+    },
+    {
+      "name": "Getronics Services UK",
+      "slug": "getronics",
+      "ats": "pinpoint",
+      "registerName": "Getronics Services UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Getty Images (UK)",
+      "slug": "gettyimages",
+      "ats": "lever",
+      "registerName": "Getty Images (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "GetYourGuide UK",
+      "slug": "getyourguide",
+      "ats": "ashby",
+      "registerName": "GetYourGuide UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Gilion",
+      "slug": "gilion",
+      "ats": "pinpoint",
+      "registerName": "Gilion Ltd",
+      "auto": true
+    },
+    {
+      "name": "Gilson Gray",
+      "slug": "gilsongray",
+      "ats": "pinpoint",
+      "registerName": "Gilson Gray LLP",
+      "auto": true
+    },
+    {
+      "name": "Girl Effect",
+      "slug": "girleffect",
+      "ats": "greenhouse",
+      "registerName": "Girl Effect",
+      "auto": true
+    },
+    {
+      "name": "Giving What We Can UK",
+      "slug": "givingwhatwecan",
+      "ats": "pinpoint",
+      "registerName": "Giving What We Can UK",
+      "auto": true
+    },
+    {
+      "name": "Glassdoor",
+      "slug": "glassdoor",
+      "ats": "greenhouse",
+      "registerName": "Glassdoor Global Limited",
+      "auto": true
+    },
+    {
+      "name": "Glencore UK",
+      "slug": "glencoreuk",
+      "ats": "greenhouse",
+      "registerName": "Glencore UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Gloat",
+      "slug": "Gloat",
+      "ats": "smartrecruiters",
+      "registerName": "Gloat UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Global Relay UK",
+      "slug": "globalrelay",
+      "ats": "pinpoint",
+      "registerName": "Global Relay UK Limited",
+      "auto": true
+    },
+    {
+      "name": "GLOBALDATA",
+      "slug": "globaldata",
+      "ats": "pinpoint",
+      "registerName": "GLOBALDATA PLC",
+      "auto": true
+    },
+    {
+      "name": "Go City",
+      "slug": "gocity",
+      "ats": "pinpoint",
+      "registerName": "Go City Limited",
+      "auto": true
+    },
+    {
+      "name": "Go service solutions",
+      "slug": "GoServiceSolutions",
+      "ats": "smartrecruiters",
+      "registerName": "Go Service Solutions Limited",
+      "auto": true
+    },
+    {
+      "name": "GoCardless",
+      "slug": "gocardless",
+      "ats": "greenhouse",
+      "registerName": "GoCardless Limited",
+      "auto": true
+    },
+    {
+      "name": "GoodFit",
+      "slug": "goodfit",
+      "ats": "ashby",
+      "registerName": "GoodFit Limited",
+      "auto": true
+    },
+    {
+      "name": "Goodnotes",
+      "slug": "goodnotes",
+      "ats": "greenhouse",
+      "registerName": "Goodnotes Limited",
+      "auto": true
+    },
+    {
+      "name": "Grail Bio UK",
+      "slug": "grailbio",
+      "ats": "lever",
+      "registerName": "Grail Bio UK Limited",
+      "auto": true
+    },
+    {
+      "name": "GRAND CORPORATION",
+      "slug": "grand",
+      "ats": "lever",
+      "registerName": "GRAND CORPORATION LTD",
+      "auto": true
+    },
+    {
+      "name": "Grant Thornton Services",
+      "slug": "grantthornton",
+      "ats": "pinpoint",
+      "registerName": "Grant Thornton Services LLP",
+      "auto": true
+    },
+    {
+      "name": "Graphcore",
+      "slug": "graphcore",
+      "ats": "greenhouse",
+      "registerName": "Graphcore Limited",
+      "auto": true
+    },
+    {
+      "name": "Gravity Sketch",
+      "slug": "gravitysketch",
+      "ats": "ashby",
+      "registerName": "Gravity Sketch Limited",
+      "auto": true
+    },
+    {
+      "name": "Green Finance Institute",
+      "slug": "greenfinanceinstitute",
+      "ats": "pinpoint",
+      "registerName": "Green Finance Institute Ltd",
+      "auto": true
+    },
+    {
+      "name": "Greene King",
+      "slug": "GreeneKing",
+      "ats": "smartrecruiters",
+      "registerName": "Greene King Limited",
+      "auto": true
+    },
+    {
+      "name": "Greenergy International",
+      "slug": "greenergy",
+      "ats": "pinpoint",
+      "registerName": "Greenergy International Ltd",
+      "auto": true
+    },
+    {
+      "name": "Greenpixie",
+      "slug": "greenpixie",
+      "ats": "pinpoint",
+      "registerName": "Greenpixie",
+      "auto": true
+    },
+    {
+      "name": "GRIN",
+      "slug": "grin",
+      "ats": "greenhouse",
+      "registerName": "Grin Ltd",
+      "auto": true
     }
   ]
 }
