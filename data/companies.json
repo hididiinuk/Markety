@@ -5795,6 +5795,307 @@
       "ats": "greenhouse",
       "registerName": "Grin Ltd",
       "auto": true
+    },
+    {
+      "name": "Guidepoint",
+      "slug": "guidepoint",
+      "ats": "greenhouse",
+      "registerName": "GUIDE POINT LTD",
+      "auto": true
+    },
+    {
+      "name": "Guinot Mary-Cohr",
+      "slug": "guinotmarycohr",
+      "ats": "teamtailor",
+      "registerName": "Guinot-Mary Cohr UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Gymshark",
+      "slug": "gymshark",
+      "ats": "greenhouse",
+      "registerName": "Gymshark Ltd",
+      "auto": true
+    },
+    {
+      "name": "H&M Bay",
+      "slug": "h-and-m-bay",
+      "ats": "workable",
+      "registerName": "H&M BAY LIMITED",
+      "auto": true
+    },
+    {
+      "name": "H2O Logistics",
+      "slug": "H2OLogistics",
+      "ats": "smartrecruiters",
+      "registerName": "H2O Logistics Limited",
+      "auto": true
+    },
+    {
+      "name": "Habitat Energy",
+      "slug": "habitatenergy",
+      "ats": "pinpoint",
+      "registerName": "Habitat Energy",
+      "auto": true
+    },
+    {
+      "name": "hackajob",
+      "slug": "Hackajob",
+      "ats": "smartrecruiters",
+      "registerName": "HACKAJOB LTD",
+      "auto": true
+    },
+    {
+      "name": "HackerOne UK",
+      "slug": "hackerone",
+      "ats": "ashby",
+      "registerName": "HackerOne UK Limited",
+      "auto": true
+    },
+    {
+      "name": "HackerRank",
+      "slug": "HackerRank",
+      "ats": "smartrecruiters",
+      "registerName": "HackerRank UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Hackstons",
+      "slug": "hackstons",
+      "ats": "teamtailor",
+      "registerName": "Hackstons Limited",
+      "auto": true
+    },
+    {
+      "name": "Hafele U.K.",
+      "slug": "hafele",
+      "ats": "pinpoint",
+      "registerName": "Hafele U.K. Limited",
+      "auto": true
+    },
+    {
+      "name": "Handle Recruitment",
+      "slug": "handle-recruitment",
+      "ats": "workable",
+      "registerName": "Handle Recruitment",
+      "auto": true
+    },
+    {
+      "name": "Handsale",
+      "slug": "handsale",
+      "ats": "pinpoint",
+      "registerName": "Handsale Limited",
+      "auto": true
+    },
+    {
+      "name": "Handshake International UK",
+      "slug": "handshake",
+      "ats": "ashby",
+      "registerName": "Handshake International UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Happl",
+      "slug": "happl",
+      "ats": "ashby",
+      "registerName": "Happl Ltd",
+      "auto": true
+    },
+    {
+      "name": "Harley Therapy",
+      "slug": "HarleyTherapy",
+      "ats": "smartrecruiters",
+      "registerName": "Harley Therapy Limited",
+      "auto": true
+    },
+    {
+      "name": "Harmonic (UK)",
+      "slug": "harmonic",
+      "ats": "ashby",
+      "registerName": "Harmonic (UK) Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Harmony (Services)",
+      "slug": "harmony",
+      "ats": "ashby",
+      "registerName": "Harmony (Services) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Harmony Fire",
+      "slug": "harmonyfire",
+      "ats": "pinpoint",
+      "registerName": "Harmony Fire Ltd",
+      "auto": true
+    },
+    {
+      "name": "Harper James",
+      "slug": "harperjames",
+      "ats": "teamtailor",
+      "registerName": "Harper James Ltd",
+      "auto": true
+    },
+    {
+      "name": "Hayward Tyler",
+      "slug": "haywardtyler",
+      "ats": "lever",
+      "registerName": "Hayward Tyler Limited",
+      "auto": true
+    },
+    {
+      "name": "Hazelcast UK",
+      "slug": "hazelcast",
+      "ats": "pinpoint",
+      "registerName": "Hazelcast UK Limited",
+      "auto": true
+    },
+    {
+      "name": "HC-One",
+      "slug": "hcone",
+      "ats": "pinpoint",
+      "registerName": "HC-One Limited",
+      "auto": true
+    },
+    {
+      "name": "Headout UK",
+      "slug": "headout",
+      "ats": "ashby",
+      "registerName": "Headout UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Healx",
+      "slug": "healx",
+      "ats": "lever",
+      "registerName": "Healx Limited",
+      "auto": true
+    },
+    {
+      "name": "Heartwood Collection Holdings",
+      "slug": "heartwoodcollection",
+      "ats": "pinpoint",
+      "registerName": "Heartwood Collection Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Hedgehog Lab",
+      "slug": "hedgehoglab",
+      "ats": "pinpoint",
+      "registerName": "Hedgehog Lab Limited",
+      "auto": true
+    },
+    {
+      "name": "Helsing",
+      "slug": "helsing",
+      "ats": "greenhouse",
+      "registerName": "Helsing Limited",
+      "auto": true
+    },
+    {
+      "name": "HENRY SCHEIN ONE UK",
+      "slug": "henryscheinone",
+      "ats": "pinpoint",
+      "registerName": "HENRY SCHEIN ONE UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Hercules",
+      "slug": "hercules",
+      "ats": "ashby",
+      "registerName": "Hercules PLC",
+      "auto": true
+    },
+    {
+      "name": "Here",
+      "slug": "here",
+      "ats": "teamtailor",
+      "registerName": "Here Limited",
+      "auto": true
+    },
+    {
+      "name": "Heritage Holdings Corp UK",
+      "slug": "heritage",
+      "ats": "pinpoint",
+      "registerName": "Heritage Holdings Corp UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Hikvision UK",
+      "slug": "hikvision",
+      "ats": "pinpoint",
+      "registerName": "Hikvision UK Limited",
+      "auto": true
+    },
+    {
+      "name": "HireRight",
+      "slug": "hireright",
+      "ats": "pinpoint",
+      "registerName": "HireRight Limited",
+      "auto": true
+    },
+    {
+      "name": "Hirexa Solutions",
+      "slug": "HirexaSolutions",
+      "ats": "smartrecruiters",
+      "registerName": "Hirexa Solutions UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Hive Learning",
+      "slug": "hivelearning",
+      "ats": "greenhouse",
+      "registerName": "Hive Learning Limited",
+      "auto": true
+    },
+    {
+      "name": "HIVED",
+      "slug": "hived",
+      "ats": "ashby",
+      "registerName": "HIVED Ltd",
+      "auto": true
+    },
+    {
+      "name": "Hiverge",
+      "slug": "hiverge",
+      "ats": "ashby",
+      "registerName": "Hiverge Ltd",
+      "auto": true
+    },
+    {
+      "name": "Hofseth",
+      "slug": "hofseth",
+      "ats": "teamtailor",
+      "registerName": "HOFSETH UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Holcim",
+      "slug": "holcim",
+      "ats": "teamtailor",
+      "registerName": "Holcim UK Limited",
+      "auto": true
+    },
+    {
+      "name": "HolidayPirates",
+      "slug": "holidaypirates",
+      "ats": "pinpoint",
+      "registerName": "HolidayPirates Ltd",
+      "auto": true
+    },
+    {
+      "name": "Holiferm",
+      "slug": "holiferm",
+      "ats": "pinpoint",
+      "registerName": "Holiferm Limited",
+      "auto": true
+    },
+    {
+      "name": "HOLLIS GLOBAL",
+      "slug": "hollisglobal",
+      "ats": "pinpoint",
+      "registerName": "HOLLIS GLOBAL LIMITED",
+      "auto": true
     }
   ]
 }
