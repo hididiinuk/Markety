@@ -6439,6 +6439,244 @@
       "ats": "pinpoint",
       "registerName": "Intermission Film Limited",
       "auto": true
+    },
+    {
+      "name": "International Recruitment Solutions",
+      "slug": "international-recruitment-solutions",
+      "ats": "workable",
+      "registerName": "INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "InterSystems",
+      "slug": "intersystems",
+      "ats": "greenhouse",
+      "registerName": "Intersystems",
+      "auto": true
+    },
+    {
+      "name": "InterWorks",
+      "slug": "interworks",
+      "ats": "greenhouse",
+      "registerName": "InterWorks Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Intropic",
+      "slug": "intropic",
+      "ats": "lever",
+      "registerName": "Intropic Limited",
+      "auto": true
+    },
+    {
+      "name": "InvestEngine",
+      "slug": "investengine",
+      "ats": "teamtailor",
+      "registerName": "INVESTENGINE (UK) LIMITED",
+      "auto": true
+    },
+    {
+      "name": "InvestorFlow UK",
+      "slug": "investorflow",
+      "ats": "lever",
+      "registerName": "InvestorFlow UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Ipeco Holdings",
+      "slug": "ipeco",
+      "ats": "pinpoint",
+      "registerName": "Ipeco Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "ISEMBARD",
+      "slug": "isembard",
+      "ats": "ashby",
+      "registerName": "ISEMBARD LTD",
+      "auto": true
+    },
+    {
+      "name": "Ishida Europe",
+      "slug": "ishidaeurope",
+      "ats": "pinpoint",
+      "registerName": "Ishida Europe Ltd.",
+      "auto": true
+    },
+    {
+      "name": "ISSOS",
+      "slug": "issos",
+      "ats": "pinpoint",
+      "registerName": "ISSOS",
+      "auto": true
+    },
+    {
+      "name": "Iterable",
+      "slug": "iterable",
+      "ats": "ashby",
+      "registerName": "Iterable Limited",
+      "auto": true
+    },
+    {
+      "name": "ITVET",
+      "slug": "itvet",
+      "ats": "pinpoint",
+      "registerName": "ITVET Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ivalua",
+      "slug": "ivalua",
+      "ats": "greenhouse",
+      "registerName": "Ivalua Ltd",
+      "auto": true
+    },
+    {
+      "name": "Jacobs Douwe Egberts GB",
+      "slug": "jacobsdouweegberts",
+      "ats": "pinpoint",
+      "registerName": "Jacobs Douwe Egberts GB Limited",
+      "auto": true
+    },
+    {
+      "name": "Jamf",
+      "slug": "jamf",
+      "ats": "greenhouse",
+      "registerName": "JAMF LTD",
+      "auto": true
+    },
+    {
+      "name": "Jet Support Services Inc",
+      "slug": "jetsupport",
+      "ats": "lever",
+      "registerName": "Jet Support Services Inc Ltd",
+      "auto": true
+    },
+    {
+      "name": "Jigsaw +",
+      "slug": "jigsaw",
+      "ats": "ashby",
+      "registerName": "Jigsaw +",
+      "auto": true
+    },
+    {
+      "name": "Jobandtalent UK",
+      "slug": "jobandtalent",
+      "ats": "lever",
+      "registerName": "Jobandtalent UK Limited",
+      "auto": true
+    },
+    {
+      "name": "JobLadder",
+      "slug": "JobLadder",
+      "ats": "smartrecruiters",
+      "registerName": "JobLadder Limited",
+      "auto": true
+    },
+    {
+      "name": "Kasa",
+      "slug": "kasa",
+      "ats": "greenhouse",
+      "registerName": "Jon Atkin Limited t/a Kasa",
+      "auto": true
+    },
+    {
+      "name": "Window to the Womb Doncaster",
+      "slug": "judge",
+      "ats": "pinpoint",
+      "registerName": "Judge Ltd T/A Window to the Womb Doncaster",
+      "auto": true
+    },
+    {
+      "name": "Legora",
+      "slug": "legora",
+      "ats": "ashby",
+      "registerName": "Judilica UK Ltd t/a Legora",
+      "auto": true
+    },
+    {
+      "name": "Juicebox UK",
+      "slug": "juicebox",
+      "ats": "ashby",
+      "registerName": "Juicebox UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Jungheinrich UK",
+      "slug": "jungheinrich",
+      "ats": "pinpoint",
+      "registerName": "Jungheinrich UK Limited",
+      "auto": true
+    },
+    {
+      "name": "JW Player UK",
+      "slug": "jwplayer",
+      "ats": "pinpoint",
+      "registerName": "JW Player UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "JYSK",
+      "slug": "JYSK",
+      "ats": "smartrecruiters",
+      "registerName": "JYSK Limited",
+      "auto": true
+    },
+    {
+      "name": "Kaluza",
+      "slug": "kaluza",
+      "ats": "ashby",
+      "registerName": "Kaluza Ltd",
+      "auto": true
+    },
+    {
+      "name": "Kanadevia Inova",
+      "slug": "KanadeviaInova",
+      "ats": "smartrecruiters",
+      "registerName": "Kanadevia Inova UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Kernel",
+      "slug": "kernel",
+      "ats": "ashby",
+      "registerName": "Kernel Limited",
+      "auto": true
+    },
+    {
+      "name": "Keyence (UK)",
+      "slug": "keyence",
+      "ats": "pinpoint",
+      "registerName": "Keyence (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Keyloop (UK)",
+      "slug": "keyloop",
+      "ats": "lever",
+      "registerName": "Keyloop (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Keyrock UK",
+      "slug": "keyrock",
+      "ats": "ashby",
+      "registerName": "Keyrock UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Keyrus",
+      "slug": "Keyrus",
+      "ats": "smartrecruiters",
+      "registerName": "Keyrus UK",
+      "auto": true
+    },
+    {
+      "name": "Keystone",
+      "slug": "keystone",
+      "ats": "greenhouse",
+      "registerName": "Keystone Europe Limited",
+      "auto": true
     }
   ]
 }

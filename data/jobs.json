@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:51:51.128Z",
+ "generatedAt": "2026-12-17T09:47:47.693Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -8995,6 +8995,31 @@
    "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
+   "id": "greenhouse:insurtechinsights:cy84MjI4MjQ1MDAz",
+   "title": "Global Partnerships Manager at Insurtech Insights",
+   "company": "Insurtech Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/insurtechinsights/jobs/8228245003",
+   "posted": "2026-12-08T05:00:17-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Insurtech Insights Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-17T09:45:18.333Z"
+  },
+  {
    "id": "smartrecruiters:FrasersGroup:AwMDE2NTk0MDQwOQ",
    "title": "Digital Personalisation Specialist",
    "company": "Frasers Group",
@@ -9968,6 +9993,56 @@
    },
    "source": "teamtailor",
    "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
+  {
+   "id": "pinpoint:honestburgers:ViNjg3YmNmMjA0ZQ",
+   "title": "Marketing Manager",
+   "company": "Honest Burgers",
+   "location": "Brewer St - Soho · London",
+   "url": "https://honestburgers.pinpointhq.com/en/postings/cd808c1a-2ac3-4f8d-89ad-eb687bcf204e",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Honest Burgers Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T09:45:18.333Z"
+  },
+  {
+   "id": "pinpoint:icims:3MGJkMjI3ZTFhMTA",
+   "title": "Field Marketing Manager, EMEA",
+   "company": "iCIMS International LLC",
+   "location": "London · London",
+   "url": "https://icims.pinpointhq.com/en/postings/7073878b-e64c-46b7-8517-70bd227e1a10",
+   "posted": null,
+   "salaryMin": 50000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "iCIMS International LLC",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T09:45:18.333Z"
   },
   {
    "id": "pinpoint:gentrack:4MzQ1YjY3Y2ExNzI",
