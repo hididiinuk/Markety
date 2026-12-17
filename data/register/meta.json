@@ -1,7 +1,7 @@
 {
- "registerDate": "2026-12-16",
- "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b22536279d576f302ed2728/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-16.csv",
- "organisations": 127487,
+ "registerDate": "2026-12-17",
+ "sourceUrl": "https://assets.publishing.service.gov.uk/media/6b23af53151adcdc01d0c9b5/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-12-17.csv",
+ "organisations": 127503,
  "routes": [
   "Skilled Worker",
   "Tier 2 Ministers of Religion",
@@ -9,10 +9,10 @@
   "Creative Worker",
   "Global Business Mobility: Senior or Specialist Worker",
   "International Agreement",
+  "Charity Worker",
   "Scale-up",
   "Global Business Mobility: Graduate Trainee",
   "Global Business Mobility: Service Supplier",
-  "Charity Worker",
   "Religious Worker",
   "International Sportsperson",
   "Government Authorised Exchange",

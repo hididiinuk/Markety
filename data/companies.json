@@ -6677,6 +6677,265 @@
       "ats": "greenhouse",
       "registerName": "Keystone Europe Limited",
       "auto": true
+    },
+    {
+      "name": "Killik Services",
+      "slug": "killik",
+      "ats": "pinpoint",
+      "registerName": "Killik Services Limited",
+      "auto": true
+    },
+    {
+      "name": "Kimchi",
+      "slug": "kimchi",
+      "ats": "greenhouse",
+      "registerName": "Kimchie Ltd T/A Kimchi",
+      "auto": true
+    },
+    {
+      "name": "King and Moffatt",
+      "slug": "KingAndMoffatt",
+      "ats": "smartrecruiters",
+      "registerName": "King & Moffatt UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Klaviyo",
+      "slug": "klaviyo",
+      "ats": "greenhouse",
+      "registerName": "Klaviyo Ltd",
+      "auto": true
+    },
+    {
+      "name": "KodyPay",
+      "slug": "KodyPay",
+      "ats": "smartrecruiters",
+      "registerName": "KodyPay Ltd",
+      "auto": true
+    },
+    {
+      "name": "Korza UK",
+      "slug": "korza",
+      "ats": "ashby",
+      "registerName": "Korza UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Kpler",
+      "slug": "kpler",
+      "ats": "lever",
+      "registerName": "Kpler Limited",
+      "auto": true
+    },
+    {
+      "name": "Kreston Reeves",
+      "slug": "krestonreeves",
+      "ats": "pinpoint",
+      "registerName": "Kreston Reeves LLP",
+      "auto": true
+    },
+    {
+      "name": "COPPER",
+      "slug": "copper",
+      "ats": "pinpoint",
+      "registerName": "KRISTINA LIMITED T/A COPPER",
+      "auto": true
+    },
+    {
+      "name": "Kronospan",
+      "slug": "Kronospan",
+      "ats": "smartrecruiters",
+      "registerName": "Kronospan Limited",
+      "auto": true
+    },
+    {
+      "name": "Kwalee",
+      "slug": "kwalee",
+      "ats": "pinpoint",
+      "registerName": "Kwalee Ltd",
+      "auto": true
+    },
+    {
+      "name": "Level",
+      "slug": "level",
+      "ats": "ashby",
+      "registerName": "La Piola Limited t/a Level",
+      "auto": true
+    },
+    {
+      "name": "Lafiya Nigeria",
+      "slug": "lafiyanigeria",
+      "ats": "pinpoint",
+      "registerName": "Lafiya Nigeria Limited",
+      "auto": true
+    },
+    {
+      "name": "Langham Hall UK Services",
+      "slug": "langhamhall",
+      "ats": "pinpoint",
+      "registerName": "Langham Hall UK Services LLP",
+      "auto": true
+    },
+    {
+      "name": "LaunchDarkly",
+      "slug": "launchdarkly",
+      "ats": "greenhouse",
+      "registerName": "Launchdarkly Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lawhive",
+      "slug": "lawhive",
+      "ats": "ashby",
+      "registerName": "Lawhive",
+      "auto": true
+    },
+    {
+      "name": "Lead Forensics",
+      "slug": "leadforensics",
+      "ats": "pinpoint",
+      "registerName": "Lead Forensics Limited",
+      "auto": true
+    },
+    {
+      "name": "Ledgy",
+      "slug": "ledgy",
+      "ats": "greenhouse",
+      "registerName": "Ledgy Limited",
+      "auto": true
+    },
+    {
+      "name": "Leeds Hospitals Charity",
+      "slug": "leedshospitalscharity",
+      "ats": "pinpoint",
+      "registerName": "Leeds Hospitals Charity",
+      "auto": true
+    },
+    {
+      "name": "LEGALFLY",
+      "slug": "legalfly",
+      "ats": "pinpoint",
+      "registerName": "LEGALFLY LTD",
+      "auto": true
+    },
+    {
+      "name": "NLPatent",
+      "slug": "nlpatent",
+      "ats": "pinpoint",
+      "registerName": "Legalicity (UK Operations) Ltd T/A NLPatent",
+      "auto": true
+    },
+    {
+      "name": "Leighton Corporation",
+      "slug": "leighton",
+      "ats": "pinpoint",
+      "registerName": "Leighton Corporation Limited",
+      "auto": true
+    },
+    {
+      "name": "Letly",
+      "slug": "letly",
+      "ats": "ashby",
+      "registerName": "Letly Ltd",
+      "auto": true
+    },
+    {
+      "name": "Leyton UK",
+      "slug": "leyton",
+      "ats": "pinpoint",
+      "registerName": "Leyton UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Liberis",
+      "slug": "liberis",
+      "ats": "pinpoint",
+      "registerName": "Liberis Ltd",
+      "auto": true
+    },
+    {
+      "name": "LifeArc",
+      "slug": "lifearc",
+      "ats": "pinpoint",
+      "registerName": "LifeArc",
+      "auto": true
+    },
+    {
+      "name": "Lifescience Dynamics",
+      "slug": "lifesciencedynamics",
+      "ats": "greenhouse",
+      "registerName": "Lifescience Dynamics Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lighthouse",
+      "slug": "lighthouse",
+      "ats": "greenhouse",
+      "registerName": "Lighthouse Global Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Limbic",
+      "slug": "limbic",
+      "ats": "ashby",
+      "registerName": "Limbic Limited",
+      "auto": true
+    },
+    {
+      "name": "Linux Foundation UK",
+      "slug": "linuxfoundation",
+      "ats": "pinpoint",
+      "registerName": "Linux Foundation UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Liv-Ex",
+      "slug": "livex",
+      "ats": "ashby",
+      "registerName": "Liv-Ex Ltd",
+      "auto": true
+    },
+    {
+      "name": "LivaNova",
+      "slug": "livanova",
+      "ats": "pinpoint",
+      "registerName": "LivaNova PLC",
+      "auto": true
+    },
+    {
+      "name": "LiveFlow",
+      "slug": "liveflow",
+      "ats": "ashby",
+      "registerName": "LiveFlow Ltd.",
+      "auto": true
+    },
+    {
+      "name": "SE Controls",
+      "slug": "secontrols",
+      "ats": "pinpoint",
+      "registerName": "Loanguard Limited T/A SE Controls",
+      "auto": true
+    },
+    {
+      "name": "LoganPM",
+      "slug": "loganpm",
+      "ats": "lever",
+      "registerName": "LoganPM Ltd",
+      "auto": true
+    },
+    {
+      "name": "LogicGate UK",
+      "slug": "logicgate",
+      "ats": "ashby",
+      "registerName": "LogicGate UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "London & Partners",
+      "slug": "londonandpartners",
+      "ats": "pinpoint",
+      "registerName": "London & Partners Limited",
+      "auto": true
     }
   ]
 }
