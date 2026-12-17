@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T17:58:34.312Z",
+ "generatedAt": "2026-12-17T22:04:24.343Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -10983,29 +10983,129 @@
    "firstSeen": "2026-12-15T15:25:32.499Z"
   },
   {
-   "id": "greenhouse:deliveroo:pvYnMvODM5NDM2OA",
-   "title": "Staff Motion Designer- Studio Central",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8394368",
-   "posted": "2026-11-17T16:29:50-05:00",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
+   "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",
+   "title": "Partnerships Manager UK",
+   "company": "LEGALFLY",
+   "location": "London · London",
+   "url": "https://legalfly.pinpointhq.com/en/postings/6e5c8504-24a1-4081-9e5a-dbedda4ac1f8",
+   "posted": null,
+   "salaryMin": 85000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
    "codeStatus": "eligible",
    "tslUntil": null,
    "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
+    "standard": 50100,
+    "newEntrant": 35000
    },
-   "verdict": "no_salary",
+   "verdict": "meets",
    "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
+    "name": "LEGALFLY LTD",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "greenhouse",
-   "firstSeen": "2026-11-17T16:29:50-05:00"
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:leighton:zYjE1NWY5ZDFkNGI",
+   "title": "Head of Marketing",
+   "company": "Leighton Corporation",
+   "location": "Hybrid · Newcastle upon Tyne",
+   "url": "https://leighton.pinpointhq.com/en/postings/6eb0baf6-5eb5-4815-9737-3b155f9d1d4b",
+   "posted": null,
+   "salaryMin": 250000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Leighton Corporation Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:livanova:kNjZkYWY4YTQzZGQ",
+   "title": "Marketing Manager",
+   "company": "LivaNova",
+   "location": "London",
+   "url": "https://livanova.pinpointhq.com/en/postings/e813da3f-4ef8-4762-a058-d66daf8a43dd",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "LivaNova PLC",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:londonandpartners:QxYzk3MDU5ZmVkMQ",
+   "title": "Senior Growth Manager – Fintech & Cyber",
+   "company": "London & Partners",
+   "location": "London · London",
+   "url": "https://talent.londonandpartners.com/en/postings/f5ad2e9a-18ac-4a35-b981-41c97059fed1",
+   "posted": null,
+   "salaryMin": 60000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "London & Partners Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:londonandpartners:Q3MTZhODI2ZmIyMQ",
+   "title": "Email Marketing Manager",
+   "company": "London & Partners",
+   "location": "London · London",
+   "url": "https://talent.londonandpartners.com/en/postings/73f5ac1f-ad81-4eac-8c06-d716a826fb21",
+   "posted": null,
+   "salaryMin": 43000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "London & Partners Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
   },
   {
    "id": "pinpoint:honestburgers:ViNjg3YmNmMjA0ZQ",

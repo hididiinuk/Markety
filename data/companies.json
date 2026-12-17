@@ -6936,6 +6936,286 @@
       "ats": "pinpoint",
       "registerName": "London & Partners Limited",
       "auto": true
+    },
+    {
+      "name": "Longview Inc",
+      "slug": "longview",
+      "ats": "ashby",
+      "registerName": "Longview Inc Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lookout",
+      "slug": "lookout",
+      "ats": "greenhouse",
+      "registerName": "Lookout Limited",
+      "auto": true
+    },
+    {
+      "name": "Loomery",
+      "slug": "loomery",
+      "ats": "pinpoint",
+      "registerName": "Loomery Limited",
+      "auto": true
+    },
+    {
+      "name": "Loop Returns UK,",
+      "slug": "loopreturns",
+      "ats": "lever",
+      "registerName": "Loop Returns UK, Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lotus",
+      "slug": "lotus",
+      "ats": "ashby",
+      "registerName": "Lotus",
+      "auto": true
+    },
+    {
+      "name": "Lotus Cars",
+      "slug": "lotuscars",
+      "ats": "teamtailor",
+      "registerName": "Lotus Cars Ltd",
+      "auto": true
+    },
+    {
+      "name": "Amplify",
+      "slug": "amplify",
+      "ats": "ashby",
+      "registerName": "Louder Productions Limited t/a Amplify",
+      "auto": true
+    },
+    {
+      "name": "Lovisa UK",
+      "slug": "lovisa",
+      "ats": "pinpoint",
+      "registerName": "Lovisa UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Low Carbon Contracts Company",
+      "slug": "lowcarboncontracts",
+      "ats": "pinpoint",
+      "registerName": "Low Carbon Contracts Company",
+      "auto": true
+    },
+    {
+      "name": "LoyaltyLion",
+      "slug": "loyaltylion",
+      "ats": "pinpoint",
+      "registerName": "LoyaltyLion",
+      "auto": true
+    },
+    {
+      "name": "Lucid Motors",
+      "slug": "lucidmotors",
+      "ats": "greenhouse",
+      "registerName": "Lucid Motors Limited",
+      "auto": true
+    },
+    {
+      "name": "Lucidworks UK",
+      "slug": "lucidworks",
+      "ats": "lever",
+      "registerName": "Lucidworks UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lumai",
+      "slug": "lumai",
+      "ats": "ashby",
+      "registerName": "Lumai Limited",
+      "auto": true
+    },
+    {
+      "name": "Lumanity",
+      "slug": "lumanity",
+      "ats": "pinpoint",
+      "registerName": "Lumanity Limited",
+      "auto": true
+    },
+    {
+      "name": "LUMAPPS UK",
+      "slug": "lumapps",
+      "ats": "lever",
+      "registerName": "LUMAPPS UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Lumera",
+      "slug": "lumera",
+      "ats": "teamtailor",
+      "registerName": "Lumera Limited",
+      "auto": true
+    },
+    {
+      "name": "Luminal UK",
+      "slug": "luminal",
+      "ats": "ashby",
+      "registerName": "Luminal UK",
+      "auto": true
+    },
+    {
+      "name": "Lunar Energy",
+      "slug": "lunarenergy",
+      "ats": "greenhouse",
+      "registerName": "Lunar Energy Limited",
+      "auto": true
+    },
+    {
+      "name": "Lupa Pets",
+      "slug": "lupapets",
+      "ats": "ashby",
+      "registerName": "Lupa Pets Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lyra Health International",
+      "slug": "lyrahealth",
+      "ats": "lever",
+      "registerName": "Lyra Health International Limited",
+      "auto": true
+    },
+    {
+      "name": "Lyst",
+      "slug": "Lyst",
+      "ats": "smartrecruiters",
+      "registerName": "Lyst Ltd",
+      "auto": true
+    },
+    {
+      "name": "Macs Adventure",
+      "slug": "macsadventure",
+      "ats": "teamtailor",
+      "registerName": "Macs Adventure Ltd",
+      "auto": true
+    },
+    {
+      "name": "Magnet",
+      "slug": "magnet",
+      "ats": "pinpoint",
+      "registerName": "Magnet Limited",
+      "auto": true
+    },
+    {
+      "name": "Make",
+      "slug": "make",
+      "ats": "recruitee",
+      "registerName": "Make Limited",
+      "auto": true
+    },
+    {
+      "name": "Man vs Machine",
+      "slug": "manvsmachine",
+      "ats": "greenhouse",
+      "registerName": "Man vs Machine Limited",
+      "auto": true
+    },
+    {
+      "name": "Manychat UK",
+      "slug": "manychat",
+      "ats": "ashby",
+      "registerName": "Manychat UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Mapbox UK",
+      "slug": "mapbox",
+      "ats": "ashby",
+      "registerName": "Mapbox UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Margaux",
+      "slug": "margaux",
+      "ats": "greenhouse",
+      "registerName": "Margaux Ltd",
+      "auto": true
+    },
+    {
+      "name": "Maria Nila",
+      "slug": "marianila",
+      "ats": "teamtailor",
+      "registerName": "Maria Nila UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Marie Curie",
+      "slug": "mariecurie",
+      "ats": "pinpoint",
+      "registerName": "Marie Curie",
+      "auto": true
+    },
+    {
+      "name": "MARLBOROUGH HIGHWAYS",
+      "slug": "marlboroughhighways",
+      "ats": "pinpoint",
+      "registerName": "MARLBOROUGH HIGHWAYS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Marshalls",
+      "slug": "marshalls",
+      "ats": "pinpoint",
+      "registerName": "Marshalls Plc",
+      "auto": true
+    },
+    {
+      "name": "Marys Meals International",
+      "slug": "marysmeals",
+      "ats": "pinpoint",
+      "registerName": "Marys Meals International",
+      "auto": true
+    },
+    {
+      "name": "Masabi",
+      "slug": "masabi",
+      "ats": "ashby",
+      "registerName": "Masabi Limited",
+      "auto": true
+    },
+    {
+      "name": "MasterControl",
+      "slug": "mastercontrol",
+      "ats": "greenhouse",
+      "registerName": "MasterControl Global Ltd",
+      "auto": true
+    },
+    {
+      "name": "Matillion",
+      "slug": "matillion",
+      "ats": "lever",
+      "registerName": "Matillion Limited",
+      "auto": true
+    },
+    {
+      "name": "Maven Securities Holding Limited.",
+      "slug": "mavensecurities",
+      "ats": "pinpoint",
+      "registerName": "Maven Securities Holding Limited.",
+      "auto": true
+    },
+    {
+      "name": "Maya HTT UK",
+      "slug": "mayahtt",
+      "ats": "pinpoint",
+      "registerName": "Maya HTT UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mayer Brown International",
+      "slug": "mayerbrown",
+      "ats": "pinpoint",
+      "registerName": "Mayer Brown International LLP",
+      "auto": true
+    },
+    {
+      "name": "Maze.Design",
+      "slug": "mazedesign",
+      "ats": "ashby",
+      "registerName": "Maze.Design Limited",
+      "auto": true
     }
   ]
 }
