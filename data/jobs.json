@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:30:56.551Z",
+ "generatedAt": "2026-12-17T01:51:51.128Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -412,31 +412,6 @@
    },
    "source": "adzuna",
    "via": "adzuna",
-   "firstSeen": "2026-12-16T19:26:22.759Z"
-  },
-  {
-   "id": "ashby:adclear:ZTlkZDJlNWNiMGNm",
-   "title": "Founding Account Director",
-   "company": "ADCLEAR",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/adclear/f84579dc-760f-496d-8c9b-e9dd2e5cb0cf",
-   "posted": "2026-12-16T10:25:04.443+00:00",
-   "salaryMin": null,
-   "code": "2494",
-   "codeName": "Advertising accounts managers and creative directors",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 46000,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "BILBERRY TECHNOLOGIES LTD T/A ADCLEAR",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {

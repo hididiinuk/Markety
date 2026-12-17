@@ -6096,6 +6096,349 @@
       "ats": "pinpoint",
       "registerName": "HOLLIS GLOBAL LIMITED",
       "auto": true
+    },
+    {
+      "name": "Home Bakery",
+      "slug": "home-bakery",
+      "ats": "workable",
+      "registerName": "HOME BAKERY LTD",
+      "auto": true
+    },
+    {
+      "name": "Home Instead UK",
+      "slug": "homeinstead",
+      "ats": "pinpoint",
+      "registerName": "Home Instead UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Honest Burgers",
+      "slug": "honestburgers",
+      "ats": "pinpoint",
+      "registerName": "Honest Burgers Ltd",
+      "auto": true
+    },
+    {
+      "name": "HONI POKE",
+      "slug": "honipoke",
+      "ats": "pinpoint",
+      "registerName": "HONI POKE LTD",
+      "auto": true
+    },
+    {
+      "name": "Hooyu",
+      "slug": "Hooyu",
+      "ats": "smartrecruiters",
+      "registerName": "Hooyu Ltd",
+      "auto": true
+    },
+    {
+      "name": "HOPPER UK INC.",
+      "slug": "hopper",
+      "ats": "ashby",
+      "registerName": "HOPPER UK INC. LTD",
+      "auto": true
+    },
+    {
+      "name": "Horse Powertrain",
+      "slug": "horse",
+      "ats": "teamtailor",
+      "registerName": "Horse Powertrain Limited",
+      "auto": true
+    },
+    {
+      "name": "The Royal",
+      "slug": "royal",
+      "ats": "pinpoint",
+      "registerName": "Horsefair Management Ltd T/A The Royal",
+      "auto": true
+    },
+    {
+      "name": "Hotel Chocolat",
+      "slug": "hotelchocolat",
+      "ats": "pinpoint",
+      "registerName": "Hotel Chocolat Limited",
+      "auto": true
+    },
+    {
+      "name": "Houzz UK",
+      "slug": "houzz",
+      "ats": "lever",
+      "registerName": "Houzz UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Humatica",
+      "slug": "humatica",
+      "ats": "pinpoint",
+      "registerName": "Humatica",
+      "auto": true
+    },
+    {
+      "name": "Huvepharma",
+      "slug": "huvepharma",
+      "ats": "teamtailor",
+      "registerName": "Huvepharma Ltd",
+      "auto": true
+    },
+    {
+      "name": "Hybrid News Limited",
+      "slug": "hybrid",
+      "ats": "recruitee",
+      "registerName": "HYBRID NEWS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Hydenlyne",
+      "slug": "Hydenlyne",
+      "ats": "smartrecruiters",
+      "registerName": "HYDENLYNE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "HYPEBEAST UK",
+      "slug": "hypebeast",
+      "ats": "lever",
+      "registerName": "HYPEBEAST UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Hyperexponential",
+      "slug": "hyperexponential",
+      "ats": "ashby",
+      "registerName": "Hyperexponential Ltd",
+      "auto": true
+    },
+    {
+      "name": "Hyperion Robotics",
+      "slug": "hyperionrobotics",
+      "ats": "teamtailor",
+      "registerName": "Hyperion Robotics UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "ICG Medical",
+      "slug": "icgmedical",
+      "ats": "greenhouse",
+      "registerName": "ICG Medical Limited",
+      "auto": true
+    },
+    {
+      "name": "iCIMS International LLC",
+      "slug": "icims",
+      "ats": "pinpoint",
+      "registerName": "iCIMS International LLC",
+      "auto": true
+    },
+    {
+      "name": "IDEO",
+      "slug": "ideo",
+      "ats": "greenhouse",
+      "registerName": "IDEO LLC",
+      "auto": true
+    },
+    {
+      "name": "IFF Research",
+      "slug": "iffresearch",
+      "ats": "teamtailor",
+      "registerName": "IFF Research Ltd",
+      "auto": true
+    },
+    {
+      "name": "iFIT",
+      "slug": "ifit",
+      "ats": "greenhouse",
+      "registerName": "IFIT Solutions LTD",
+      "auto": true
+    },
+    {
+      "name": "Iglu.com",
+      "slug": "iglu",
+      "ats": "teamtailor",
+      "registerName": "Iglu.com Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ikon Science",
+      "slug": "ikonscience",
+      "ats": "pinpoint",
+      "registerName": "Ikon Science Limited",
+      "auto": true
+    },
+    {
+      "name": "IKUE",
+      "slug": "ikue",
+      "ats": "teamtailor",
+      "registerName": "Ikue Limited",
+      "auto": true
+    },
+    {
+      "name": "Illumio UK",
+      "slug": "illumio",
+      "ats": "ashby",
+      "registerName": "Illumio UK Limited",
+      "auto": true
+    },
+    {
+      "name": "IMI",
+      "slug": "imi",
+      "ats": "greenhouse",
+      "registerName": "IMI Plc",
+      "auto": true
+    },
+    {
+      "name": "impact.com",
+      "slug": "impact",
+      "ats": "greenhouse",
+      "registerName": "Impact Operations Limited",
+      "auto": true
+    },
+    {
+      "name": "Incard",
+      "slug": "incard",
+      "ats": "ashby",
+      "registerName": "Incard ltd",
+      "auto": true
+    },
+    {
+      "name": "Incubeta UK",
+      "slug": "incubeta",
+      "ats": "pinpoint",
+      "registerName": "Incubeta UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Indefi",
+      "slug": "indefi",
+      "ats": "teamtailor",
+      "registerName": "INDEFI LTD",
+      "auto": true
+    },
+    {
+      "name": "Indie Campers",
+      "slug": "indiecampers",
+      "ats": "greenhouse",
+      "registerName": "INDIE CAMPERS",
+      "auto": true
+    },
+    {
+      "name": "Infinitesima",
+      "slug": "infinitesima",
+      "ats": "greenhouse",
+      "registerName": "Infinitesima Ltd",
+      "auto": true
+    },
+    {
+      "name": "Influencer",
+      "slug": "influencer",
+      "ats": "teamtailor",
+      "registerName": "Influencer Ltd",
+      "auto": true
+    },
+    {
+      "name": "Inforcer",
+      "slug": "inforcer",
+      "ats": "teamtailor",
+      "registerName": "Inforcer Ltd",
+      "auto": true
+    },
+    {
+      "name": "Informa",
+      "slug": "informa",
+      "ats": "teamtailor",
+      "registerName": "Informa UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Informed Solutions",
+      "slug": "informedsolutions",
+      "ats": "pinpoint",
+      "registerName": "Informed Solutions Limited",
+      "auto": true
+    },
+    {
+      "name": "InfoSum",
+      "slug": "infosum",
+      "ats": "greenhouse",
+      "registerName": "InfoSum Limited",
+      "auto": true
+    },
+    {
+      "name": "Infovista",
+      "slug": "infovista",
+      "ats": "teamtailor",
+      "registerName": "Infovista Limited",
+      "auto": true
+    },
+    {
+      "name": "Ingeteam",
+      "slug": "ingeteam",
+      "ats": "teamtailor",
+      "registerName": "Ingeteam Ltd.",
+      "auto": true
+    },
+    {
+      "name": "InMobi",
+      "slug": "inmobi",
+      "ats": "greenhouse",
+      "registerName": "InMobi",
+      "auto": true
+    },
+    {
+      "name": "InPost UK",
+      "slug": "inpost",
+      "ats": "teamtailor",
+      "registerName": "InPost UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Inshur Services",
+      "slug": "inshur",
+      "ats": "ashby",
+      "registerName": "Inshur Services Limited",
+      "auto": true
+    },
+    {
+      "name": "Inspired Pet Nutrition",
+      "slug": "inspiredpetnutrition",
+      "ats": "teamtailor",
+      "registerName": "Inspired Pet Nutrition Ltd",
+      "auto": true
+    },
+    {
+      "name": "Institute for Government",
+      "slug": "instituteforgovernment",
+      "ats": "pinpoint",
+      "registerName": "Institute for Government",
+      "auto": true
+    },
+    {
+      "name": "Insurtech Insights",
+      "slug": "insurtechinsights",
+      "ats": "greenhouse",
+      "registerName": "Insurtech Insights Limited",
+      "auto": true
+    },
+    {
+      "name": "Integrate UK",
+      "slug": "integrate",
+      "ats": "ashby",
+      "registerName": "Integrate UK",
+      "auto": true
+    },
+    {
+      "name": "Intelligent Growth Solutions",
+      "slug": "intelligentgrowthsolutions",
+      "ats": "pinpoint",
+      "registerName": "Intelligent Growth Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "Intermission Film",
+      "slug": "intermissionfilm",
+      "ats": "pinpoint",
+      "registerName": "Intermission Film Limited",
+      "auto": true
     }
   ]
 }
