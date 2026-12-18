@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:04:24.343Z",
+ "generatedAt": "2026-12-18T05:19:55.319Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -1320,31 +1320,6 @@
    },
    "source": "adzuna",
    "via": "adzuna",
-   "firstSeen": "2026-12-16T19:26:22.759Z"
-  },
-  {
-   "id": "smartrecruiters:ASOS:wMDAxNjc0NTI4MjY",
-   "title": "PPC Manager",
-   "company": "ASOS",
-   "location": "London, England, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/ASOS/744000167452826",
-   "posted": "2026-12-16T15:04:31.429Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "ASOS.com",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "smartrecruiters",
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
@@ -9589,6 +9564,32 @@
    "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
+   "id": "adzuna:asos:yY2U9NWE1NWQ4ZmY",
+   "title": "PPC Manager",
+   "company": "ASOS",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/5994925119?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-08T19:52:26Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "ASOS.com",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
+  {
    "id": "adzuna:advocate:5ODg3QkQ4RURGQjQ",
    "title": "Marketing Business Assistant (10 Month FTC)",
    "company": "The Advocate Group",
@@ -10981,6 +10982,31 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-15T15:25:32.499Z"
+  },
+  {
+   "id": "pinpoint:magnet:ZGQwZDZiNGU0Yzc0",
+   "title": "Marketing Executive",
+   "company": "Magnet",
+   "location": "Bristol",
+   "url": "https://magnet.pinpointhq.com/en/postings/27f7e05f-9d9c-4f82-b19c-dd0d6b4e4c74",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Magnet Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-18T05:17:50.048Z"
   },
   {
    "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",

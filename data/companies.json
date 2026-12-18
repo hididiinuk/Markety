@@ -7216,6 +7216,272 @@
       "ats": "ashby",
       "registerName": "Maze.Design Limited",
       "auto": true
+    },
+    {
+      "name": "McArthurGlen UK",
+      "slug": "mcarthurglen",
+      "ats": "pinpoint",
+      "registerName": "McArthurGlen UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "McBains",
+      "slug": "mcbains",
+      "ats": "pinpoint",
+      "registerName": "McBains Limited",
+      "auto": true
+    },
+    {
+      "name": "MDPI UK",
+      "slug": "mdpiuk",
+      "ats": "teamtailor",
+      "registerName": "MDPI UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Medefer",
+      "slug": "medefer",
+      "ats": "teamtailor",
+      "registerName": "Medefer Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Mediaplanet",
+      "slug": "mediaplanet",
+      "ats": "teamtailor",
+      "registerName": "Mediaplanet Limited",
+      "auto": true
+    },
+    {
+      "name": "Mednet",
+      "slug": "mednet",
+      "ats": "ashby",
+      "registerName": "Mednet Ltd",
+      "auto": true
+    },
+    {
+      "name": "MedShr",
+      "slug": "MedShr",
+      "ats": "smartrecruiters",
+      "registerName": "MEDSHR LTD.",
+      "auto": true
+    },
+    {
+      "name": "Megan's",
+      "slug": "megans",
+      "ats": "pinpoint",
+      "registerName": "Megan's",
+      "auto": true
+    },
+    {
+      "name": "Megaport (UK)",
+      "slug": "megaport",
+      "ats": "lever",
+      "registerName": "Megaport (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Menlo Security",
+      "slug": "menlosecurity",
+      "ats": "ashby",
+      "registerName": "Menlo Security Limited",
+      "auto": true
+    },
+    {
+      "name": "Menzies",
+      "slug": "menzies",
+      "ats": "pinpoint",
+      "registerName": "Menzies LLP",
+      "auto": true
+    },
+    {
+      "name": "Merge Money",
+      "slug": "mergemoney",
+      "ats": "ashby",
+      "registerName": "Merge Money Ltd",
+      "auto": true
+    },
+    {
+      "name": "Metaphysic",
+      "slug": "metaphysic",
+      "ats": "pinpoint",
+      "registerName": "Metaphysic Limited",
+      "auto": true
+    },
+    {
+      "name": "Metricell",
+      "slug": "metricell",
+      "ats": "pinpoint",
+      "registerName": "Metricell Ltd",
+      "auto": true
+    },
+    {
+      "name": "Micro AGI",
+      "slug": "microagi",
+      "ats": "ashby",
+      "registerName": "Micro AGI Limited",
+      "auto": true
+    },
+    {
+      "name": "Midwich",
+      "slug": "midwich",
+      "ats": "pinpoint",
+      "registerName": "Midwich Limited",
+      "auto": true
+    },
+    {
+      "name": "MINDBODY",
+      "slug": "mindbody",
+      "ats": "ashby",
+      "registerName": "MINDBODY Limited",
+      "auto": true
+    },
+    {
+      "name": "Minerva",
+      "slug": "minerva",
+      "ats": "ashby",
+      "registerName": "Minerva",
+      "auto": true
+    },
+    {
+      "name": "Mirakl",
+      "slug": "mirakl",
+      "ats": "greenhouse",
+      "registerName": "Mirakl Ltd",
+      "auto": true
+    },
+    {
+      "name": "MIRELO",
+      "slug": "mirelo",
+      "ats": "ashby",
+      "registerName": "MIRELO LTD",
+      "auto": true
+    },
+    {
+      "name": "Mission44",
+      "slug": "mission44",
+      "ats": "pinpoint",
+      "registerName": "Mission44",
+      "auto": true
+    },
+    {
+      "name": "Mitsubishi Power EMEA",
+      "slug": "MitsubishiPowerEMEA",
+      "ats": "smartrecruiters",
+      "registerName": "Mitsubishi Power EMEA, Ltd",
+      "auto": true
+    },
+    {
+      "name": "Molton Brown",
+      "slug": "moltonbrown",
+      "ats": "greenhouse",
+      "registerName": "Molton Brown Ltd",
+      "auto": true
+    },
+    {
+      "name": "Moment Holdings",
+      "slug": "moment",
+      "ats": "ashby",
+      "registerName": "Moment Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "MONACO SOLICITORS",
+      "slug": "monacosolicitors",
+      "ats": "pinpoint",
+      "registerName": "MONACO SOLICITORS LTD",
+      "auto": true
+    },
+    {
+      "name": "MoonPay (UK)",
+      "slug": "moonpay",
+      "ats": "lever",
+      "registerName": "MoonPay (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Moonpig.com",
+      "slug": "moonpig",
+      "ats": "lever",
+      "registerName": "Moonpig.com Limited",
+      "auto": true
+    },
+    {
+      "name": "Moonshot Holdings",
+      "slug": "moonshot",
+      "ats": "ashby",
+      "registerName": "Moonshot Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Morgan McKinley",
+      "slug": "morganmckinley",
+      "ats": "pinpoint",
+      "registerName": "Morgan McKinley",
+      "auto": true
+    },
+    {
+      "name": "Mortgage Advice Bureau",
+      "slug": "mortgageadvicebureau",
+      "ats": "pinpoint",
+      "registerName": "Mortgage Advice Bureau Limited",
+      "auto": true
+    },
+    {
+      "name": "Motability Operations",
+      "slug": "motabilityoperations",
+      "ats": "pinpoint",
+      "registerName": "Motability Operations Ltd",
+      "auto": true
+    },
+    {
+      "name": "Motel One",
+      "slug": "MotelOne",
+      "ats": "smartrecruiters",
+      "registerName": "Motel One (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mother London",
+      "slug": "motherlondon",
+      "ats": "pinpoint",
+      "registerName": "Mother London Limited",
+      "auto": true
+    },
+    {
+      "name": "Mott MacDonald",
+      "slug": "MottMacDonald",
+      "ats": "smartrecruiters",
+      "registerName": "Mott MacDonald Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mountain Warehouse",
+      "slug": "mountainwarehouse",
+      "ats": "pinpoint",
+      "registerName": "Mountain Warehouse LTD",
+      "auto": true
+    },
+    {
+      "name": "MSC Cruises",
+      "slug": "msccruises",
+      "ats": "pinpoint",
+      "registerName": "MSC Cruises Limited",
+      "auto": true
+    },
+    {
+      "name": "MSX International",
+      "slug": "MSXInternational",
+      "ats": "smartrecruiters",
+      "registerName": "MSX International Ltd",
+      "auto": true
+    },
+    {
+      "name": "MW Eat",
+      "slug": "MWEat",
+      "ats": "smartrecruiters",
+      "registerName": "MW EAT LTD",
+      "auto": true
     }
   ]
 }
