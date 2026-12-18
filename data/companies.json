@@ -7482,6 +7482,314 @@
       "ats": "smartrecruiters",
       "registerName": "MW EAT LTD",
       "auto": true
+    },
+    {
+      "name": "Subway",
+      "slug": "subway",
+      "ats": "workable",
+      "registerName": "My Sub Limited T/A Subway",
+      "auto": true
+    },
+    {
+      "name": "Groupon",
+      "slug": "groupon",
+      "ats": "greenhouse",
+      "registerName": "mycitydeal Limited t/a Groupon",
+      "auto": true
+    },
+    {
+      "name": "myenergi",
+      "slug": "myenergi",
+      "ats": "teamtailor",
+      "registerName": "Myenergi Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mynt",
+      "slug": "mynt",
+      "ats": "teamtailor",
+      "registerName": "Mynt Ltd",
+      "auto": true
+    },
+    {
+      "name": "Naim Audio",
+      "slug": "naimaudio",
+      "ats": "pinpoint",
+      "registerName": "Naim Audio Ltd",
+      "auto": true
+    },
+    {
+      "name": "Natilik",
+      "slug": "natilik",
+      "ats": "teamtailor",
+      "registerName": "Natilik Limited",
+      "auto": true
+    },
+    {
+      "name": "Nationwide Platforms",
+      "slug": "nationwideplatforms",
+      "ats": "pinpoint",
+      "registerName": "Nationwide Platforms Limited",
+      "auto": true
+    },
+    {
+      "name": "Natter",
+      "slug": "natter",
+      "ats": "ashby",
+      "registerName": "Natter Ltd",
+      "auto": true
+    },
+    {
+      "name": "Natural Resources Wales",
+      "slug": "naturalresourceswales",
+      "ats": "pinpoint",
+      "registerName": "Natural Resources Wales",
+      "auto": true
+    },
+    {
+      "name": "NAVANTIA UK",
+      "slug": "NAVANTIAUK",
+      "ats": "smartrecruiters",
+      "registerName": "Navantia UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Neilson Financial Services",
+      "slug": "NeilsonFinancialServices",
+      "ats": "smartrecruiters",
+      "registerName": "Neilson Financial Services Limited",
+      "auto": true
+    },
+    {
+      "name": "NerdWallet",
+      "slug": "nerdwallet",
+      "ats": "ashby",
+      "registerName": "NerdWallet Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Net World Sports",
+      "slug": "networldsports",
+      "ats": "pinpoint",
+      "registerName": "Net World Sports Limited",
+      "auto": true
+    },
+    {
+      "name": "Network Plus",
+      "slug": "networkplus",
+      "ats": "pinpoint",
+      "registerName": "Network Plus Ltd",
+      "auto": true
+    },
+    {
+      "name": "Neudata",
+      "slug": "neudata",
+      "ats": "ashby",
+      "registerName": "Neudata Limited",
+      "auto": true
+    },
+    {
+      "name": "Neuphonic",
+      "slug": "neuphonic",
+      "ats": "ashby",
+      "registerName": "Neuphonic Limited",
+      "auto": true
+    },
+    {
+      "name": "New Lantern",
+      "slug": "newlantern",
+      "ats": "ashby",
+      "registerName": "New Lantern Limited",
+      "auto": true
+    },
+    {
+      "name": "Newable UK Holdings",
+      "slug": "newable",
+      "ats": "pinpoint",
+      "registerName": "Newable UK Holdings Ltd",
+      "auto": true
+    },
+    {
+      "name": "Nexthink",
+      "slug": "Nexthink",
+      "ats": "smartrecruiters",
+      "registerName": "Nexthink Limited",
+      "auto": true
+    },
+    {
+      "name": "Nominet",
+      "slug": "nominet",
+      "ats": "pinpoint",
+      "registerName": "Nominet",
+      "auto": true
+    },
+    {
+      "name": "Norit (UK)",
+      "slug": "norit",
+      "ats": "pinpoint",
+      "registerName": "Norit (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Normal Computing UK",
+      "slug": "normalcomputing",
+      "ats": "ashby",
+      "registerName": "Normal Computing UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "North Highland (UK)",
+      "slug": "northhighland",
+      "ats": "pinpoint",
+      "registerName": "North Highland (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Plain",
+      "slug": "plain",
+      "ats": "ashby",
+      "registerName": "Not Just Tickets Ltd t/a Plain",
+      "auto": true
+    },
+    {
+      "name": "Nova Systems (International )",
+      "slug": "novasystems",
+      "ats": "pinpoint",
+      "registerName": "Nova Systems (International )Ltd",
+      "auto": true
+    },
+    {
+      "name": "Novidea",
+      "slug": "novidea",
+      "ats": "ashby",
+      "registerName": "Novidea Limited",
+      "auto": true
+    },
+    {
+      "name": "Novo Nordisk",
+      "slug": "novonordisk",
+      "ats": "pinpoint",
+      "registerName": "Novo Nordisk Ltd",
+      "auto": true
+    },
+    {
+      "name": "Satalia",
+      "slug": "satalia",
+      "ats": "greenhouse",
+      "registerName": "NPCOMPLETE LTD T/A SATALIA",
+      "auto": true
+    },
+    {
+      "name": "NSC Global",
+      "slug": "nscglobal",
+      "ats": "pinpoint",
+      "registerName": "NSC Global Limited",
+      "auto": true
+    },
+    {
+      "name": "Nutanix",
+      "slug": "nutanix",
+      "ats": "pinpoint",
+      "registerName": "Nutanix Limited",
+      "auto": true
+    },
+    {
+      "name": "Oaknorth (UK)",
+      "slug": "oaknorth",
+      "ats": "ashby",
+      "registerName": "Oaknorth (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Objective Corporation UK",
+      "slug": "objective",
+      "ats": "lever",
+      "registerName": "Objective Corporation UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Ocubis",
+      "slug": "ocubis",
+      "ats": "pinpoint",
+      "registerName": "Ocubis Limited",
+      "auto": true
+    },
+    {
+      "name": "ODYSSEY (G.B)",
+      "slug": "odyssey",
+      "ats": "ashby",
+      "registerName": "ODYSSEY (G.B) LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Ogury",
+      "slug": "ogury",
+      "ats": "ashby",
+      "registerName": "Ogury Ltd",
+      "auto": true
+    },
+    {
+      "name": "Oh Polly",
+      "slug": "ohpolly",
+      "ats": "pinpoint",
+      "registerName": "Oh Polly Ltd",
+      "auto": true
+    },
+    {
+      "name": "Oil Change UK",
+      "slug": "oilchange",
+      "ats": "pinpoint",
+      "registerName": "Oil Change UK",
+      "auto": true
+    },
+    {
+      "name": "Oliver Wyman",
+      "slug": "oliverwyman",
+      "ats": "lever",
+      "registerName": "Oliver Wyman Limited",
+      "auto": true
+    },
+    {
+      "name": "OLIVERS TRAVELS",
+      "slug": "oliverstravels",
+      "ats": "pinpoint",
+      "registerName": "OLIVERS TRAVELS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Omaze UK",
+      "slug": "omaze",
+      "ats": "ashby",
+      "registerName": "Omaze UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Omnea",
+      "slug": "omnea",
+      "ats": "ashby",
+      "registerName": "Omnea Limited",
+      "auto": true
+    },
+    {
+      "name": "Onbe",
+      "slug": "onbe",
+      "ats": "greenhouse",
+      "registerName": "Onbe Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Fountain)",
+      "slug": "fountain",
+      "ats": "pinpoint",
+      "registerName": "OnboardIQ UK Limited (t/a Fountain)",
+      "auto": true
+    },
+    {
+      "name": "Onebright",
+      "slug": "onebright",
+      "ats": "pinpoint",
+      "registerName": "Onebright Ltd",
+      "auto": true
     }
   ]
 }

@@ -1,8 +1,58 @@
 {
- "generatedAt": "2026-12-18T05:19:55.319Z",
+ "generatedAt": "2026-12-18T12:42:49.852Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "smartrecruiters:Shawbrook:AwMDE2NzgzNzI2OA",
+   "title": "Head of Proposition Strategy",
+   "company": "Shawbrook",
+   "location": "London, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/Shawbrook/744000167837268",
+   "posted": "2026-12-18T09:27:55.544Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SHAWBROOK BANK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
+   "id": "greenhouse:tide:zLzgyMzc2MzgwMDM",
+   "title": "Head of Product, Payroll",
+   "company": "Tide",
+   "location": "United Kingdom",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8237638003",
+   "posted": "2026-12-18T00:26:33-05:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Tide Platform Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
   {
    "id": "smartrecruiters:FrasersGroup:AwMDE2NzcxODI0OQ",
    "title": "Senior Digital Trading Manager",
@@ -6451,32 +6501,6 @@
    "firstSeen": "2026-12-12T02:30:04.040Z"
   },
   {
-   "id": "adzuna:merge-money:yY2U9NWE1NWQ4ZmY",
-   "title": "Marketing Associate",
-   "company": "Merge Money",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/5999350542?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-11T10:26:21Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Merge Money Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-12T02:30:04.040Z"
-  },
-  {
    "id": "adzuna:google:0QjQ2OEY4NjBCNkU",
    "title": "Communications Manager, Technical Infrastructure, EMEA",
    "company": "Google",
@@ -8342,6 +8366,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
+  {
+   "id": "ashby:mergemoney:Y2U1ZTc0YmVmZjEw",
+   "title": "Marketing Associate",
+   "company": "Merge Money",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/mergemoney/f4aeaef4-b675-4cfc-a460-ce5e74beff10",
+   "posted": "2026-12-09T20:09:08.134+00:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Merge Money Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
   },
   {
    "id": "adzuna:places-for-people:3NTg0QTI2NzNBNzE",
@@ -10359,6 +10408,31 @@
    "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
+   "id": "greenhouse:moltonbrown:kPTQ3MzMyODcwMDY",
+   "title": "Visual Content Lead",
+   "company": "Molton Brown",
+   "location": "London",
+   "url": "https://molton-brown.voyse.io/gh-job/4733287006?gh_jid=4733287006",
+   "posted": "2026-12-03T09:47:42-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Molton Brown Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
    "id": "teamtailor:ocadoretail:F0aWMteW91dHViZQ",
    "title": "Digital Marketing Manager - Programmatic & YouTube",
    "company": "Ocado Retail",
@@ -10859,6 +10933,31 @@
    "firstSeen": "2026-11-24T07:01:01-05:00"
   },
   {
+   "id": "greenhouse:mirakl:MvNjI2Mzg2MDAwNA",
+   "title": "Senior Marketing Manager, Mirakl Ads",
+   "company": "Mirakl",
+   "location": "London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/mirakl/jobs/6263860004",
+   "posted": "2026-11-24T03:31:39-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Mirakl Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
    "id": "smartrecruiters:Shawbrook:AwMDE2MzE3NTkwMQ",
    "title": "PR & Communications Manager",
    "company": "Shawbrook",
@@ -10959,13 +11058,13 @@
    "firstSeen": "2026-12-13T07:33:29.642Z"
   },
   {
-   "id": "smartrecruiters:Experian:MDAwMTYyMjcwODIw",
-   "title": "Head of Product & Innovation",
-   "company": "Experian",
-   "location": "London, England, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/Experian/744000162270820",
-   "posted": "2026-11-18T11:01:45.480Z",
-   "salaryMin": null,
+   "id": "pinpoint:priorygroup:yYzk5OWI1NzJmMTI",
+   "title": "Internal Communications Officer",
+   "company": "Priory Group",
+   "location": "Marketing & Business Development · Manchester",
+   "url": "https://jobs.priorygroup.com/en/postings/cbaf4d10-c861-4e85-b983-2c999b572f12",
+   "posted": null,
+   "salaryMin": 34000,
    "code": "2493",
    "codeName": "Public relations professionals (includes social media managers)",
    "codeStatus": "eligible",
@@ -10974,14 +11073,114 @@
     "standard": 41700,
     "newEntrant": 33400
    },
-   "verdict": "no_salary",
+   "verdict": "new_entrant",
    "sponsor": {
-    "name": "EXPERIAN LIMITED",
-    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "name": "Priory Group",
+    "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "smartrecruiters",
-   "firstSeen": "2026-12-15T15:25:32.499Z"
+   "source": "pinpoint",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
+   "id": "pinpoint:londonandpartners:IzOTFjNGEzYWM2NA",
+   "title": "Growth Executive, Grow London Global",
+   "company": "London & Partners",
+   "location": "London · London",
+   "url": "https://talent.londonandpartners.com/en/postings/9041765d-1404-4aa2-b10a-2391c4a3ac64",
+   "posted": null,
+   "salaryMin": 35586,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "London & Partners Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
+   "id": "pinpoint:megans:NTg5MDQxYzE3MDhl",
+   "title": "Marketing Manager",
+   "company": "Megan's",
+   "location": "Megan’s by the Green · Parsons Green",
+   "url": "https://megans.pinpointhq.com/en/postings/f8b7a9ea-238c-481f-9679-589041c1708e",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Megan's",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
+   "id": "pinpoint:mountainwarehouse:BlNjZkZmU0M2IzNA",
+   "title": "Print Marketing Design Manager - 12 Month FTC",
+   "company": "Mountain Warehouse",
+   "location": "London · London",
+   "url": "https://careers.mountaingroup.com/en/postings/772bdf88-10ab-4d55-abe4-0e66dfe43b34",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Mountain Warehouse LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
+   "id": "pinpoint:mountainwarehouse:hkNzEyMGE3NWI4OQ",
+   "title": "Senior Social Media Executive",
+   "company": "Mountain Warehouse",
+   "location": "London · London",
+   "url": "https://careers.mountaingroup.com/en/postings/c88574ac-e6ce-483e-9a74-8d7120a75b89",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Mountain Warehouse LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
   },
   {
    "id": "pinpoint:magnet:ZGQwZDZiNGU0Yzc0",
@@ -11707,31 +11906,6 @@
    },
    "source": "pinpoint",
    "firstSeen": "2026-12-10T03:50:30.021Z"
-  },
-  {
-   "id": "pinpoint:davies:NmMyYjRhN2M3Y2M1",
-   "title": "Head of Proposition - Motor",
-   "company": "Davies Group",
-   "location": "Home United Kingdom · Home",
-   "url": "https://davies.pinpointhq.com/en/postings/2eba4e9e-904f-4f3c-8a9b-6c2b4a7c7cc5",
-   "posted": null,
-   "salaryMin": null,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Davies Group Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-10T03:00:05.718Z"
   }
  ]
 }
