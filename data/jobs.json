@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:30:33.465Z",
+ "generatedAt": "2026-12-19T09:11:19.871Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -1997,32 +1997,6 @@
    "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
-   "id": "adzuna:private-equity-insights:yY2U9NWE1NWQ4ZmY",
-   "title": "Growth Strategy Analyst",
-   "company": "Private Equity Insights",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6008072679?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-17T10:21:53Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
    "id": "adzuna:s-and-p-global:yY2U9NWE1NWQ4ZmY",
    "title": "Deputy Head of Marketing, Women's Summits",
    "company": "S&P Global",
@@ -2203,32 +2177,6 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-16T19:26:22.759Z"
-  },
-  {
-   "id": "adzuna:private-equity-insights:yY2U9NWE1NWQ4ZmY",
-   "title": "AI Growth Deployment Associate",
-   "company": "Private Equity Insights",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6008049631?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-17T10:03:31Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
    "id": "adzuna:sophos:yY2U9NWE1NWQ4ZmY",
@@ -3729,6 +3677,756 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-16T19:26:22.759Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNTk2MjAwMw",
+   "title": "Agentic Marketing Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8235962003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE3NTAwMw",
+   "title": "AI Growth Analyst",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236175003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE3ODAwMw",
+   "title": "AI Growth Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236178003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE3OTAwMw",
+   "title": "AI Growth Deployment Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236179003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE4MTAwMw",
+   "title": "AI Growth Deployment Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236181003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE4MDAwMw",
+   "title": "AI Growth Enablement Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236180003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE4MjAwMw",
+   "title": "AI Growth Solutions Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236182003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE4NDAwMw",
+   "title": "AI Growth Transformation Analyst",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236184003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjE4NTAwMw",
+   "title": "AI Growth Transformation Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236185003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIwMTAwMw",
+   "title": "Audience Growth Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236201003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIwNTAwMw",
+   "title": "Audience Growth Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236205003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIyMjAwMw",
+   "title": "Growth Analyst",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236222003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIyMzAwMw",
+   "title": "Growth Analytics Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236223003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIyNDAwMw",
+   "title": "Growth Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236224003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIyNzAwMw",
+   "title": "Growth Marketing Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236227003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIzMDAwMw",
+   "title": "Growth Marketing Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236230003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIzMjAwMw",
+   "title": "Growth Operations Analyst",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236232003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIzMzAwMw",
+   "title": "Growth Operations Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236233003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIzNDAwMw",
+   "title": "Growth Operations Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236234003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIzNTAwMw",
+   "title": "Growth Strategy Analyst",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236235003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjIzNjAwMw",
+   "title": "Growth Strategy Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236236003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI0NTAwMw",
+   "title": "Marketing Analyst",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236245003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI0NDAwMw",
+   "title": "Marketing Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236244003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI0NzAwMw",
+   "title": "Marketing Automation Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236247003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI0OTAwMw",
+   "title": "Marketing Automation Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236249003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI1NDAwMw",
+   "title": "Marketing Operations Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236254003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI1MzAwMw",
+   "title": "Marketing Operations Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236253003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI1MjAwMw",
+   "title": "Marketing Specialist",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236252003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI1NTAwMw",
+   "title": "Marketing Strategy Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236255003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "greenhouse:privateequityinsights:MvODIzNjI1NjAwMw",
+   "title": "Revenue Growth Associate",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8236256003",
+   "posted": "2026-12-15T14:01:18-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
   },
   {
    "id": "greenhouse:monzo:am9icy84NDg4MDcw",
@@ -5634,32 +6332,6 @@
    "sponsor": {
     "name": "Centrica plc",
     "rating": "Temporary Worker (A rating), Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-14T19:07:10.176Z"
-  },
-  {
-   "id": "adzuna:preply:yY2U9NWE1NWQ4ZmY",
-   "title": "Senior B2B Performance Marketing Manager",
-   "company": "Preply",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6002358942?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-13T10:29:42Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Preply UK Services Limited",
-    "rating": "Worker (A rating)",
     "match": "exact"
    },
    "source": "adzuna",
@@ -7872,6 +8544,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
+  {
+   "id": "ashby:preply:lNTAzY2FhZTI2ODc",
+   "title": "Senior B2B Performance Marketing Manager",
+   "company": "Preply UK Services",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/preply/6bc47559-3fe3-46a0-869f-e503caae2687",
+   "posted": "2026-12-11T13:45:45.042+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Preply UK Services Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
   },
   {
    "id": "smartrecruiters:AbbVie:5OTAwMTczOTA2MDY",
@@ -10647,58 +11344,6 @@
    "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
-   "id": "adzuna:private-equity-insights:yY2U9NWE1NWQ4ZmY",
-   "title": "AI Growth Transformation Analyst",
-   "company": "Private Equity Insights",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/5995847812?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-09T10:30:42Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
-   "id": "adzuna:private-equity-insights:yY2U9NWE1NWQ4ZmY",
-   "title": "Growth Operations Specialist",
-   "company": "Private Equity Insights",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/5995847472?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-09T10:30:29Z",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
    "id": "adzuna:surrey-county-cricket-club:yY2U9NWE1NWQ4ZmY",
    "title": "Head of Marketing",
    "company": "Surrey County Cricket Club",
@@ -11865,6 +12510,31 @@
    "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
+   "id": "greenhouse:privateequityinsights:MvODIyODI0NjAwMw",
+   "title": "Global Partnerships Manager at Private Equity Insights",
+   "company": "Private Equity Insights",
+   "location": "London, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/privateequityinsights/jobs/8228246003",
+   "posted": "2026-12-08T05:00:17-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "PRIVATE EQUITY INSIGHTS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
    "id": "greenhouse:insurtechinsights:cy84MjI4MjQ1MDAz",
    "title": "Global Partnerships Manager at Insurtech Insights",
    "company": "Insurtech Insights",
@@ -11963,6 +12633,31 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-13T07:33:29.642Z"
+  },
+  {
+   "id": "teamtailor:premiumcredit:NoaXAtbWFuYWdlcg",
+   "title": "Strategic Partnership Manager",
+   "company": "Premium Credit Limited",
+   "location": "London, United Kingdom",
+   "url": "https://careers.premiumcredit.com/jobs/8845049-strategic-partnership-manager",
+   "posted": "2026-12-04T17:14:16.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Premium Credit Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
   },
   {
    "id": "greenhouse:tide:zLzgyMTkyMDUwMDM",
@@ -12815,29 +13510,79 @@
    "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
-   "id": "ashby:omnea:dhYzM2MDhkZmY4NA",
-   "title": "Growth Marketing Manager",
-   "company": "Omnea",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/Omnea/580a458f-dd69-41fb-bf2a-7ac3608dff84",
-   "posted": "2026-11-19T08:50:44.070+00:00",
+   "id": "greenhouse:pubmatic:Q9NTQ4OTM0NjAwOA",
+   "title": "Marketing Coordinator",
+   "company": "PubMatic",
+   "location": "London, GB",
+   "url": "https://pubmatic.com/job/?gh_jid=5489346008",
+   "posted": "2026-11-20T04:30:10-05:00",
    "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
    "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
+    "standard": 41700,
+    "newEntrant": 33400
    },
    "verdict": "no_salary",
    "sponsor": {
-    "name": "Omnea Limited",
+    "name": "PubMatic Ltd",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
-   "source": "ashby",
-   "firstSeen": "2026-12-18T19:45:19.061Z"
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "pinpoint:pophamsbakery:Q2ODAxNjU4ODk4NQ",
+   "title": "Marketing Executive",
+   "company": "POPHAMS BAKERY",
+   "location": "Victoria Park · London",
+   "url": "https://pophamsbakery.pinpointhq.com/en/postings/dc3bd13c-efd8-4c5f-886a-468016588985",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "POPHAMS BAKERY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "pinpoint:pulsant:NiNWRhZDI3NWU4YQ",
+   "title": "Head of Procurement",
+   "company": "Pulsant",
+   "location": "Edinburgh office · Edinburgh",
+   "url": "https://careers.pulsant.com/en/postings/6bb01fb5-82b3-4e01-bb81-cb5dad275e8a",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Pulsant Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
   },
   {
    "id": "pinpoint:elemis:YTQ2NDcyM2IzNDcw",

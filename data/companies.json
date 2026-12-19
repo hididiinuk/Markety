@@ -8574,6 +8574,328 @@
       "ats": "greenhouse",
       "registerName": "Quotient Therapeutics Limited",
       "auto": true
+    },
+    {
+      "name": "Ranger Services Holdings",
+      "slug": "ranger",
+      "ats": "lever",
+      "registerName": "Ranger Services Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Rated People",
+      "slug": "RatedPeople",
+      "ats": "smartrecruiters",
+      "registerName": "Rated People Ltd",
+      "auto": true
+    },
+    {
+      "name": "REACH",
+      "slug": "reach",
+      "ats": "ashby",
+      "registerName": "REACH COFFEE LIMITED T/A REACH",
+      "auto": true
+    },
+    {
+      "name": "Reachdesk Ltd",
+      "slug": "reachdesk",
+      "ats": "greenhouse",
+      "registerName": "Reachdesk Ltd",
+      "auto": true
+    },
+    {
+      "name": "Read Foundation",
+      "slug": "readfoundation",
+      "ats": "pinpoint",
+      "registerName": "Read Foundation",
+      "auto": true
+    },
+    {
+      "name": "Reconomy (UK)",
+      "slug": "reconomy",
+      "ats": "pinpoint",
+      "registerName": "Reconomy (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "RECYCLEYE",
+      "slug": "recycleye",
+      "ats": "greenhouse",
+      "registerName": "Recycleye",
+      "auto": true
+    },
+    {
+      "name": "Redsift",
+      "slug": "redsift",
+      "ats": "pinpoint",
+      "registerName": "Redsift Limited",
+      "auto": true
+    },
+    {
+      "name": "Reedsy",
+      "slug": "reedsy",
+      "ats": "ashby",
+      "registerName": "Reedsy Limited",
+      "auto": true
+    },
+    {
+      "name": "Refeyn Ltd",
+      "slug": "refeyn",
+      "ats": "greenhouse",
+      "registerName": "Refeyn Limited",
+      "auto": true
+    },
+    {
+      "name": "Refuge",
+      "slug": "refuge",
+      "ats": "pinpoint",
+      "registerName": "Refuge",
+      "auto": true
+    },
+    {
+      "name": "REHAU",
+      "slug": "rehau",
+      "ats": "pinpoint",
+      "registerName": "REHAU Ltd",
+      "auto": true
+    },
+    {
+      "name": "Reincubate",
+      "slug": "reincubate",
+      "ats": "pinpoint",
+      "registerName": "Reincubate Limited",
+      "auto": true
+    },
+    {
+      "name": "RELEX Solutions",
+      "slug": "relex",
+      "ats": "greenhouse",
+      "registerName": "Relex Ltd",
+      "auto": true
+    },
+    {
+      "name": "Reliant",
+      "slug": "reliant",
+      "ats": "greenhouse",
+      "registerName": "Reliant Solutions Ltd",
+      "auto": true
+    },
+    {
+      "name": "Reltio UK",
+      "slug": "reltio",
+      "ats": "pinpoint",
+      "registerName": "Reltio UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Remotepass",
+      "slug": "remotepass",
+      "ats": "pinpoint",
+      "registerName": "Remotepass Ltd",
+      "auto": true
+    },
+    {
+      "name": "Rendesco",
+      "slug": "rendesco",
+      "ats": "pinpoint",
+      "registerName": "Rendesco",
+      "auto": true
+    },
+    {
+      "name": "Replimune",
+      "slug": "replimune",
+      "ats": "ashby",
+      "registerName": "Replimune Limited",
+      "auto": true
+    },
+    {
+      "name": "Reply",
+      "slug": "reply",
+      "ats": "lever",
+      "registerName": "Reply Limited",
+      "auto": true
+    },
+    {
+      "name": "Reprieve",
+      "slug": "reprieve",
+      "ats": "pinpoint",
+      "registerName": "Reprieve",
+      "auto": true
+    },
+    {
+      "name": "Resilinc UK",
+      "slug": "resilinc",
+      "ats": "lever",
+      "registerName": "Resilinc UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Reversec UK",
+      "slug": "reversec",
+      "ats": "pinpoint",
+      "registerName": "Reversec UK Limited",
+      "auto": true
+    },
+    {
+      "name": "RevX",
+      "slug": "revx",
+      "ats": "greenhouse",
+      "registerName": "RevX Limited",
+      "auto": true
+    },
+    {
+      "name": "Tillo",
+      "slug": "tillo",
+      "ats": "ashby",
+      "registerName": "Reward Cloud Ltd t/a Tillo",
+      "auto": true
+    },
+    {
+      "name": "Reward Gateway",
+      "slug": "RewardGateway",
+      "ats": "smartrecruiters",
+      "registerName": "Reward Gateway (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Richmond Pharmacology",
+      "slug": "richmondpharmacology",
+      "ats": "pinpoint",
+      "registerName": "Richmond Pharmacology Ltd",
+      "auto": true
+    },
+    {
+      "name": "Rider Levett Bucknall",
+      "slug": "riderlevettbucknall",
+      "ats": "recruitee",
+      "registerName": "Rider Levett Bucknall UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Rigetti UK",
+      "slug": "rigetti",
+      "ats": "lever",
+      "registerName": "Rigetti UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Right Formula",
+      "slug": "rightformula",
+      "ats": "lever",
+      "registerName": "Right Formula Ltd",
+      "auto": true
+    },
+    {
+      "name": "Riplo",
+      "slug": "riplo",
+      "ats": "ashby",
+      "registerName": "Riplo Limited",
+      "auto": true
+    },
+    {
+      "name": "Ripple",
+      "slug": "ripple",
+      "ats": "greenhouse",
+      "registerName": "Ripple+ Limited",
+      "auto": true
+    },
+    {
+      "name": "Rise To",
+      "slug": "RiseTo",
+      "ats": "smartrecruiters",
+      "registerName": "RISE TO LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Risk Ledger",
+      "slug": "riskledger",
+      "ats": "greenhouse",
+      "registerName": "Risk Ledger Ltd",
+      "auto": true
+    },
+    {
+      "name": "RISKIFIED UK",
+      "slug": "riskified",
+      "ats": "pinpoint",
+      "registerName": "RISKIFIED UK LTD",
+      "auto": true
+    },
+    {
+      "name": "RIVER UK",
+      "slug": "river",
+      "ats": "ashby",
+      "registerName": "RIVER UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Riverlane",
+      "slug": "riverlane",
+      "ats": "greenhouse",
+      "registerName": "Riverlane Ltd",
+      "auto": true
+    },
+    {
+      "name": "Pivotal",
+      "slug": "pivotal",
+      "ats": "ashby",
+      "registerName": "RMS Cash Solutions Ltd T/A Pivotal",
+      "auto": true
+    },
+    {
+      "name": "Robert Walters",
+      "slug": "robertwalters",
+      "ats": "pinpoint",
+      "registerName": "Robert Walters PLC",
+      "auto": true
+    },
+    {
+      "name": "Rockliffe Hall",
+      "slug": "rockliffehall",
+      "ats": "pinpoint",
+      "registerName": "Rockliffe Hall",
+      "auto": true
+    },
+    {
+      "name": "Roivant Sciences",
+      "slug": "roivantsciences",
+      "ats": "greenhouse",
+      "registerName": "Roivant Sciences Ltd",
+      "auto": true
+    },
+    {
+      "name": "Roland Berger",
+      "slug": "RolandBerger",
+      "ats": "smartrecruiters",
+      "registerName": "Roland Berger",
+      "auto": true
+    },
+    {
+      "name": "Rowan International",
+      "slug": "rowan",
+      "ats": "ashby",
+      "registerName": "Rowan International Limited",
+      "auto": true
+    },
+    {
+      "name": "RSBG UK",
+      "slug": "rsbguk",
+      "ats": "pinpoint",
+      "registerName": "RSBG UK Limited",
+      "auto": true
+    },
+    {
+      "name": "RTB House",
+      "slug": "rtbhouse",
+      "ats": "greenhouse",
+      "registerName": "RTB House Limited",
+      "auto": true
+    },
+    {
+      "name": "Ryder Architecture",
+      "slug": "RyderArchitecture",
+      "ats": "smartrecruiters",
+      "registerName": "Ryder Architecture Limited",
+      "auto": true
     }
   ]
 }
