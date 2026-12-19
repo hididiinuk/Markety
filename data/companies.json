@@ -9169,6 +9169,349 @@
       "ats": "greenhouse",
       "registerName": "Showpad Ltd",
       "auto": true
+    },
+    {
+      "name": "Sievo",
+      "slug": "sievo",
+      "ats": "ashby",
+      "registerName": "Sievo Ltd",
+      "auto": true
+    },
+    {
+      "name": "Signable",
+      "slug": "signable",
+      "ats": "pinpoint",
+      "registerName": "Signable Limited",
+      "auto": true
+    },
+    {
+      "name": "SilverDoor",
+      "slug": "silverdoor",
+      "ats": "pinpoint",
+      "registerName": "SilverDoor Limited",
+      "auto": true
+    },
+    {
+      "name": "Simpplr",
+      "slug": "simpplr",
+      "ats": "greenhouse",
+      "registerName": "SIMPPLR Limited",
+      "auto": true
+    },
+    {
+      "name": "Singlestore UK",
+      "slug": "singlestore",
+      "ats": "pinpoint",
+      "registerName": "Singlestore UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Singular UK",
+      "slug": "singular",
+      "ats": "ashby",
+      "registerName": "Singular UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Sitecore UK",
+      "slug": "sitecore",
+      "ats": "ashby",
+      "registerName": "Sitecore UK Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Sitehop",
+      "slug": "sitehop",
+      "ats": "pinpoint",
+      "registerName": "Sitehop Ltd",
+      "auto": true
+    },
+    {
+      "name": "Sitemark",
+      "slug": "sitemark",
+      "ats": "ashby",
+      "registerName": "Sitemark Limited",
+      "auto": true
+    },
+    {
+      "name": "Sitemate Services UK",
+      "slug": "sitemate",
+      "ats": "ashby",
+      "registerName": "Sitemate Services UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Sitetracker UK",
+      "slug": "sitetracker",
+      "ats": "lever",
+      "registerName": "Sitetracker UK Limited",
+      "auto": true
+    },
+    {
+      "name": "SlideGenius",
+      "slug": "slidegenius",
+      "ats": "lever",
+      "registerName": "SlideGenius Limited",
+      "auto": true
+    },
+    {
+      "name": "Smarkets",
+      "slug": "smarkets",
+      "ats": "ashby",
+      "registerName": "Smarkets Limited",
+      "auto": true
+    },
+    {
+      "name": "Smart Currency Exchange",
+      "slug": "smartcurrencyexchange",
+      "ats": "pinpoint",
+      "registerName": "Smart Currency Exchange Limited",
+      "auto": true
+    },
+    {
+      "name": "Smart Energy Services",
+      "slug": "smartenergy",
+      "ats": "lever",
+      "registerName": "Smart Energy Services Ltd",
+      "auto": true
+    },
+    {
+      "name": "Smart Managed Solutions",
+      "slug": "smartmanagedsolutions",
+      "ats": "pinpoint",
+      "registerName": "Smart Managed Solutions",
+      "auto": true
+    },
+    {
+      "name": "Smartedge Solutions",
+      "slug": "SmartedgeSolutions",
+      "ats": "smartrecruiters",
+      "registerName": "Smartedge Solutions Limited",
+      "auto": true
+    },
+    {
+      "name": "SnapLogic UK",
+      "slug": "snaplogic",
+      "ats": "lever",
+      "registerName": "SnapLogic UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Socitm Advisory",
+      "slug": "socitmadvisory",
+      "ats": "pinpoint",
+      "registerName": "Socitm Advisory Limited",
+      "auto": true
+    },
+    {
+      "name": "SOFAR SOUNDS",
+      "slug": "sofarsounds",
+      "ats": "lever",
+      "registerName": "SOFAR SOUNDS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Solink (UK)",
+      "slug": "solink",
+      "ats": "ashby",
+      "registerName": "Solink (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Solve Intelligence",
+      "slug": "solveintelligence",
+      "ats": "ashby",
+      "registerName": "Solve Intelligence Limited",
+      "auto": true
+    },
+    {
+      "name": "SonarSource UK",
+      "slug": "sonarsource",
+      "ats": "lever",
+      "registerName": "SonarSource UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Sonatype UK",
+      "slug": "sonatype",
+      "ats": "lever",
+      "registerName": "Sonatype UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Songtradr UK",
+      "slug": "songtradr",
+      "ats": "pinpoint",
+      "registerName": "Songtradr UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Sonovate",
+      "slug": "sonovate",
+      "ats": "pinpoint",
+      "registerName": "Sonovate Limited",
+      "auto": true
+    },
+    {
+      "name": "SOPHOS",
+      "slug": "sophos",
+      "ats": "ashby",
+      "registerName": "SOPHOS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Sopra Steria",
+      "slug": "soprasteria",
+      "ats": "pinpoint",
+      "registerName": "Sopra Steria Limited",
+      "auto": true
+    },
+    {
+      "name": "SPAITIAL",
+      "slug": "spaitial",
+      "ats": "ashby",
+      "registerName": "SPAITIAL LTD",
+      "auto": true
+    },
+    {
+      "name": "Sparta Global",
+      "slug": "spartaglobal",
+      "ats": "pinpoint",
+      "registerName": "Sparta Global Limited",
+      "auto": true
+    },
+    {
+      "name": "SPEAR-UK",
+      "slug": "spear",
+      "ats": "lever",
+      "registerName": "SPEAR-UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Spektrix",
+      "slug": "spektrix",
+      "ats": "pinpoint",
+      "registerName": "Spektrix Limited",
+      "auto": true
+    },
+    {
+      "name": "Splend",
+      "slug": "splend",
+      "ats": "lever",
+      "registerName": "Splend Ltd",
+      "auto": true
+    },
+    {
+      "name": "Sportradar",
+      "slug": "Sportradar",
+      "ats": "smartrecruiters",
+      "registerName": "Sportradar UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Spotted Zebra",
+      "slug": "SpottedZebra",
+      "ats": "smartrecruiters",
+      "registerName": "Spotted Zebra Ltd",
+      "auto": true
+    },
+    {
+      "name": "Spreetail UK",
+      "slug": "spreetail",
+      "ats": "lever",
+      "registerName": "Spreetail UK Limited",
+      "auto": true
+    },
+    {
+      "name": "SPT Labtech",
+      "slug": "sptlabtech",
+      "ats": "pinpoint",
+      "registerName": "SPT Labtech Limited",
+      "auto": true
+    },
+    {
+      "name": "Squint Opera",
+      "slug": "squintopera",
+      "ats": "greenhouse",
+      "registerName": "Squint/Opera Ltd",
+      "auto": true
+    },
+    {
+      "name": "Squiz (UK)",
+      "slug": "squiz",
+      "ats": "pinpoint",
+      "registerName": "Squiz (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Fathom",
+      "slug": "fathom",
+      "ats": "ashby",
+      "registerName": "SSBN Ltd. t/a Fathom",
+      "auto": true
+    },
+    {
+      "name": "Stack Overflow",
+      "slug": "stackoverflow",
+      "ats": "pinpoint",
+      "registerName": "Stack Overflow Ltd",
+      "auto": true
+    },
+    {
+      "name": "Stagecoach Holdings",
+      "slug": "stagecoach",
+      "ats": "pinpoint",
+      "registerName": "Stagecoach Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Stanton Williams",
+      "slug": "stantonwilliams",
+      "ats": "pinpoint",
+      "registerName": "Stanton Williams Limited",
+      "auto": true
+    },
+    {
+      "name": "StarCompliance",
+      "slug": "starcompliance",
+      "ats": "lever",
+      "registerName": "StarCompliance",
+      "auto": true
+    },
+    {
+      "name": "StarRez",
+      "slug": "starrez",
+      "ats": "greenhouse",
+      "registerName": "StarRez Ltd",
+      "auto": true
+    },
+    {
+      "name": "Statista",
+      "slug": "statista",
+      "ats": "ashby",
+      "registerName": "Statista Ltd",
+      "auto": true
+    },
+    {
+      "name": "Statkraft UK",
+      "slug": "statkraftuk",
+      "ats": "greenhouse",
+      "registerName": "Statkraft UK Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Steelite International",
+      "slug": "steelite",
+      "ats": "pinpoint",
+      "registerName": "Steelite International Limited",
+      "auto": true
+    },
+    {
+      "name": "Stefanini UK",
+      "slug": "stefanini",
+      "ats": "pinpoint",
+      "registerName": "Stefanini UK Limited",
+      "auto": true
     }
   ]
 }
