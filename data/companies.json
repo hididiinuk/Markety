@@ -8896,6 +8896,279 @@
       "ats": "smartrecruiters",
       "registerName": "Ryder Architecture Limited",
       "auto": true
+    },
+    {
+      "name": "Sabio",
+      "slug": "sabio",
+      "ats": "pinpoint",
+      "registerName": "Sabio Ltd",
+      "auto": true
+    },
+    {
+      "name": "SABLE INTERNATIONAL",
+      "slug": "sable",
+      "ats": "ashby",
+      "registerName": "SABLE INTERNATIONAL LIMITED",
+      "auto": true
+    },
+    {
+      "name": "SACYR",
+      "slug": "sacyr",
+      "ats": "teamtailor",
+      "registerName": "Sacyr UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Safestore",
+      "slug": "safestore",
+      "ats": "pinpoint",
+      "registerName": "Safestore Limited",
+      "auto": true
+    },
+    {
+      "name": "Saffery",
+      "slug": "saffery",
+      "ats": "pinpoint",
+      "registerName": "Saffery LLP",
+      "auto": true
+    },
+    {
+      "name": "Sagentia",
+      "slug": "sagentia",
+      "ats": "pinpoint",
+      "registerName": "Sagentia Ltd",
+      "auto": true
+    },
+    {
+      "name": "Apexon)",
+      "slug": "apexon",
+      "ats": "pinpoint",
+      "registerName": "Saggezza Limited (trading as Apexon)",
+      "auto": true
+    },
+    {
+      "name": "Saint Gobain",
+      "slug": "SaintGobain",
+      "ats": "smartrecruiters",
+      "registerName": "Saint-Gobain Ltd",
+      "auto": true
+    },
+    {
+      "name": "Salary Finance",
+      "slug": "salaryfinance",
+      "ats": "greenhouse",
+      "registerName": "Salary Finance Limited",
+      "auto": true
+    },
+    {
+      "name": "Salix Homes",
+      "slug": "salixhomes",
+      "ats": "pinpoint",
+      "registerName": "Salix Homes Ltd",
+      "auto": true
+    },
+    {
+      "name": "Sanity UK Inc",
+      "slug": "sanity",
+      "ats": "ashby",
+      "registerName": "Sanity UK Inc Ltd",
+      "auto": true
+    },
+    {
+      "name": "Santen",
+      "slug": "Santen",
+      "ats": "smartrecruiters",
+      "registerName": "Santen UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Sapio Sciences UK",
+      "slug": "sapiosciences",
+      "ats": "lever",
+      "registerName": "Sapio Sciences UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Sarvam Health",
+      "slug": "sarvam",
+      "ats": "ashby",
+      "registerName": "Sarvam Services Ltd T/A Sarvam Health",
+      "auto": true
+    },
+    {
+      "name": "Savills",
+      "slug": "savills",
+      "ats": "teamtailor",
+      "registerName": "Savills plc",
+      "auto": true
+    },
+    {
+      "name": "Scalian",
+      "slug": "Scalian",
+      "ats": "smartrecruiters",
+      "registerName": "SCALIAN UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Scality",
+      "slug": "scality",
+      "ats": "lever",
+      "registerName": "Scality Limited",
+      "auto": true
+    },
+    {
+      "name": "Scandit",
+      "slug": "scandit",
+      "ats": "greenhouse",
+      "registerName": "Scandit Ltd",
+      "auto": true
+    },
+    {
+      "name": "Scissero",
+      "slug": "scissero",
+      "ats": "teamtailor",
+      "registerName": "Scissero Ltd",
+      "auto": true
+    },
+    {
+      "name": "Scoffable",
+      "slug": "scoffable",
+      "ats": "greenhouse",
+      "registerName": "Scoffable Ltd",
+      "auto": true
+    },
+    {
+      "name": "Scolmore International",
+      "slug": "scolmore",
+      "ats": "pinpoint",
+      "registerName": "Scolmore International Limited",
+      "auto": true
+    },
+    {
+      "name": "Scott Logic",
+      "slug": "scottlogic",
+      "ats": "lever",
+      "registerName": "Scott Logic Limited",
+      "auto": true
+    },
+    {
+      "name": "ScreenCloud",
+      "slug": "screencloud",
+      "ats": "teamtailor",
+      "registerName": "ScreenCloud Limited",
+      "auto": true
+    },
+    {
+      "name": "Seamflow",
+      "slug": "seamflow",
+      "ats": "ashby",
+      "registerName": "Seamflow Ltd",
+      "auto": true
+    },
+    {
+      "name": "Searchable",
+      "slug": "searchable",
+      "ats": "ashby",
+      "registerName": "Searchable Ltd",
+      "auto": true
+    },
+    {
+      "name": "Secure Code Warrior",
+      "slug": "securecodewarrior",
+      "ats": "lever",
+      "registerName": "Secure Code Warrior Limited",
+      "auto": true
+    },
+    {
+      "name": "Sedna",
+      "slug": "sedna",
+      "ats": "greenhouse",
+      "registerName": "Sedna Systems Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Seidor UK",
+      "slug": "seidor",
+      "ats": "pinpoint",
+      "registerName": "Seidor UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Selina Finance",
+      "slug": "selinafinance",
+      "ats": "recruitee",
+      "registerName": "Selina Finance Limited",
+      "auto": true
+    },
+    {
+      "name": "Sentry",
+      "slug": "sentry",
+      "ats": "ashby",
+      "registerName": "Sentry Ltd",
+      "auto": true
+    },
+    {
+      "name": "Sequence International",
+      "slug": "sequence",
+      "ats": "ashby",
+      "registerName": "Sequence International Limited",
+      "auto": true
+    },
+    {
+      "name": "ServiceRocket",
+      "slug": "servicerocket",
+      "ats": "lever",
+      "registerName": "ServiceRocket Limited",
+      "auto": true
+    },
+    {
+      "name": "Sesame-UK",
+      "slug": "sesame",
+      "ats": "ashby",
+      "registerName": "Sesame-UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Sharpsmart",
+      "slug": "sharpsmart",
+      "ats": "greenhouse",
+      "registerName": "Sharpsmart Limited",
+      "auto": true
+    },
+    {
+      "name": "Shepherd Neame",
+      "slug": "shepherdneame",
+      "ats": "pinpoint",
+      "registerName": "Shepherd Neame Limited",
+      "auto": true
+    },
+    {
+      "name": "S.H.I.E.L.D.",
+      "slug": "shield",
+      "ats": "greenhouse",
+      "registerName": "Shield Systems Ltd",
+      "auto": true
+    },
+    {
+      "name": "Shift Holdings",
+      "slug": "shift",
+      "ats": "ashby",
+      "registerName": "Shift Holdings Ltd",
+      "auto": true
+    },
+    {
+      "name": "Shopify UK",
+      "slug": "shopify",
+      "ats": "pinpoint",
+      "registerName": "Shopify UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Showpad",
+      "slug": "showpad",
+      "ats": "greenhouse",
+      "registerName": "Showpad Ltd",
+      "auto": true
     }
   ]
 }

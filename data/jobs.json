@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-19T09:11:19.871Z",
+ "generatedAt": "2026-12-19T15:00:26.703Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "greenhouse:duettoresearch:am9icy84NDcyNzU2",
+   "title": "Product Marketing Manager",
+   "company": "Duetto Research",
+   "location": "Spain ; United Kingdom; United States ",
+   "url": "https://job-boards.greenhouse.io/duettoresearch/jobs/8472756",
+   "posted": "2026-12-19T04:32:56-05:00",
+   "salaryMin": 92900,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Duetto Research Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T14:58:22.032Z"
+  },
   {
    "id": "adzuna:haldane-fisher:EOUQ3MDJDRjEyM0U",
    "title": "Marketing Executive - Newry",
@@ -12985,6 +13010,31 @@
    "firstSeen": "2026-12-10T03:00:05.718Z"
   },
   {
+   "id": "greenhouse:riskledger:zLzUwNTczNDIxMDE",
+   "title": "Senior Demand Campaign Manager",
+   "company": "Risk Ledger",
+   "location": "London",
+   "url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5057342101",
+   "posted": "2026-12-02T10:45:11-05:00",
+   "salaryMin": 75000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Risk Ledger Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-19T14:58:22.032Z"
+  },
+  {
    "id": "greenhouse:deliveroo:pvYnMvODQzNzEyNw",
    "title": "Growth Strategy & Operations Manager, New Verticals",
    "company": "Deliveroo",
@@ -13533,6 +13583,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
+   "id": "ashby:reedsy:yMTllYzliYjM5OTM",
+   "title": "Senior SEO/GEO Specialist - Remote",
+   "company": "Reedsy",
+   "location": "United Kingdom · Remote",
+   "url": "https://jobs.ashbyhq.com/reedsy/d05ed43f-5776-4ef7-9b94-219ec9bb3993",
+   "posted": "2026-11-19T16:55:06.295+00:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Reedsy Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-19T14:58:22.032Z"
   },
   {
    "id": "pinpoint:pophamsbakery:Q2ODAxNjU4ODk4NQ",
