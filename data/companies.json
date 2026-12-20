@@ -10807,6 +10807,48 @@
       "ats": "pinpoint",
       "registerName": "Akari Care Limited",
       "auto": true
+    },
+    {
+      "name": "AmBience Healthcare",
+      "slug": "ambiencehealthcare",
+      "ats": "ashby",
+      "registerName": "AmBience Healthcare Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cera Care",
+      "slug": "CeraCare",
+      "ats": "smartrecruiters",
+      "registerName": "Cera Care Limited",
+      "auto": true
+    },
+    {
+      "name": "Chosen Care Group",
+      "slug": "ChosenCareGroup",
+      "ats": "smartrecruiters",
+      "registerName": "Chosen Care Group Limited",
+      "auto": true
+    },
+    {
+      "name": "Clece Care Services",
+      "slug": "clececare",
+      "ats": "pinpoint",
+      "registerName": "Clece Care Services Ltd",
+      "auto": true
+    },
+    {
+      "name": "Clover Health and Homecare",
+      "slug": "CloverHealthAndHomecare",
+      "ats": "smartrecruiters",
+      "registerName": "Clover Health and Homecare",
+      "auto": true
+    },
+    {
+      "name": "Coya Restaurant",
+      "slug": "CoyaRestaurant",
+      "ats": "smartrecruiters",
+      "registerName": "Coya (Restaurant) Limited",
+      "auto": true
     }
   ]
 }
