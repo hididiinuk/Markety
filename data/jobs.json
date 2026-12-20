@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T04:58:20.280Z",
+ "generatedAt": "2026-12-20T12:12:17.480Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -2492,6 +2492,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-13T07:33:29.642Z"
+  },
+  {
+   "id": "greenhouse:ifrsfoundation:cy81MDgzOTY5MTAx",
+   "title": "Editor (FTC Parental Cover)",
+   "company": "IFRS Foundation",
+   "location": "London",
+   "url": "https://job-boards.eu.greenhouse.io/ifrsfoundation/jobs/5083969101",
+   "posted": "2026-12-18T04:52:46-05:00",
+   "salaryMin": null,
+   "code": "2491",
+   "codeName": "Newspaper, periodical and broadcast editors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "The IFRS Foundation",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
   },
   {
    "id": "teamtailor:outsideclinic:Mtc3BlY2lhbGlzdA",
@@ -9554,6 +9579,31 @@
    "firstSeen": "2026-12-12T02:30:04.040Z"
   },
   {
+   "id": "ashby:tonies:zZTIwNWQwM2FhNzc",
+   "title": "Global Growth Operations & AI Transformation Lead - UK / London (Remote/Hybrid)",
+   "company": "TONIES UK",
+   "location": "UK - Remote · London",
+   "url": "https://jobs.ashbyhq.com/tonies/c3fc9f73-2559-4e38-bccb-3e205d03aa77",
+   "posted": "2026-12-11T20:05:12.847+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "TONIES UK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
+  },
+  {
    "id": "adzuna:axiom-hospitality:0QzMxNjIzMTRGNDk",
    "title": "Senior Marketing Manager",
    "company": "Axiom Hospitality",
@@ -11073,58 +11123,6 @@
    "verdict": "no_salary",
    "sponsor": {
     "name": "Renishaw plc",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
-   "id": "adzuna:trainline:yY2U9NWE1NWQ4ZmY",
-   "title": "Head of Brand Media",
-   "company": "Trainline",
-   "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/5998184909?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-10T17:18:35Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Trainline.com Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
-   "id": "adzuna:trainline:yY2U9NWE1NWQ4ZmY",
-   "title": "Midweight Brand Designer",
-   "company": "Trainline",
-   "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/5998184903?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-10T17:18:35Z",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Trainline.com Ltd",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
@@ -14010,6 +14008,31 @@
    "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
+   "id": "ashby:tonies:4ZDNlMDZjZTM5ZWU",
+   "title": "Head of Product – ATB (Above the Box)",
+   "company": "TONIES UK",
+   "location": "London · UK",
+   "url": "https://jobs.ashbyhq.com/tonies/f4f4897b-c725-4503-bebe-8d3e06ce39ee",
+   "posted": "2026-12-08T10:56:24.278+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "TONIES UK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
+  },
+  {
    "id": "adzuna:belmond:yY2U9NWE1NWQ4ZmY",
    "title": "Commercial Content Manager (Maternity Cover)",
    "company": "Belmond",
@@ -14612,6 +14635,31 @@
    "firstSeen": "2026-12-02T10:26:43-05:00"
   },
   {
+   "id": "greenhouse:tripadvisor:am9icy84NDM3MjU5",
+   "title": "Lead Content Specialist Analytics & Automation",
+   "company": "Tripadvisor",
+   "location": "London United Kingdom",
+   "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8437259",
+   "posted": "2026-12-02T05:35:03-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "TripAdvisor Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
+  },
+  {
    "id": "ashby:faculty:MTAyMmFlNzAwMmEz",
    "title": "Senior Graphic Designer",
    "company": "Faculty Services",
@@ -14635,6 +14683,81 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
+   "id": "greenhouse:trustpilot:9qaWQ9ODQyMDIyOQ",
+   "title": "Global CRM & Lifecycle Manager",
+   "company": "Trustpilot",
+   "location": "Edinburgh; London",
+   "url": "https://corporate.trustpilot.com/careers/job/8420229?gh_jid=8420229",
+   "posted": "2026-12-01T12:28:48-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Trustpilot Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
+  },
+  {
+   "id": "ashby:trainline:0NDkwZGNiMmRlYzA",
+   "title": "Midweight Brand Designer",
+   "company": "Trainline.com",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/trainline/d0ce748d-1e20-4b2a-941c-4490dcb2dec0",
+   "posted": "2026-12-01T17:19:45.840+00:00",
+   "salaryMin": 40000,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "Trainline.com Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
+  },
+  {
+   "id": "ashby:tonies:5NmY3OTBiZGY2Y2M",
+   "title": "Head of Demand Planning Europe (all genders)",
+   "company": "TONIES UK",
+   "location": "Düsseldorf · London",
+   "url": "https://jobs.ashbyhq.com/tonies/b036116f-1bbd-4d7a-8fb8-96f790bdf6cc",
+   "posted": "2026-11-30T19:23:35.621+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "TONIES UK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
   },
   {
    "id": "smartrecruiters:CliffordChance:MDAwMTY0MzQyNDg3",
@@ -14885,6 +15008,31 @@
    },
    "source": "lever",
    "firstSeen": "2026-12-16T08:31:06.572Z"
+  },
+  {
+   "id": "ashby:trainline:xMjU2YTFiMzQ0ZjI",
+   "title": "Head of Brand Media",
+   "company": "Trainline.com",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/trainline/bec4a1fe-59a9-4e19-9a80-1256a1b344f2",
+   "posted": "2026-11-26T16:53:02.201+00:00",
+   "salaryMin": 90000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Trainline.com Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T12:09:28.074Z"
   },
   {
    "id": "greenhouse:deliveroo:pvYnMvODQxOTM1OQ",
@@ -15162,31 +15310,6 @@
    "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
-   "id": "greenhouse:pubmatic:Q9NTQ4OTM0NjAwOA",
-   "title": "Marketing Coordinator",
-   "company": "PubMatic",
-   "location": "London, GB",
-   "url": "https://pubmatic.com/job/?gh_jid=5489346008",
-   "posted": "2026-11-20T04:30:10-05:00",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "PubMatic Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-19T09:09:15.116Z"
-  },
-  {
    "id": "pinpoint:pophamsbakery:Q2ODAxNjU4ODk4NQ",
    "title": "Marketing Executive",
    "company": "POPHAMS BAKERY",
@@ -15462,31 +15585,6 @@
    "firstSeen": "2026-12-18T05:17:50.048Z"
   },
   {
-   "id": "pinpoint:leighton:zYjE1NWY5ZDFkNGI",
-   "title": "Head of Marketing",
-   "company": "Leighton Corporation",
-   "location": "Hybrid · Newcastle upon Tyne",
-   "url": "https://leighton.pinpointhq.com/en/postings/6eb0baf6-5eb5-4815-9737-3b155f9d1d4b",
-   "posted": null,
-   "salaryMin": 250000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Leighton Corporation Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-17T22:01:59.497Z"
-  },
-  {
    "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",
    "title": "Partnerships Manager UK",
    "company": "LEGALFLY",
@@ -15505,6 +15603,31 @@
    "verdict": "meets",
    "sponsor": {
     "name": "LEGALFLY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:leighton:zYjE1NWY5ZDFkNGI",
+   "title": "Head of Marketing",
+   "company": "Leighton Corporation",
+   "location": "Hybrid · Newcastle upon Tyne",
+   "url": "https://leighton.pinpointhq.com/en/postings/6eb0baf6-5eb5-4815-9737-3b155f9d1d4b",
+   "posted": null,
+   "salaryMin": 250000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Leighton Corporation Limited",
     "rating": "Worker (A rating)",
     "match": "exact"
    },

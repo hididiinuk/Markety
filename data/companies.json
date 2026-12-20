@@ -10177,6 +10177,384 @@
       "ats": "pinpoint",
       "registerName": "Turbocam UK Limited",
       "auto": true
+    },
+    {
+      "name": "TWELVE SERVICES",
+      "slug": "twelve",
+      "ats": "ashby",
+      "registerName": "TWELVE SERVICES LTD",
+      "auto": true
+    },
+    {
+      "name": "Twinkl",
+      "slug": "twinkl",
+      "ats": "pinpoint",
+      "registerName": "Twinkl Ltd",
+      "auto": true
+    },
+    {
+      "name": "TXODDS",
+      "slug": "txodds",
+      "ats": "teamtailor",
+      "registerName": "TXOdds (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Ueni Ltd",
+      "slug": "ueni",
+      "ats": "recruitee",
+      "registerName": "UENI Limited",
+      "auto": true
+    },
+    {
+      "name": "UIPATH UK",
+      "slug": "uipath",
+      "ats": "ashby",
+      "registerName": "UIPATH UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "UK PORTS",
+      "slug": "ports",
+      "ats": "pinpoint",
+      "registerName": "UK PORTS LTD",
+      "auto": true
+    },
+    {
+      "name": "UK UNCOUNTABLE",
+      "slug": "uncountable",
+      "ats": "ashby",
+      "registerName": "UK UNCOUNTABLE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "UK-Med",
+      "slug": "ukmed",
+      "ats": "greenhouse",
+      "registerName": "UK-MED",
+      "auto": true
+    },
+    {
+      "name": "UKGBC",
+      "slug": "ukgbc",
+      "ats": "pinpoint",
+      "registerName": "UKGBC Limited",
+      "auto": true
+    },
+    {
+      "name": "Ultra International UK",
+      "slug": "ultra",
+      "ats": "ashby",
+      "registerName": "Ultra International UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Ultralytics",
+      "slug": "ultralytics",
+      "ats": "ashby",
+      "registerName": "Ultralytics Ltd",
+      "auto": true
+    },
+    {
+      "name": "Uniserve Holdings",
+      "slug": "uniserve",
+      "ats": "pinpoint",
+      "registerName": "Uniserve Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Unlimit UK",
+      "slug": "unlimit",
+      "ats": "lever",
+      "registerName": "Unlimit UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Unmind",
+      "slug": "unmind",
+      "ats": "pinpoint",
+      "registerName": "Unmind Limited",
+      "auto": true
+    },
+    {
+      "name": "UP Fitness",
+      "slug": "upfitness",
+      "ats": "pinpoint",
+      "registerName": "UP Fitness Limited",
+      "auto": true
+    },
+    {
+      "name": "UpSlide",
+      "slug": "upslide",
+      "ats": "recruitee",
+      "registerName": "Upslide UK Limited",
+      "auto": true
+    },
+    {
+      "name": "URENCO",
+      "slug": "urenco",
+      "ats": "pinpoint",
+      "registerName": "URENCO LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Valiantys",
+      "slug": "valiantys",
+      "ats": "lever",
+      "registerName": "Valiantys Limited",
+      "auto": true
+    },
+    {
+      "name": "Vector GB",
+      "slug": "vector",
+      "ats": "ashby",
+      "registerName": "Vector GB Limited",
+      "auto": true
+    },
+    {
+      "name": "Veezu Holdings",
+      "slug": "veezu",
+      "ats": "ashby",
+      "registerName": "Veezu Holdings Ltd",
+      "auto": true
+    },
+    {
+      "name": "Velocity UK Holdings",
+      "slug": "velocity",
+      "ats": "ashby",
+      "registerName": "Velocity UK Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Velox Logistics",
+      "slug": "VeloxLogistics",
+      "ats": "smartrecruiters",
+      "registerName": "Velox Logistics Ltd",
+      "auto": true
+    },
+    {
+      "name": "Vendavo UK",
+      "slug": "vendavo",
+      "ats": "lever",
+      "registerName": "Vendavo UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Veramed",
+      "slug": "veramed",
+      "ats": "pinpoint",
+      "registerName": "Veramed Limited",
+      "auto": true
+    },
+    {
+      "name": "Veremark",
+      "slug": "Veremark",
+      "ats": "smartrecruiters",
+      "registerName": "Veremark Ltd",
+      "auto": true
+    },
+    {
+      "name": "Verifone (UK)",
+      "slug": "verifone",
+      "ats": "pinpoint",
+      "registerName": "Verifone (UK) LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Verkada",
+      "slug": "verkada",
+      "ats": "greenhouse",
+      "registerName": "Verkada Limited",
+      "auto": true
+    },
+    {
+      "name": "Vestiaire Collective UK",
+      "slug": "vestiairecollective",
+      "ats": "lever",
+      "registerName": "Vestiaire Collective UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Vetcare",
+      "slug": "vetcare",
+      "ats": "greenhouse",
+      "registerName": "Vetcare Limited",
+      "auto": true
+    },
+    {
+      "name": "Veterinary Emergency Services",
+      "slug": "veterinaryemergencyservices",
+      "ats": "greenhouse",
+      "registerName": "Veterinary Emergency Services Limited",
+      "auto": true
+    },
+    {
+      "name": "vGroup International",
+      "slug": "vgroup",
+      "ats": "pinpoint",
+      "registerName": "vGroup International",
+      "auto": true
+    },
+    {
+      "name": "Via",
+      "slug": "via",
+      "ats": "greenhouse",
+      "registerName": "Via Inc Ltd",
+      "auto": true
+    },
+    {
+      "name": "VibeIQ UK",
+      "slug": "vibeiq",
+      "ats": "ashby",
+      "registerName": "VibeIQ UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Viessmann",
+      "slug": "viessmann",
+      "ats": "ashby",
+      "registerName": "Viessmann Limited",
+      "auto": true
+    },
+    {
+      "name": "Hive",
+      "slug": "hive",
+      "ats": "greenhouse",
+      "registerName": "Vijithar Sachithanantham T/A The Hive",
+      "auto": true
+    },
+    {
+      "name": "Vintage Cash Cow",
+      "slug": "vintagecashcow",
+      "ats": "pinpoint",
+      "registerName": "Vintage Cash Cow",
+      "auto": true
+    },
+    {
+      "name": "VIOOH",
+      "slug": "viooh",
+      "ats": "pinpoint",
+      "registerName": "VIOOH Limited",
+      "auto": true
+    },
+    {
+      "name": "Vira Health",
+      "slug": "virahealth",
+      "ats": "ashby",
+      "registerName": "Vira Health Ltd",
+      "auto": true
+    },
+    {
+      "name": "Visionaries Club",
+      "slug": "visionariesclub",
+      "ats": "recruitee",
+      "registerName": "Visionaries Club Ltd",
+      "auto": true
+    },
+    {
+      "name": "Vivense UK",
+      "slug": "vivense",
+      "ats": "pinpoint",
+      "registerName": "Vivense UK LTD",
+      "auto": true
+    },
+    {
+      "name": "VIVIENNE WESTWOOD",
+      "slug": "viviennewestwood",
+      "ats": "pinpoint",
+      "registerName": "VIVIENNE WESTWOOD LIMITED",
+      "auto": true
+    },
+    {
+      "name": "VSE Aviation",
+      "slug": "vseaviation",
+      "ats": "pinpoint",
+      "registerName": "VSE Aviation Limited",
+      "auto": true
+    },
+    {
+      "name": "VVB Engineering",
+      "slug": "VVBEngineering",
+      "ats": "smartrecruiters",
+      "registerName": "VVB Engineering (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Wabtec",
+      "slug": "Wabtec",
+      "ats": "smartrecruiters",
+      "registerName": "Wabtec UK Limited",
+      "auto": true
+    },
+    {
+      "name": "WAKAM",
+      "slug": "wakam",
+      "ats": "pinpoint",
+      "registerName": "WAKAM",
+      "auto": true
+    },
+    {
+      "name": "Walker Sime",
+      "slug": "walkersime",
+      "ats": "pinpoint",
+      "registerName": "Walker Sime",
+      "auto": true
+    },
+    {
+      "name": "WalkMe UK",
+      "slug": "walkme",
+      "ats": "lever",
+      "registerName": "WalkMe UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Wallace",
+      "slug": "wallace",
+      "ats": "pinpoint",
+      "registerName": "Wallace LLP",
+      "auto": true
+    },
+    {
+      "name": "Walsall College",
+      "slug": "walsallcollege",
+      "ats": "pinpoint",
+      "registerName": "Walsall College",
+      "auto": true
+    },
+    {
+      "name": "Wanstor",
+      "slug": "wanstor",
+      "ats": "pinpoint",
+      "registerName": "Wanstor Ltd",
+      "auto": true
+    },
+    {
+      "name": "Waracle",
+      "slug": "waracle",
+      "ats": "recruitee",
+      "registerName": "Waracle Ltd",
+      "auto": true
+    },
+    {
+      "name": "Waterstons",
+      "slug": "waterstons",
+      "ats": "pinpoint",
+      "registerName": "Waterstons Ltd",
+      "auto": true
+    },
+    {
+      "name": "Wavenet",
+      "slug": "Wavenet",
+      "ats": "smartrecruiters",
+      "registerName": "Wavenet Limited",
+      "auto": true
+    },
+    {
+      "name": "Wayflyer UK",
+      "slug": "wayflyer",
+      "ats": "ashby",
+      "registerName": "Wayflyer UK Limited",
+      "auto": true
     }
   ]
 }
