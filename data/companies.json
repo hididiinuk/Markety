@@ -9512,6 +9512,349 @@
       "ats": "pinpoint",
       "registerName": "Stefanini UK Limited",
       "auto": true
+    },
+    {
+      "name": "Stephenson Harwood",
+      "slug": "stephensonharwood",
+      "ats": "pinpoint",
+      "registerName": "Stephenson Harwood",
+      "auto": true
+    },
+    {
+      "name": "STICKS 'N' SUSHI UK",
+      "slug": "sticksnsushi",
+      "ats": "pinpoint",
+      "registerName": "STICKS 'N' SUSHI UK LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Stink",
+      "slug": "stink",
+      "ats": "pinpoint",
+      "registerName": "Stink Limited",
+      "auto": true
+    },
+    {
+      "name": "Stint",
+      "slug": "stint",
+      "ats": "pinpoint",
+      "registerName": "Stint Ltd",
+      "auto": true
+    },
+    {
+      "name": "Stonewater",
+      "slug": "stonewater",
+      "ats": "teamtailor",
+      "registerName": "Stonewater Limited",
+      "auto": true
+    },
+    {
+      "name": "Stop & Shop",
+      "slug": "stopandshop",
+      "ats": "pinpoint",
+      "registerName": "Stop&Shop Ipswich Ltd T/A Stop & Shop",
+      "auto": true
+    },
+    {
+      "name": "Storyblok",
+      "slug": "storyblok",
+      "ats": "greenhouse",
+      "registerName": "Storyblok Ltd",
+      "auto": true
+    },
+    {
+      "name": "Stowe Family Law",
+      "slug": "stowefamilylaw",
+      "ats": "teamtailor",
+      "registerName": "Stowe Family Law LLP",
+      "auto": true
+    },
+    {
+      "name": "Strix UK",
+      "slug": "strix",
+      "ats": "ashby",
+      "registerName": "Strix UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Summize",
+      "slug": "summize",
+      "ats": "pinpoint",
+      "registerName": "Summize Limited",
+      "auto": true
+    },
+    {
+      "name": "Sumo Logic",
+      "slug": "sumologic",
+      "ats": "greenhouse",
+      "registerName": "Sumologic Limited",
+      "auto": true
+    },
+    {
+      "name": "Supercell UK",
+      "slug": "supercell",
+      "ats": "ashby",
+      "registerName": "Supercell UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Surgo Health UK",
+      "slug": "surgohealth",
+      "ats": "pinpoint",
+      "registerName": "Surgo Health UK Limited",
+      "auto": true
+    },
+    {
+      "name": "SurrealDB",
+      "slug": "surrealdb",
+      "ats": "pinpoint",
+      "registerName": "SurrealDB Ltd",
+      "auto": true
+    },
+    {
+      "name": "Sustain (UK)",
+      "slug": "sustain",
+      "ats": "pinpoint",
+      "registerName": "Sustain (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Suvera",
+      "slug": "suvera",
+      "ats": "pinpoint",
+      "registerName": "Suvera Ltd",
+      "auto": true
+    },
+    {
+      "name": "Swann Recruitment",
+      "slug": "SwannRecruitment",
+      "ats": "smartrecruiters",
+      "registerName": "Swann Recruitment Limited",
+      "auto": true
+    },
+    {
+      "name": "Swissquote",
+      "slug": "Swissquote",
+      "ats": "smartrecruiters",
+      "registerName": "Swissquote Ltd",
+      "auto": true
+    },
+    {
+      "name": "Switchee",
+      "slug": "switchee",
+      "ats": "pinpoint",
+      "registerName": "Switchee Limited",
+      "auto": true
+    },
+    {
+      "name": "Sxaler",
+      "slug": "sxaler",
+      "ats": "ashby",
+      "registerName": "Sxaler Ltd",
+      "auto": true
+    },
+    {
+      "name": "Sycurio",
+      "slug": "sycurio",
+      "ats": "lever",
+      "registerName": "Sycurio Limited",
+      "auto": true
+    },
+    {
+      "name": "Sylvera",
+      "slug": "sylvera",
+      "ats": "ashby",
+      "registerName": "Sylvera Ltd",
+      "auto": true
+    },
+    {
+      "name": "Symphony Talent",
+      "slug": "SymphonyTalent",
+      "ats": "smartrecruiters",
+      "registerName": "Symphony Talent Limited",
+      "auto": true
+    },
+    {
+      "name": "Synack",
+      "slug": "synack",
+      "ats": "greenhouse",
+      "registerName": "Synack Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Synthesia",
+      "slug": "synthesia",
+      "ats": "ashby",
+      "registerName": "Synthesia Limited",
+      "auto": true
+    },
+    {
+      "name": "Sysco GB",
+      "slug": "SyscoGB",
+      "ats": "smartrecruiters",
+      "registerName": "Sysco GB Ltd",
+      "auto": true
+    },
+    {
+      "name": "SYSDIG",
+      "slug": "sysdig",
+      "ats": "lever",
+      "registerName": "SYSDIG LTD",
+      "auto": true
+    },
+    {
+      "name": "Systemiq",
+      "slug": "systemiq",
+      "ats": "greenhouse",
+      "registerName": "SystemiQ Limited",
+      "auto": true
+    },
+    {
+      "name": "T P BENNETT SERVICES",
+      "slug": "tpbennett",
+      "ats": "pinpoint",
+      "registerName": "T P BENNETT SERVICES LTD",
+      "auto": true
+    },
+    {
+      "name": "Tabeo",
+      "slug": "tabeo",
+      "ats": "pinpoint",
+      "registerName": "Tabeo Limited",
+      "auto": true
+    },
+    {
+      "name": "Taboola",
+      "slug": "taboola",
+      "ats": "greenhouse",
+      "registerName": "Taboola Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Taptap Send UK",
+      "slug": "taptapsend",
+      "ats": "ashby",
+      "registerName": "Taptap Send UK Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Taskrabbit",
+      "slug": "taskrabbit",
+      "ats": "greenhouse",
+      "registerName": "TaskRabbit Limited",
+      "auto": true
+    },
+    {
+      "name": "Tata Steel UK",
+      "slug": "tatasteel",
+      "ats": "pinpoint",
+      "registerName": "Tata Steel UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Teach First",
+      "slug": "teachfirst",
+      "ats": "pinpoint",
+      "registerName": "Teach First",
+      "auto": true
+    },
+    {
+      "name": "Tealium",
+      "slug": "tealium",
+      "ats": "pinpoint",
+      "registerName": "Tealium Limited",
+      "auto": true
+    },
+    {
+      "name": "Team Wheel",
+      "slug": "TeamWheel",
+      "ats": "smartrecruiters",
+      "registerName": "TEAM WHEEL LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Techary",
+      "slug": "techary",
+      "ats": "greenhouse",
+      "registerName": "Techary Limited",
+      "auto": true
+    },
+    {
+      "name": "Technimove",
+      "slug": "technimove",
+      "ats": "ashby",
+      "registerName": "Technimove Limited",
+      "auto": true
+    },
+    {
+      "name": "techUK",
+      "slug": "techuk",
+      "ats": "pinpoint",
+      "registerName": "techUK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Tekion UK",
+      "slug": "tekion",
+      "ats": "ashby",
+      "registerName": "Tekion UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Tektome",
+      "slug": "tektome",
+      "ats": "lever",
+      "registerName": "Tektome Ltd",
+      "auto": true
+    },
+    {
+      "name": "Teller Inc (UK)",
+      "slug": "teller",
+      "ats": "lever",
+      "registerName": "Teller Inc (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Tembo",
+      "slug": "Tembo",
+      "ats": "smartrecruiters",
+      "registerName": "Tembo Ltd",
+      "auto": true
+    },
+    {
+      "name": "Termgrid",
+      "slug": "termgrid",
+      "ats": "lever",
+      "registerName": "Termgrid Limited",
+      "auto": true
+    },
+    {
+      "name": "GetGround",
+      "slug": "getground",
+      "ats": "ashby",
+      "registerName": "Terranova.network Limited t/a GetGround",
+      "auto": true
+    },
+    {
+      "name": "Terumo UK",
+      "slug": "terumo",
+      "ats": "pinpoint",
+      "registerName": "Terumo UK Limited",
+      "auto": true
+    },
+    {
+      "name": "TFG LONDON",
+      "slug": "tfglondon",
+      "ats": "pinpoint",
+      "registerName": "TFG LONDON LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Thaleron",
+      "slug": "thaleron",
+      "ats": "ashby",
+      "registerName": "Thaleron Limited",
+      "auto": true
     }
   ]
 }

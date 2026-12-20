@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T19:10:24.917Z",
+ "generatedAt": "2026-12-19T23:53:47.744Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -1820,32 +1820,6 @@
    "firstSeen": "2026-12-10T18:21:03.489Z"
   },
   {
-   "id": "adzuna:sophos:yY2U9NWE1NWQ4ZmY",
-   "title": "Product Marketing Manager, Network Security",
-   "company": "Sophos",
-   "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6009523664?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-18T10:30:37Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "SOPHOS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-17T17:54:54.925Z"
-  },
-  {
    "id": "adzuna:bloomberg:yY2U9NWE1NWQ4ZmY",
    "title": "Photo Editor",
    "company": "Bloomberg",
@@ -2364,32 +2338,6 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
-   "id": "adzuna:sophos:yY2U9NWE1NWQ4ZmY",
-   "title": "Product Marketing Manager, Security Operations",
-   "company": "Sophos",
-   "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6009490060?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-18T10:11:04Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "SOPHOS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-17T17:54:54.925Z"
   },
   {
    "id": "adzuna:wolters-kluwer:yY2U9NWE1NWQ4ZmY",
@@ -3634,32 +3582,6 @@
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
-   "id": "adzuna:sophos:yY2U9NWE1NWQ4ZmY",
-   "title": "Video & Motion Designer, Social & Digital Marketing",
-   "company": "Sophos",
-   "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6008046538?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-17T10:02:39Z",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "SOPHOS LIMITED",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
-   "firstSeen": "2026-12-17T17:54:54.925Z"
-  },
-  {
    "id": "adzuna:instructure:yY2U9NWE1NWQ4ZmY",
    "title": "Marketing Manager (Maternity Cover)",
    "company": "Instructure",
@@ -4125,6 +4047,31 @@
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
+   "id": "ashby:sophos:mMmVjZDk1M2I1ZDM",
+   "title": "Product Marketing Manager, Network Security",
+   "company": "SOPHOS",
+   "location": "United Kingdom · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/sophos/467d1a4e-0565-4269-8644-f2ecd953b5d3",
+   "posted": "2026-12-16T16:42:03.860+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SOPHOS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-19T23:51:38.445Z"
+  },
+  {
    "id": "adzuna:groundwork-london:zM0QyRjdCMjdCQkM",
    "title": "Project Communications Manager",
    "company": "Groundwork London",
@@ -4174,6 +4121,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-16T19:26:22.759Z"
+  },
+  {
+   "id": "ashby:sophos:kMzg4OTI3ZmExOTI",
+   "title": "Product Marketing Manager, Security Operations",
+   "company": "SOPHOS",
+   "location": "United Kingdom · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/sophos/ccd59fa9-d17d-4f7e-95ce-d388927fa192",
+   "posted": "2026-12-16T16:33:43.806+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SOPHOS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-19T23:51:38.445Z"
   },
   {
    "id": "adzuna:ottolenghi:yY2U9NWE1NWQ4ZmY",
@@ -6012,6 +5984,31 @@
    "firstSeen": "2026-12-16T08:31:06.572Z"
   },
   {
+   "id": "ashby:sophos:3OGQ1YjhhNTBjM2E",
+   "title": "Video & Motion Designer, Social & Digital Marketing",
+   "company": "SOPHOS",
+   "location": "United Kingdom · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/sophos/0b01617e-98c9-4550-a2d3-78d5b8a50c3a",
+   "posted": "2026-12-15T16:54:03.635+00:00",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SOPHOS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-19T23:51:38.445Z"
+  },
+  {
    "id": "adzuna:genetec:yY2U9NWE1NWQ4ZmY",
    "title": "Regional Marketing Manager, ANZ",
    "company": "Genetec",
@@ -6346,6 +6343,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-15T15:25:32.499Z"
+  },
+  {
+   "id": "lever:sonarsource:JiMzk5ZTY3MDAyNQ",
+   "title": "Marketing Planning & Orchestration Manager",
+   "company": "SonarSource UK",
+   "location": "Austin · Austin",
+   "url": "https://jobs.lever.co/sonarsource/92bbbb3c-711f-4f10-a5ae-bb399e670025",
+   "posted": "2026-12-15T13:51:02.819Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SonarSource UK LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "lever",
+   "firstSeen": "2026-12-19T23:51:38.445Z"
   },
   {
    "id": "adzuna:farrow-and-ball:yY2U9NWE1NWQ4ZmY",
@@ -14088,6 +14110,31 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-13T07:33:29.642Z"
+  },
+  {
+   "id": "ashby:spaitial:M2OWM3YTQxMmUzMQ",
+   "title": "Go-to-Market Lead (Enterprise AI)",
+   "company": "SPAITIAL",
+   "location": "London · Munich",
+   "url": "https://jobs.ashbyhq.com/spaitial/9e348eda-eb06-48c1-a17c-c69c7a412e31",
+   "posted": "2026-12-04T23:39:09.938+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SPAITIAL LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-19T23:51:38.445Z"
   },
   {
    "id": "teamtailor:premiumcredit:NoaXAtbWFuYWdlcg",
