@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:53:47.744Z",
+ "generatedAt": "2026-12-20T04:58:20.280Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -1303,6 +1303,31 @@
    "firstSeen": "2026-12-19T19:06:40.905Z"
   },
   {
+   "id": "ashby:supercell:0MjdhNmFjNTQ3NTA",
+   "title": "Games and Brand Communications Lead",
+   "company": "Supercell UK",
+   "location": "Helsinki · London",
+   "url": "https://jobs.ashbyhq.com/supercell/1c784550-6c75-446d-b9d2-427a6ac54750",
+   "posted": "2026-12-18T19:53:48.533+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Supercell UK Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T04:55:58.024Z"
+  },
+  {
    "id": "adzuna:haldane-fisher:EOUQ3MDJDRjEyM0U",
    "title": "Marketing Executive - Newry",
    "company": "Haldane Fisher Ltd",
@@ -1327,6 +1352,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-18T19:45:19.061Z"
+  },
+  {
+   "id": "greenhouse:systemiq:cy81MDg0ODYwMTAx",
+   "title": "Communications Lead - Nature & Food Platform",
+   "company": "Systemiq",
+   "location": "London, UK",
+   "url": "https://job-boards.eu.greenhouse.io/systemiq/jobs/5084860101",
+   "posted": "2026-12-18T12:55:43-05:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SystemiQ Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-20T04:55:58.024Z"
   },
   {
    "id": "smartrecruiters:GreeneKing:wMDAxNjc5NDA2MjI",
@@ -4019,6 +4069,31 @@
    },
    "source": "adzuna",
    "via": "adzuna",
+   "firstSeen": "2026-12-16T19:26:22.759Z"
+  },
+  {
+   "id": "ashby:synthesia:0ZGRjYzNjM2RmZDg",
+   "title": "Principal Product Marketing Manager, Creation",
+   "company": "Synthesia",
+   "location": "London · New York City",
+   "url": "https://jobs.ashbyhq.com/synthesia/69664718-474f-4141-80bf-4ddcc3c3dfd8",
+   "posted": "2026-12-16T16:58:33.045+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
@@ -14712,6 +14787,31 @@
    "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
+   "id": "greenhouse:systemiq:cy81MDUzODA3MTAx",
+   "title": "Communications & Media Relations Lead - ETC",
+   "company": "Systemiq",
+   "location": "London, UK",
+   "url": "https://job-boards.eu.greenhouse.io/systemiq/jobs/5053807101",
+   "posted": "2026-11-27T10:32:00-05:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SystemiQ Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-20T04:55:58.024Z"
+  },
+  {
    "id": "ashby:faculty:MjlkZDM1OTUzYmJh",
    "title": "Lead Product Marketing Manager",
    "company": "Faculty Services",
@@ -14835,6 +14935,31 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-12T02:30:04.040Z"
+  },
+  {
+   "id": "ashby:supercell:wMGRjZDU0ZjVjYzc",
+   "title": "Marketing Tech Lead",
+   "company": "Supercell UK",
+   "location": "Helsinki · London",
+   "url": "https://jobs.ashbyhq.com/supercell/06fdce28-a00d-4b3b-8f7c-00dcd54f5cc7",
+   "posted": "2026-11-26T11:21:58.781+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Supercell UK Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-20T04:55:58.024Z"
   },
   {
    "id": "smartrecruiters:Shawbrook:AwMDE2Mzg0NjEzNw",
@@ -15337,31 +15462,6 @@
    "firstSeen": "2026-12-18T05:17:50.048Z"
   },
   {
-   "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",
-   "title": "Partnerships Manager UK",
-   "company": "LEGALFLY",
-   "location": "London · London",
-   "url": "https://legalfly.pinpointhq.com/en/postings/6e5c8504-24a1-4081-9e5a-dbedda4ac1f8",
-   "posted": null,
-   "salaryMin": 85000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "LEGALFLY LTD",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-17T22:01:59.497Z"
-  },
-  {
    "id": "pinpoint:leighton:zYjE1NWY5ZDFkNGI",
    "title": "Head of Marketing",
    "company": "Leighton Corporation",
@@ -15380,6 +15480,31 @@
    "verdict": "meets",
    "sponsor": {
     "name": "Leighton Corporation Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",
+   "title": "Partnerships Manager UK",
+   "company": "LEGALFLY",
+   "location": "London · London",
+   "url": "https://legalfly.pinpointhq.com/en/postings/6e5c8504-24a1-4081-9e5a-dbedda4ac1f8",
+   "posted": null,
+   "salaryMin": 85000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "LEGALFLY LTD",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
