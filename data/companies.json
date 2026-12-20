@@ -10555,6 +10555,258 @@
       "ats": "ashby",
       "registerName": "Wayflyer UK Limited",
       "auto": true
+    },
+    {
+      "name": "WE ARE FUTURES",
+      "slug": "wearefutures",
+      "ats": "pinpoint",
+      "registerName": "WE ARE FUTURES LIMITED",
+      "auto": true
+    },
+    {
+      "name": "We are Social",
+      "slug": "wearesocial",
+      "ats": "pinpoint",
+      "registerName": "We are Social Ltd",
+      "auto": true
+    },
+    {
+      "name": "Wedlake Bell",
+      "slug": "wedlakebell",
+      "ats": "teamtailor",
+      "registerName": "Wedlake Bell LLP",
+      "auto": true
+    },
+    {
+      "name": "Weetabix",
+      "slug": "weetabix",
+      "ats": "pinpoint",
+      "registerName": "Weetabix Ltd",
+      "auto": true
+    },
+    {
+      "name": "Real Chemistry",
+      "slug": "realchemistry",
+      "ats": "greenhouse",
+      "registerName": "Weisscomm Partners Ltd  t/a Real Chemistry",
+      "auto": true
+    },
+    {
+      "name": "WeRoad",
+      "slug": "weroad",
+      "ats": "teamtailor",
+      "registerName": "WEROAD UK LTD",
+      "auto": true
+    },
+    {
+      "name": "WHAT3WORDS",
+      "slug": "what3words",
+      "ats": "ashby",
+      "registerName": "WHAT3WORDS LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Whitby Wood",
+      "slug": "whitbywood",
+      "ats": "pinpoint",
+      "registerName": "Whitby Wood Limited",
+      "auto": true
+    },
+    {
+      "name": "Whyte and Mackay",
+      "slug": "whyteandmackay",
+      "ats": "pinpoint",
+      "registerName": "Whyte and Mackay Limited",
+      "auto": true
+    },
+    {
+      "name": "Wifinity",
+      "slug": "wifinity",
+      "ats": "pinpoint",
+      "registerName": "Wifinity Limited",
+      "auto": true
+    },
+    {
+      "name": "Wincent Services (UK)",
+      "slug": "wincent",
+      "ats": "ashby",
+      "registerName": "Wincent Services (UK) Limited",
+      "auto": true
+    },
+    {
+      "name": "Winch Design",
+      "slug": "winchdesign",
+      "ats": "pinpoint",
+      "registerName": "Winch Design Limited",
+      "auto": true
+    },
+    {
+      "name": "WiseTech Global UK",
+      "slug": "wisetechglobal",
+      "ats": "pinpoint",
+      "registerName": "WiseTech Global UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Women for Women International UK",
+      "slug": "womenforwomen",
+      "ats": "pinpoint",
+      "registerName": "Women for Women International UK",
+      "auto": true
+    },
+    {
+      "name": "Worksome",
+      "slug": "worksome",
+      "ats": "ashby",
+      "registerName": "Worksome Ltd",
+      "auto": true
+    },
+    {
+      "name": "World Animal Protection",
+      "slug": "worldanimalprotection",
+      "ats": "pinpoint",
+      "registerName": "World Animal Protection",
+      "auto": true
+    },
+    {
+      "name": "WorldRemit",
+      "slug": "worldremit",
+      "ats": "pinpoint",
+      "registerName": "WorldRemit Ltd",
+      "auto": true
+    },
+    {
+      "name": "WovenLight",
+      "slug": "wovenlight",
+      "ats": "lever",
+      "registerName": "WovenLight Limited",
+      "auto": true
+    },
+    {
+      "name": "Xalient Holdings",
+      "slug": "xalient",
+      "ats": "pinpoint",
+      "registerName": "Xalient Holdings Limited",
+      "auto": true
+    },
+    {
+      "name": "Xceptor",
+      "slug": "xceptor",
+      "ats": "greenhouse",
+      "registerName": "Xceptor Ltd",
+      "auto": true
+    },
+    {
+      "name": "Xebia UK",
+      "slug": "xebiauk",
+      "ats": "greenhouse",
+      "registerName": "Xebia UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Xeneta",
+      "slug": "xeneta",
+      "ats": "pinpoint",
+      "registerName": "Xeneta Ltd",
+      "auto": true
+    },
+    {
+      "name": "Xenon Services",
+      "slug": "xenon",
+      "ats": "ashby",
+      "registerName": "Xenon Services Ltd",
+      "auto": true
+    },
+    {
+      "name": "Yorkshire Cancer Research",
+      "slug": "yorkshirecancerresearch",
+      "ats": "pinpoint",
+      "registerName": "Yorkshire Cancer Research",
+      "auto": true
+    },
+    {
+      "name": "Zaizi",
+      "slug": "zaizi",
+      "ats": "pinpoint",
+      "registerName": "Zaizi Limited",
+      "auto": true
+    },
+    {
+      "name": "Zellis Holdings",
+      "slug": "zellis",
+      "ats": "pinpoint",
+      "registerName": "Zellis Holdings Ltd",
+      "auto": true
+    },
+    {
+      "name": "Zen Educate",
+      "slug": "zeneducate",
+      "ats": "lever",
+      "registerName": "Zen Educate Limited",
+      "auto": true
+    },
+    {
+      "name": "Zendesk UK",
+      "slug": "zendesk",
+      "ats": "pinpoint",
+      "registerName": "Zendesk UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Zeneesha",
+      "slug": "zeneesha",
+      "ats": "pinpoint",
+      "registerName": "Zeneesha Ltd",
+      "auto": true
+    },
+    {
+      "name": "zeroRISC Inc",
+      "slug": "zerorisc",
+      "ats": "lever",
+      "registerName": "zeroRISC Inc",
+      "auto": true
+    },
+    {
+      "name": "Zinc Work",
+      "slug": "zincwork",
+      "ats": "pinpoint",
+      "registerName": "Zinc Work Limited",
+      "auto": true
+    },
+    {
+      "name": "Zola",
+      "slug": "zola",
+      "ats": "greenhouse",
+      "registerName": "ZOLA LTD",
+      "auto": true
+    },
+    {
+      "name": "Zuora UK",
+      "slug": "zuora",
+      "ats": "pinpoint",
+      "registerName": "Zuora UK Limited",
+      "auto": true
+    },
+    {
+      "name": "AAA HEALTHCARE",
+      "slug": "aaahealthcare",
+      "ats": "pinpoint",
+      "registerName": "AAA HEALTHCARE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Adept Care Homes",
+      "slug": "adeptcarehomes",
+      "ats": "pinpoint",
+      "registerName": "Adept Care Homes Ltd",
+      "auto": true
+    },
+    {
+      "name": "Akari Care",
+      "slug": "akaricare",
+      "ats": "pinpoint",
+      "registerName": "Akari Care Limited",
+      "auto": true
     }
   ]
 }
