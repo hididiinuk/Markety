@@ -1,8 +1,133 @@
 {
- "generatedAt": "2026-12-21T15:14:28.362Z",
+ "generatedAt": "2026-12-21T22:39:39.791Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "ashby:ultralytics:Y4YjlhZjhmZTkzYQ",
+   "title": "Head of Pre-Sales",
+   "company": "Ultralytics",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/ultralytics/acdb0bde-09b7-44d9-951f-68b9af8fe93a",
+   "posted": "2026-12-21T20:08:47.000+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ultralytics Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-21T22:37:29.211Z"
+  },
+  {
+   "id": "ashby:synthesia:3YzY4NTViNzI4ZDU",
+   "title": "Senior Product Marketing Manager, API",
+   "company": "Synthesia",
+   "location": "London · New York City",
+   "url": "https://jobs.ashbyhq.com/synthesia/3c8b4d18-2724-456e-81f6-7c6855b728d5",
+   "posted": "2026-12-21T15:13:47.764+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-21T22:37:29.211Z"
+  },
+  {
+   "id": "ashby:synthesia:3YzY4NTViNzI4ZDU",
+   "title": "Senior Product Marketing Manager, API",
+   "company": "Synthesia",
+   "location": "London · New York City",
+   "url": "https://jobs.ashbyhq.com/synthesia/3c8b4d18-2724-456e-81f6-7c6855b728d5",
+   "posted": "2026-12-21T15:13:47.764+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-21T22:37:29.211Z"
+  },
+  {
+   "id": "ashby:synthesia:4ODRkM2I1YmQ1OWI",
+   "title": "Senior Product Marketing Manager, Sessions",
+   "company": "Synthesia",
+   "location": "London · New York City",
+   "url": "https://jobs.ashbyhq.com/synthesia/fa55285b-2caa-444f-b647-884d3b5bd59b",
+   "posted": "2026-12-21T15:12:38.395+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-21T22:37:29.211Z"
+  },
+  {
+   "id": "ashby:synthesia:4ODRkM2I1YmQ1OWI",
+   "title": "Senior Product Marketing Manager, Sessions",
+   "company": "Synthesia",
+   "location": "London · New York City",
+   "url": "https://jobs.ashbyhq.com/synthesia/fa55285b-2caa-444f-b647-884d3b5bd59b",
+   "posted": "2026-12-21T15:12:38.395+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Synthesia Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-21T22:37:29.211Z"
+  },
   {
    "id": "adzuna:fortune-media:yY2U9NWE1NWQ4ZmY",
    "title": "Social Media Marketing Coordinator",
@@ -6294,6 +6419,32 @@
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
+   "id": "adzuna:getty-images:yY2U9NWE1NWQ4ZmY",
+   "title": "Content Curation Manager- 12 Month Maternity Cover",
+   "company": "Getty Images",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6006159135?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-16T10:22:27Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Getty Images (UK) Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T22:37:29.211Z"
+  },
+  {
    "id": "adzuna:nationwide:yY2U9NWE1NWQ4ZmY",
    "title": "Business Banking Marketing Planning Manager",
    "company": "Nationwide",
@@ -8744,31 +8895,6 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-10T18:21:03.489Z"
-  },
-  {
-   "id": "lever:gettyimages:NlODJhZjZkNzA1Yg",
-   "title": "Content Curation Manager- 12 Month Maternity Cover",
-   "company": "Getty Images (UK)",
-   "location": "London · London",
-   "url": "https://jobs.lever.co/gettyimages/2291b378-4251-421c-a8f3-ce82af6d705b",
-   "posted": "2026-12-14T17:27:49.514Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Getty Images (UK) Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "lever",
-   "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
    "id": "adzuna:novo-nordisk:yY2U9NWE1NWQ4ZmY",
@@ -16768,31 +16894,6 @@
    "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
-   "id": "greenhouse:sumup:Q9ODk2MjE1MTAwMg",
-   "title": "Marketing Designer",
-   "company": "SumUp",
-   "location": "London, England, United Kingdom",
-   "url": "https://sumup.com/careers/positions/8962151002?gh_jid=8962151002",
-   "posted": "2026-11-25T11:11:45-05:00",
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "SumUp Payments Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-10T18:02:30.572Z"
-  },
-  {
    "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
    "title": "Senior Marketing Manager, Retail",
    "company": "Deliveroo",
@@ -17907,31 +18008,6 @@
    "bars": {
     "standard": 50100,
     "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "REFY BEAUTY LTD",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-10T18:02:30.572Z"
-  },
-  {
-   "id": "pinpoint:refybeauty:YyOWRiMTNkY2JiNQ",
-   "title": "Senior Graphic Designer (Maternity Cover)",
-   "company": "REFY BEAUTY",
-   "location": "Manchester",
-   "url": "https://careers.refybeauty.com/en/postings/83a8c36a-52e4-4639-a146-629db13dcbb5",
-   "posted": null,
-   "salaryMin": null,
-   "code": "2142",
-   "codeName": "Graphic and multimedia designers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
    },
    "verdict": "no_salary",
    "sponsor": {

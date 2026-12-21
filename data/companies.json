@@ -10954,6 +10954,55 @@
       "ats": "pinpoint",
       "registerName": "NHS Property Services Ltd",
       "auto": true
+    },
+    {
+      "name": "Portsmouth Hospitals University NHS Trust",
+      "slug": "PortsmouthHospitalsUniversityNHSTrust",
+      "ats": "smartrecruiters",
+      "registerName": "Portsmouth Hospitals University NHS Trust",
+      "auto": true
+    },
+    {
+      "name": "Prime Healthcare UK",
+      "slug": "primehealthcare",
+      "ats": "pinpoint",
+      "registerName": "Prime Healthcare UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Pulse Healthcare",
+      "slug": "pulse",
+      "ats": "greenhouse",
+      "registerName": "Pulse Healthcare Limited",
+      "auto": true
+    },
+    {
+      "name": "Pyramid Healthcare",
+      "slug": "pyramidhealthcare",
+      "ats": "greenhouse",
+      "registerName": "Pyramid Healthcare Limited",
+      "auto": true
+    },
+    {
+      "name": "Royal Grammar School Guildford",
+      "slug": "royalgrammarschoolguildford",
+      "ats": "teamtailor",
+      "registerName": "Royal Grammar School Guildford",
+      "auto": true
+    },
+    {
+      "name": "Sage Care",
+      "slug": "sagecare",
+      "ats": "ashby",
+      "registerName": "Sage Care  Ltd",
+      "auto": true
+    },
+    {
+      "name": "Smeaton Healthcare",
+      "slug": "SmeatonHealthcare",
+      "ats": "smartrecruiters",
+      "registerName": "Smeaton Healthcare Limited",
+      "auto": true
     }
   ]
 }
