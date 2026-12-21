@@ -1,8 +1,368 @@
 {
- "generatedAt": "2026-12-21T05:36:11.453Z",
+ "generatedAt": "2026-12-21T15:14:28.362Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "adzuna:fortune-media:yY2U9NWE1NWQ4ZmY",
+   "title": "Social Media Marketing Coordinator",
+   "company": "Fortune Media  Corporation",
+   "location": "New York, Lincoln · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015978481?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T15:10:35Z",
+   "salaryMin": 50000,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Fortune Media Group (UK) Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:runware:yY2U9NWE1NWQ4ZmY",
+   "title": "Growth Marketing Manager",
+   "company": "Runware",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015945867?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T14:24:47Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Runware Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:natwest:FM0NFNTAwNDBDNDM",
+   "title": "SEO & GEO Experience Analyst - NatWest Group",
+   "company": "NatWest Group",
+   "location": "Edinburgh, Scotland · UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015785637?se=lIrvBFH98RGwR-gctU1baw&utm_medium=api&utm_source=5a55d8ff&v=1BCB9E301FBCD59CF8487C7C2C50E3CE50040C43",
+   "posted": "2026-12-21T12:24:22Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "NatWest Group PLC",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "smartrecruiters:CliffordChance:MDAwMTY4MjExMjY0",
+   "title": "Business Development & Marketing Associate Director - Capital Markets & Financial Regulation",
+   "company": "Clifford Chance",
+   "location": "London, , United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/CliffordChance/744000168211264",
+   "posted": "2026-12-21T11:35:17.132Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Clifford Chance LLP",
+    "rating": "Worker (A rating), Temporary Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:telegraph:yY2U9NWE1NWQ4ZmY",
+   "title": "Partnerships Executive, Commerce (Lifestyle)",
+   "company": "The Telegraph",
+   "location": "Victoria, South West London · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015735533?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T11:20:12Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Telegraph Media Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
+  {
+   "id": "greenhouse:butternutbox:MvODk5NTAxNDAwMg",
+   "title": "Creative Director (Maternity Cover)",
+   "company": "Butternut Box",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/butternutbox/jobs/8995014002",
+   "posted": "2026-12-21T05:44:08-05:00",
+   "salaryMin": null,
+   "code": "2494",
+   "codeName": "Advertising accounts managers and creative directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 46000,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Dogmates Ltd t/a Butternut Box",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:queensmith:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing Project Manager",
+   "company": "Queensmith",
+   "location": "Farringdon, Central London · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015625763?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T10:22:29Z",
+   "salaryMin": 45000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "Queensmith (Group) Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "smartrecruiters:AbbVie:5OTAwMTc1NTUwODY",
+   "title": "Brand/ Senior Brand Manager (Neuroscience)",
+   "company": "AbbVie",
+   "location": "Maidenhead, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017555086",
+   "posted": "2026-12-21T10:20:41.712Z",
+   "salaryMin": null,
+   "code": "3556",
+   "codeName": "Sales accounts and business development managers (includes brand managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 55200,
+    "newEntrant": 38600
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Abbvie Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:hyve:yY2U9NWE1NWQ4ZmY",
+   "title": "Campaign Manager",
+   "company": "Hyve Group Ltd",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015617817?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T10:13:23Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Hyve Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-13T07:33:29.642Z"
+  },
+  {
+   "id": "greenhouse:quberesearchandtechnologies:MvODk2NDY4NzAwMg",
+   "title": "Content & Brand Officer - External Communications",
+   "company": "Qube Research & Technologies",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964687002",
+   "posted": "2026-12-21T04:48:17-05:00",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Qube Research & Technologies Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:bd:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing Manager MMS Infusion, Northern Europe (Fixed Term Contract)",
+   "company": "BD",
+   "location": "Winnersh, Wokingham · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015010497?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T04:08:16Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "BD UK Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:aveva:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing & Communications Manager",
+   "company": "AVEVA",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6014883437?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-21T03:10:34Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "AVEVA Solutions Ltd",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:lancaster-university:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing Coordinator - 3 batched roles",
+   "company": "Lancaster University",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012669375?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T17:38:08Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Lancaster University",
+    "rating": "Worker (A rating), Temporary Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:university-of-bath:yY2U9NWE1NWQ4ZmY",
+   "title": "Digital Print Assistant",
+   "company": "University of Bath",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012668371?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T17:38:03Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "University of Bath",
+    "rating": "Worker (A rating), Temporary Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
   {
    "id": "adzuna:fox:yY2U9NWE1NWQ4ZmY",
    "title": "Marketing Lead",
@@ -446,6 +806,58 @@
    "firstSeen": "2026-12-20T17:18:47.594Z"
   },
   {
+   "id": "adzuna:veson-nautical:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Product Marketing Manager",
+   "company": "Veson Nautical",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012187530?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T10:26:54Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Veson Nautical Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
+   "id": "adzuna:creative-artists-agency:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Brand Manager",
+   "company": "Creative Artists Agency",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012186478?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T10:26:35Z",
+   "salaryMin": null,
+   "code": "3556",
+   "codeName": "Sales accounts and business development managers (includes brand managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 55200,
+    "newEntrant": 38600
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Creative Artists Agency UK Ltd",
+    "rating": "Worker (A rating), Temporary Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
    "id": "adzuna:perk:yY2U9NWE1NWQ4ZmY",
    "title": "Senior Field Marketing Manager",
    "company": "Perk",
@@ -550,11 +962,37 @@
    "firstSeen": "2026-12-20T17:18:47.594Z"
   },
   {
+   "id": "adzuna:barclays:1OUY0RTI2MEI0NTg",
+   "title": "AI & Data-Led Growth Marketing Manager",
+   "company": "Barclays",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012175537?se=QjJHEVH98RGyMagwGNGV9w&utm_medium=api&utm_source=5a55d8ff&v=707A9695D8EDA589726C6048D36459F4E260B458",
+   "posted": "2026-12-20T10:18:56Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Barclays Bank PLC",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
+  },
+  {
    "id": "adzuna:dorset-council:DODUwNzAwNDVEQUI",
    "title": "Senior Communications Officer - ERP Transformation (Fixed term 24 months)",
    "company": "Dorset Council",
    "location": "Herringston, Dorchester · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012175159?se=DL91wZn88RGfLuwQO5t2CQ&utm_medium=api&utm_source=5a55d8ff&v=F3A8723551F595ED4002D1DE7E8DC85070045DAB",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012175159?se=QjJHEVH98RGyMagwGNGV9w&utm_medium=api&utm_source=5a55d8ff&v=F3A8723551F595ED4002D1DE7E8DC85070045DAB",
    "posted": "2026-12-20T10:17:45Z",
    "salaryMin": 36581,
    "code": "2493",
@@ -574,6 +1012,32 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-20T17:18:47.594Z"
+  },
+  {
+   "id": "adzuna:dext:yY2U9NWE1NWQ4ZmY",
+   "title": "Product Marketing Manager - GTM and Adoption",
+   "company": "Dext",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012173297?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T10:15:20Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Dext Software Limited",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
   },
   {
    "id": "adzuna:perk:yY2U9NWE1NWQ4ZmY",
@@ -602,6 +1066,32 @@
    "firstSeen": "2026-12-20T17:18:47.594Z"
   },
   {
+   "id": "adzuna:marks-and-spencer:yY2U9NWE1NWQ4ZmY",
+   "title": "Communications Manager - Food (12 Month Fixed Term Contract)",
+   "company": "Marks & Spencer",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012169191?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T10:12:57Z",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Marks and Spencer Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-12T02:30:04.040Z"
+  },
+  {
    "id": "adzuna:opentable:yY2U9NWE1NWQ4ZmY",
    "title": "Senior Marketing Specialist, EMEA Growth (Spanish speaking)",
    "company": "OpenTable",
@@ -626,6 +1116,32 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-12T02:30:04.040Z"
+  },
+  {
+   "id": "adzuna:pernod-ricard:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing Project Executive",
+   "company": "Pernod Ricard",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6012165219?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-20T10:07:45Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Pernod Ricard UK Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
   },
   {
    "id": "adzuna:ramp:yY2U9NWE1NWQ4ZmY",
@@ -784,11 +1300,11 @@
    "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
-   "id": "adzuna:jones-lang-lasalle:yY2U9NWE1NWQ4ZmY",
+   "id": "adzuna:jones-lang-lasalle:zRkRFNTg1MDVDMEU",
    "title": "Global Communications & Change Lead",
    "company": "Jones Lang LaSalle Limited",
    "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011854190?utm_medium=api&utm_source=5a55d8ff",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011854190?se=wD7YE1H98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=5a55d8ff&v=ECBDC20B750F476656319A193AAC3FDE58505C0E",
    "posted": "2026-12-20T04:22:13Z",
    "salaryMin": null,
    "code": "2493",
@@ -807,7 +1323,7 @@
    },
    "source": "adzuna",
    "via": "adzuna",
-   "firstSeen": "2026-12-20T17:18:47.594Z"
+   "firstSeen": "2026-12-21T15:10:33.030Z"
   },
   {
    "id": "adzuna:logitech:yY2U9NWE1NWQ4ZmY",
@@ -1174,11 +1690,11 @@
    "firstSeen": "2026-12-19T19:06:40.905Z"
   },
   {
-   "id": "adzuna:natwest:yY2U9NWE1NWQ4ZmY",
+   "id": "adzuna:natwest:5MDg3NDYyQkRCMjY",
    "title": "Accelerator Community Manager (23 Months) - NatWest Group",
    "company": "NatWest Group",
    "location": "Liverpool, Merseyside · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011100861?utm_medium=api&utm_source=5a55d8ff",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011100861?se=5iVGG1H98RGyMagwGNGV9w&utm_medium=api&utm_source=5a55d8ff&v=496B051895C24B0514406AC414D29087462BDB26",
    "posted": "2026-12-19T12:03:08Z",
    "salaryMin": null,
    "code": "2493",
@@ -1197,7 +1713,7 @@
    },
    "source": "adzuna",
    "via": "adzuna",
-   "firstSeen": "2026-12-19T19:06:40.905Z"
+   "firstSeen": "2026-12-21T15:10:33.030Z"
   },
   {
    "id": "adzuna:sega-europe:yY2U9NWE1NWQ4ZmY",
@@ -1308,7 +1824,7 @@
    "title": "Marketing Coordinator",
    "company": "Belron UK Limited",
    "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011011438?se=NPWUy5n88RGDYYfaVJH30w&utm_medium=api&utm_source=5a55d8ff&v=FA37DE98F20BFEF11D700A3F8381C1830AC78BB5",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011011438?se=mGrUHVH98RGnXsKDd3zf8A&utm_medium=api&utm_source=5a55d8ff&v=FA37DE98F20BFEF11D700A3F8381C1830AC78BB5",
    "posted": "2026-12-19T10:29:27Z",
    "salaryMin": null,
    "code": "3554",
@@ -1412,7 +1928,7 @@
    "title": "Social Media Analyst",
    "company": "Turner Broadcasting System Europe Limited",
    "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011005052?se=6kcMzpn88RGDYYfaVJH30w&utm_medium=api&utm_source=5a55d8ff&v=21ED11DA42CDD5869BECEE25FF62411EA2B239C7",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011005052?se=mGrUHVH98RGnXsKDd3zf8A&utm_medium=api&utm_source=5a55d8ff&v=21ED11DA42CDD5869BECEE25FF62411EA2B239C7",
    "posted": "2026-12-19T10:26:23Z",
    "salaryMin": null,
    "code": "3554",
@@ -1646,7 +2162,7 @@
    "title": "Marketing Manager",
    "company": "Cawood Scientific",
    "location": "UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011000336?se=6kcMzpn88RGDYYfaVJH30w&utm_medium=api&utm_source=5a55d8ff&v=AE7E035D531FFE4A61E54F61CBB7AC6BEF2A1CA8",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011000336?se=mGrUHVH98RGnXsKDd3zf8A&utm_medium=api&utm_source=5a55d8ff&v=AE7E035D531FFE4A61E54F61CBB7AC6BEF2A1CA8",
    "posted": "2026-12-19T10:22:47Z",
    "salaryMin": null,
    "code": "2432",
@@ -1776,7 +2292,7 @@
    "title": "Venue Hire & Marketing Coordinator",
    "company": "Manchester City Council",
    "location": "Prestwich, Manchester · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6010992117?se=3JiZ0Jn88RGfLuwQO5t2CQ&utm_medium=api&utm_source=5a55d8ff&v=9E62528C8BBB8902C8AFD08E038156053BDE8D48",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6010992117?se=0FVPIFH98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=5a55d8ff&v=9E62528C8BBB8902C8AFD08E038156053BDE8D48",
    "posted": "2026-12-19T10:17:09Z",
    "salaryMin": 34237,
    "code": "3554",
@@ -2398,7 +2914,7 @@
    "title": "Marketing Executive - Newry",
    "company": "Haldane Fisher Ltd",
    "location": "Newry, Newry & Mourne · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6010079704?se=dG202pn88RGXP9H63YMF5w&utm_medium=api&utm_source=5a55d8ff&v=8874A481C3CE0F317FD1C3DE9C86D9D702CF123E",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6010079704?se=asULLVH98RGXyKIbOz0dYA&utm_medium=api&utm_source=5a55d8ff&v=8874A481C3CE0F317FD1C3DE9C86D9D702CF123E",
    "posted": "2026-12-18T19:29:10Z",
    "salaryMin": null,
    "code": "3554",
@@ -2621,32 +3137,6 @@
     "match": "partial"
    },
    "source": "ashby",
-   "firstSeen": "2026-12-18T19:45:19.061Z"
-  },
-  {
-   "id": "adzuna:palace-for-life-foundation:yY2U9NWE1NWQ4ZmY",
-   "title": "Senior Marketing & Communications Coordinator",
-   "company": "Palace for Life Foundation",
-   "location": "London, UK · UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6009866710?utm_medium=api&utm_source=5a55d8ff",
-   "posted": "2026-12-18T15:09:21Z",
-   "salaryMin": 34500,
-   "code": "2493",
-   "codeName": "Public relations professionals (includes social media managers)",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "new_entrant",
-   "sponsor": {
-    "name": "Palace for Life Foundation",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "adzuna",
-   "via": "adzuna",
    "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
@@ -3686,6 +4176,31 @@
    "firstSeen": "2026-12-20T12:09:28.074Z"
   },
   {
+   "id": "teamtailor:outsideclinic:Mtc3BlY2lhbGlzdA",
+   "title": "Process Improvement & Digital Solutions Specialist",
+   "company": "OutsideClinic",
+   "location": "Swindon, United Kingdom",
+   "url": "https://careers.outsideclinic.co.uk/jobs/8910451-process-improvement-digital-solutions-specialist",
+   "posted": "2026-12-18T09:43:15.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "OutsideClinic Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-19T00:28:10.803Z"
+  },
+  {
    "id": "smartrecruiters:Shawbrook:AwMDE2NzgzNzI2OA",
    "title": "Head of Proposition Strategy",
    "company": "Shawbrook",
@@ -3709,6 +4224,32 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-18T12:40:48.039Z"
+  },
+  {
+   "id": "adzuna:frasers:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Digital Trading Manager",
+   "company": "Frasers Group",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6009371314?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-18T07:55:30Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Frasers Group Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
    "id": "adzuna:sandisk:yY2U9NWE1NWQ4ZmY",
@@ -4098,31 +4639,6 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-18T19:45:19.061Z"
-  },
-  {
-   "id": "smartrecruiters:FrasersGroup:AwMDE2NzcxODI0OQ",
-   "title": "Senior Digital Trading Manager",
-   "company": "Frasers Group",
-   "location": "London, England, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000167718249",
-   "posted": "2026-12-17T16:30:23.085Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Frasers Group Plc",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "smartrecruiters",
-   "firstSeen": "2026-12-17T17:54:54.925Z"
   },
   {
    "id": "adzuna:expereo:yY2U9NWE1NWQ4ZmY",
@@ -5984,6 +6500,56 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-17T17:54:54.925Z"
+  },
+  {
+   "id": "teamtailor:palaceforlifefoundation:1jb29yZGluYXRvcg",
+   "title": "Senior Marketing & Communications Coordinator",
+   "company": "Palace For Life Foundation",
+   "location": "London, United Kingdom",
+   "url": "https://palaceforlifefoundation.teamtailor.com/jobs/8894673-senior-marketing-communications-coordinator",
+   "posted": "2026-12-16T10:03:40.000Z",
+   "salaryMin": 34500,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "Palace for Life Foundation",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-19T00:28:10.803Z"
+  },
+  {
+   "id": "teamtailor:yonder:1jcm0tbWFuYWdlcg",
+   "title": "Senior CRM Manager",
+   "company": "Yonder",
+   "location": "London, United Kingdom",
+   "url": "https://yonder.teamtailor.com/jobs/8892698-senior-crm-manager",
+   "posted": "2026-12-16T08:02:20.000Z",
+   "salaryMin": 72808,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "YONDER TECHNOLOGY LTD",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-16T19:26:22.759Z"
   },
   {
    "id": "adzuna:mcs:yQjJGQjIyOTUwRjA",
@@ -8619,6 +9185,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-14T19:07:10.176Z"
+  },
+  {
+   "id": "teamtailor:ocadoretail:Rpb24tbWFuYWdlcg",
+   "title": "Acquisition Manager",
+   "company": "Ocado Retail",
+   "location": "Hatfield, United Kingdom",
+   "url": "https://ocadoretail.teamtailor.com/jobs/8883967-acquisition-manager",
+   "posted": "2026-12-14T14:34:04.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ocado Retail Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
    "id": "adzuna:infopro-digital:yY2U9NWE1NWQ4ZmY",
@@ -12507,6 +13098,31 @@
    "firstSeen": "2026-12-12T02:30:04.040Z"
   },
   {
+   "id": "teamtailor:bamfordcollection:tY29vcmRpbmF0b3I",
+   "title": "Brand & VM Coordinator",
+   "company": "Bamford Collection",
+   "location": "Moreton-in-Marsh, United Kingdom",
+   "url": "https://careers.bamfordcollection.com/jobs/8866604-brand-vm-coordinator",
+   "posted": "2026-12-10T11:10:05.000Z",
+   "salaryMin": 35000,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "Bamford Collection Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-12T18:06:40.811Z"
+  },
+  {
    "id": "adzuna:hsbc:yY2U9NWE1NWQ4ZmY",
    "title": "Senior Strategic Communications Planning Manager",
    "company": "HSBC",
@@ -15302,6 +15918,31 @@
    "firstSeen": "2026-12-19T23:51:38.445Z"
   },
   {
+   "id": "teamtailor:premiumcredit:NoaXAtbWFuYWdlcg",
+   "title": "Strategic Partnership Manager",
+   "company": "Premium Credit Limited",
+   "location": "London, United Kingdom",
+   "url": "https://careers.premiumcredit.com/jobs/8845049-strategic-partnership-manager",
+   "posted": "2026-12-04T17:14:16.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Premium Credit Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-19T09:09:15.116Z"
+  },
+  {
    "id": "greenhouse:tide:zLzgyMTkyMDUwMDM",
    "title": "CRM Lead - Payment Services",
    "company": "Tide",
@@ -15474,6 +16115,56 @@
     "match": "exact"
    },
    "source": "smartrecruiters",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "teamtailor:ocadoretail:F0aWMteW91dHViZQ",
+   "title": "Digital Marketing Manager - Programmatic & YouTube",
+   "company": "Ocado Retail",
+   "location": "Hatfield, United Kingdom",
+   "url": "https://ocadoretail.teamtailor.com/jobs/8837175-digital-marketing-manager-programmatic-youtube",
+   "posted": "2026-12-03T12:29:21.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ocado Retail Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-10T18:02:30.572Z"
+  },
+  {
+   "id": "teamtailor:ocadoretail:FsLWV4ZWN1dGl2ZQ",
+   "title": "Senior Paid Social Executive",
+   "company": "Ocado Retail",
+   "location": "Hatfield, United Kingdom",
+   "url": "https://ocadoretail.teamtailor.com/jobs/8837119-senior-paid-social-executive",
+   "posted": "2026-12-03T12:24:18.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ocado Retail Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
    "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
@@ -15695,31 +16386,6 @@
    "verdict": "new_entrant",
    "sponsor": {
     "name": "Trainline.com Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-20T12:09:28.074Z"
-  },
-  {
-   "id": "ashby:tonies:5NmY3OTBiZGY2Y2M",
-   "title": "Head of Demand Planning Europe (all genders)",
-   "company": "TONIES UK",
-   "location": "Düsseldorf · London",
-   "url": "https://jobs.ashbyhq.com/tonies/b036116f-1bbd-4d7a-8fb8-96f790bdf6cc",
-   "posted": "2026-11-30T19:23:35.621+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "TONIES UK LIMITED",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
@@ -16250,6 +16916,31 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-16T19:26:22.759Z"
+  },
+  {
+   "id": "pinpoint:eakinhealthcare:NTUyNmQzZTI2MzA0",
+   "title": "Marketing Executive",
+   "company": "Eakin Healthcare Group",
+   "location": "Comber · Comber",
+   "url": "https://eakinhealthcare.pinpointhq.com/en/postings/8f9ce050-fe15-499a-afef-5526d3e26304",
+   "posted": null,
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Eakin Healthcare Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-21T15:10:33.030Z"
   },
   {
    "id": "pinpoint:whyteandmackay:jM2Y2ZWIzZTQ4NTE",

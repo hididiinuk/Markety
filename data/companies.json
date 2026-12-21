@@ -10919,6 +10919,41 @@
       "ats": "pinpoint",
       "registerName": "Honeycomb Care Ltd",
       "auto": true
+    },
+    {
+      "name": "Kiavi",
+      "slug": "kiavi",
+      "ats": "greenhouse",
+      "registerName": "KIAVI LIMITED T/A GUILDHALL PHARMACY & MCARDLE PHARMACY",
+      "auto": true
+    },
+    {
+      "name": "Liva Healthcare",
+      "slug": "livahealthcare",
+      "ats": "teamtailor",
+      "registerName": "Liva Healthcare UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Local Care Direct",
+      "slug": "localcaredirect",
+      "ats": "pinpoint",
+      "registerName": "Local Care Direct Limited",
+      "auto": true
+    },
+    {
+      "name": "Minster Home Care",
+      "slug": "MinsterHomeCare",
+      "ats": "smartrecruiters",
+      "registerName": "Minster Home Care Limited",
+      "auto": true
+    },
+    {
+      "name": "NHS Property Services",
+      "slug": "nhsproperty",
+      "ats": "pinpoint",
+      "registerName": "NHS Property Services Ltd",
+      "auto": true
     }
   ]
 }
