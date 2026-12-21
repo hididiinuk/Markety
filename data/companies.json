@@ -10849,6 +10849,76 @@
       "ats": "smartrecruiters",
       "registerName": "Coya (Restaurant) Limited",
       "auto": true
+    },
+    {
+      "name": "Flavour",
+      "slug": "flavour",
+      "ats": "workable",
+      "registerName": "Curry Flava Ltd T/A Flavour",
+      "auto": true
+    },
+    {
+      "name": "Curry House",
+      "slug": "curry-house",
+      "ats": "workable",
+      "registerName": "Curry House",
+      "auto": true
+    },
+    {
+      "name": "DMC Healthcare",
+      "slug": "dmchealthcare",
+      "ats": "pinpoint",
+      "registerName": "DMC Healthcare",
+      "auto": true
+    },
+    {
+      "name": "Streatham Hill Veterinary Surgery",
+      "slug": "dnavetcare",
+      "ats": "pinpoint",
+      "registerName": "DNA Vetcare Limited t/a Streatham Hill Veterinary Surgery",
+      "auto": true
+    },
+    {
+      "name": "Eakin Healthcare Group",
+      "slug": "eakinhealthcare",
+      "ats": "pinpoint",
+      "registerName": "Eakin Healthcare Group Limited",
+      "auto": true
+    },
+    {
+      "name": "GoodOaks Homecare",
+      "slug": "goodoakshomecare",
+      "ats": "pinpoint",
+      "registerName": "FCG Homecare Limited t/a GoodOaks Homecare",
+      "auto": true
+    },
+    {
+      "name": "Fusco Browne Healthcare",
+      "slug": "FuscoBrowneHealthcare",
+      "ats": "smartrecruiters",
+      "registerName": "Fusco Browne Healthcare Ltd",
+      "auto": true
+    },
+    {
+      "name": "GB Healthcare Group",
+      "slug": "healthcare",
+      "ats": "lever",
+      "registerName": "GB Healthcare Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "GrandCare",
+      "slug": "grandcare",
+      "ats": "recruitee",
+      "registerName": "Grand Care Limited",
+      "auto": true
+    },
+    {
+      "name": "Honeycomb Care",
+      "slug": "honeycombcare",
+      "ats": "pinpoint",
+      "registerName": "Honeycomb Care Ltd",
+      "auto": true
     }
   ]
 }
