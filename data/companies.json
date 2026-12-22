@@ -11003,6 +11003,55 @@
       "ats": "smartrecruiters",
       "registerName": "Smeaton Healthcare Limited",
       "auto": true
+    },
+    {
+      "name": "Social care Alba",
+      "slug": "SocialCareAlba",
+      "ats": "smartrecruiters",
+      "registerName": "Social Care Alba",
+      "auto": true
+    },
+    {
+      "name": "St. George's Nursery",
+      "slug": "stgeorgesnursery",
+      "ats": "teamtailor",
+      "registerName": "St Georges Nursery",
+      "auto": true
+    },
+    {
+      "name": "St. Paul's School",
+      "slug": "stpaulsschool",
+      "ats": "recruitee",
+      "registerName": "St Paul's School",
+      "auto": true
+    },
+    {
+      "name": "Summit Learning Trust",
+      "slug": "summitlearningtrust",
+      "ats": "pinpoint",
+      "registerName": "Summit Learning Trust",
+      "auto": true
+    },
+    {
+      "name": "The Church of Scotland,",
+      "slug": "churchofscotland",
+      "ats": "pinpoint",
+      "registerName": "The Church of Scotland,",
+      "auto": true
+    },
+    {
+      "name": "The Edmund Trust",
+      "slug": "edmundtrust",
+      "ats": "pinpoint",
+      "registerName": "The Edmund Trust",
+      "auto": true
+    },
+    {
+      "name": "Energy Saving Trust",
+      "slug": "energysavingtrust",
+      "ats": "teamtailor",
+      "registerName": "The Energy Saving Trust Limited",
+      "auto": true
     }
   ]
 }
