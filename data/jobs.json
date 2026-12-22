@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-22T16:47:32.053Z",
+ "generatedAt": "2026-12-22T23:04:18.701Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "lever:farfetch:E2ZDkyYzYzNjczMA",
+   "title": "Junior Display & Paid Social Specialist",
+   "company": "Farfetch UK",
+   "location": "UK London, United Kingdom · UK London, United Kingdom",
+   "url": "https://jobs.lever.co/farfetch/74a32e02-416c-4b4d-a74f-a6d92c636730",
+   "posted": "2026-12-22T18:10:42.395Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Farfetch UK Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "lever",
+   "firstSeen": "2026-12-22T23:02:12.819Z"
+  },
   {
    "id": "adzuna:kaltura:yY2U9NWE1NWQ4ZmY",
    "title": "Field Marketing Manager, EMEA",
@@ -17839,31 +17864,6 @@
    "firstSeen": "2026-11-27T14:00:53-05:00"
   },
   {
-   "id": "ashby:slingshotai:E2Yjc1ZWM5YzAxYg",
-   "title": "Growth Generalist",
-   "company": "Slingshot AI",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/SlingshotAI/f46131a5-7fae-4c32-a345-16b75ec9c01b",
-   "posted": "2026-11-27T16:30:05.687+00:00",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Slingshot AI Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-10T18:02:30.572Z"
-  },
-  {
    "id": "smartrecruiters:TelefonicaTech:MDAwMTY0MDYwNTA3",
    "title": "Account Director - Data & AI",
    "company": "Telefonica Tech",
@@ -18639,31 +18639,6 @@
    "firstSeen": "2026-12-18T05:17:50.048Z"
   },
   {
-   "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",
-   "title": "Partnerships Manager UK",
-   "company": "LEGALFLY",
-   "location": "London · London",
-   "url": "https://legalfly.pinpointhq.com/en/postings/6e5c8504-24a1-4081-9e5a-dbedda4ac1f8",
-   "posted": null,
-   "salaryMin": 85000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "LEGALFLY LTD",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-17T22:01:59.497Z"
-  },
-  {
    "id": "pinpoint:leighton:zYjE1NWY5ZDFkNGI",
    "title": "Head of Marketing",
    "company": "Leighton Corporation",
@@ -18682,6 +18657,31 @@
    "verdict": "meets",
    "sponsor": {
     "name": "Leighton Corporation Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:legalfly:kYmVkZGE0YWMxZjg",
+   "title": "Partnerships Manager UK",
+   "company": "LEGALFLY",
+   "location": "London · London",
+   "url": "https://legalfly.pinpointhq.com/en/postings/6e5c8504-24a1-4081-9e5a-dbedda4ac1f8",
+   "posted": null,
+   "salaryMin": 85000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "LEGALFLY LTD",
     "rating": "Worker (A rating)",
     "match": "exact"
    },

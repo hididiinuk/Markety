@@ -11052,6 +11052,27 @@
       "ats": "teamtailor",
       "registerName": "The Energy Saving Trust Limited",
       "auto": true
+    },
+    {
+      "name": "AI Digital",
+      "slug": "aidigital",
+      "ats": "recruitee",
+      "registerName": "AI Digital Limited",
+      "auto": true
+    },
+    {
+      "name": "Armada Music",
+      "slug": "armadamusic",
+      "ats": "recruitee",
+      "registerName": "Armada Music UK LTD",
+      "auto": true
+    },
+    {
+      "name": "BCN Group",
+      "slug": "bcngroup",
+      "ats": "recruitee",
+      "registerName": "BCN Group Ltd",
+      "auto": true
     }
   ]
 }
