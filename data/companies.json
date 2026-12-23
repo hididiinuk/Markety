@@ -11080,6 +11080,20 @@
       "ats": "workable",
       "registerName": "Coller Capital Ltd",
       "auto": true
+    },
+    {
+      "name": "Jensten Group",
+      "slug": "jenstengroup",
+      "ats": "teamtailor",
+      "registerName": "Jensten Group Limited",
+      "auto": true
+    },
+    {
+      "name": "LEGO Digital Play",
+      "slug": "legodigitalplay",
+      "ats": "teamtailor",
+      "registerName": "Lego Digital Play Limited",
+      "auto": true
     }
   ]
 }
