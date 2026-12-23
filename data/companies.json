@@ -11073,6 +11073,13 @@
       "ats": "recruitee",
       "registerName": "BCN Group Ltd",
       "auto": true
+    },
+    {
+      "name": "Coller Capital",
+      "slug": "coller-capital",
+      "ats": "workable",
+      "registerName": "Coller Capital Ltd",
+      "auto": true
     }
   ]
 }
