@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:48:01.348Z",
+ "generatedAt": "2026-12-23T20:42:04.686Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -19098,31 +19098,6 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-18T12:40:48.039Z"
-  },
-  {
-   "id": "ashby:neuphonic:wN2NiZDQ1OTg4MWQ",
-   "title": "Marketing Associate",
-   "company": "Neuphonic",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/neuphonic/f855902c-b4d2-4336-a986-07cbd459881d",
-   "posted": "2026-11-23T15:25:48.500+00:00",
-   "salaryMin": null,
-   "code": "3554",
-   "codeName": "Advertising and marketing associate professionals",
-   "codeStatus": "tsl",
-   "tslUntil": "2026-12-31",
-   "bars": {
-    "standard": 41700,
-    "newEntrant": 33400
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Neuphonic Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
    "id": "pinpoint:eakinhealthcare:NTUyNmQzZTI2MzA0",

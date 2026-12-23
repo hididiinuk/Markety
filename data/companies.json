@@ -11094,6 +11094,118 @@
       "ats": "teamtailor",
       "registerName": "Lego Digital Play Limited",
       "auto": true
+    },
+    {
+      "name": "Costcutter",
+      "slug": "costcutter",
+      "ats": "workable",
+      "registerName": "MSB Foods Limited t/a Costcutter",
+      "auto": true
+    },
+    {
+      "name": "myPOS",
+      "slug": "mypos",
+      "ats": "teamtailor",
+      "registerName": "MYPOS PAYMENTS LTD",
+      "auto": true
+    },
+    {
+      "name": "Native",
+      "slug": "native",
+      "ats": "teamtailor",
+      "registerName": "Native AI Ltd",
+      "auto": true
+    },
+    {
+      "name": "Next 15 Group plc",
+      "slug": "next15",
+      "ats": "teamtailor",
+      "registerName": "Next 15 Group plc",
+      "auto": true
+    },
+    {
+      "name": "NextGen",
+      "slug": "nextgen",
+      "ats": "teamtailor",
+      "registerName": "NEXTGEN TECH LIMITED",
+      "auto": true
+    },
+    {
+      "name": "NextWave Consulting",
+      "slug": "nextwaveconsulting",
+      "ats": "teamtailor",
+      "registerName": "NextWave Consulting Ltd",
+      "auto": true
+    },
+    {
+      "name": "Opencast",
+      "slug": "opencast",
+      "ats": "greenhouse",
+      "registerName": "Opencast Software Europe Limited",
+      "auto": true
+    },
+    {
+      "name": "Palm",
+      "slug": "palm",
+      "ats": "teamtailor",
+      "registerName": "Palm Technologies Limited",
+      "auto": true
+    },
+    {
+      "name": "Paraglide",
+      "slug": "paraglide",
+      "ats": "teamtailor",
+      "registerName": "PARAGLIDE AI LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Penman Consulting",
+      "slug": "penmanconsulting",
+      "ats": "teamtailor",
+      "registerName": "Penman Consulting Limited",
+      "auto": true
+    },
+    {
+      "name": "Polaris",
+      "slug": "polaris",
+      "ats": "greenhouse",
+      "registerName": "Polaris Software Solutions Limited",
+      "auto": true
+    },
+    {
+      "name": "Protein.com",
+      "slug": "protein",
+      "ats": "teamtailor",
+      "registerName": "Protein Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Quadrature Capital",
+      "slug": "quadraturecapital",
+      "ats": "greenhouse",
+      "registerName": "Quadrature Capital Limited",
+      "auto": true
+    },
+    {
+      "name": "Quantbot Technologies",
+      "slug": "quantbot-technologies",
+      "ats": "greenhouse",
+      "registerName": "Quantbot Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "RE:GEN Group",
+      "slug": "regengroup",
+      "ats": "teamtailor",
+      "registerName": "RE:GEN Group Ltd",
+      "auto": true
+    },
+    {
+      "name": "SAIGroup",
+      "slug": "saigroup",
+      "ats": "greenhouse",
+      "registerName": "SAI Group Limited",
+      "auto": true
     }
   ]
 }
