@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:42:04.686Z",
+ "generatedAt": "2026-12-24T01:29:01.008Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -10019,31 +10019,6 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-19T09:09:15.116Z"
-  },
-  {
-   "id": "greenhouse:monzo:am9icy84NDg4MDcw",
-   "title": "Supplier Ops Performance Manager, Vulnerable Customers",
-   "company": "Monzo",
-   "location": "Cardiff, London or Remote (UK)",
-   "url": "https://job-boards.greenhouse.io/monzo/jobs/8488070",
-   "posted": "2026-12-15T13:21:19-05:00",
-   "salaryMin": 41300,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "new_entrant",
-   "sponsor": {
-    "name": "Monzo Bank Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-16T08:31:06.572Z"
   },
   {
    "id": "adzuna:whatnot:yY2U9NWE1NWQ4ZmY",

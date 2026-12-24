@@ -11206,6 +11206,41 @@
       "ats": "greenhouse",
       "registerName": "SAI Group Limited",
       "auto": true
+    },
+    {
+      "name": "Saffron",
+      "slug": "saffron",
+      "ats": "workable",
+      "registerName": "Saroj Hospitality Ltd t/a Saffron Limited",
+      "auto": true
+    },
+    {
+      "name": "Serac",
+      "slug": "serac",
+      "ats": "teamtailor",
+      "registerName": "Serac Technologies Ltd",
+      "auto": true
+    },
+    {
+      "name": "Thinkwise",
+      "slug": "thinkwise",
+      "ats": "recruitee",
+      "registerName": "THINKWISE SOFTWARE LTD",
+      "auto": true
+    },
+    {
+      "name": "Vertical Labs",
+      "slug": "verticallabs",
+      "ats": "ashby",
+      "registerName": "Vertical Labs Limited",
+      "auto": true
+    },
+    {
+      "name": "Vesper",
+      "slug": "vesper",
+      "ats": "recruitee",
+      "registerName": "Vesper Software Ltd",
+      "auto": true
     }
   ]
 }
