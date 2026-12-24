@@ -11241,6 +11241,27 @@
       "ats": "recruitee",
       "registerName": "Vesper Software Ltd",
       "auto": true
+    },
+    {
+      "name": "wamo",
+      "slug": "wamo",
+      "ats": "teamtailor",
+      "registerName": "WAMO TECHNOLOGY LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Wild Cosmetics",
+      "slug": "wildcosmetics",
+      "ats": "teamtailor",
+      "registerName": "Wild Cosmetics Limited",
+      "auto": true
+    },
+    {
+      "name": "Accor",
+      "slug": "Accor",
+      "ats": "smartrecruiters",
+      "registerName": "Accor UK Limited",
+      "auto": true
     }
   ]
 }
