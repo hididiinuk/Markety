@@ -11262,6 +11262,27 @@
       "ats": "smartrecruiters",
       "registerName": "Accor UK Limited",
       "auto": true
+    },
+    {
+      "name": "Akeneo",
+      "slug": "akeneo",
+      "ats": "teamtailor",
+      "registerName": "Akeneo Ltd",
+      "auto": true
+    },
+    {
+      "name": "Arden University",
+      "slug": "ardenuniversity",
+      "ats": "teamtailor",
+      "registerName": "Arden University",
+      "auto": true
+    },
+    {
+      "name": "Ardoq",
+      "slug": "ardoq",
+      "ats": "teamtailor",
+      "registerName": "Ardoq UK Limited",
+      "auto": true
     }
   ]
 }

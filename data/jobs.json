@@ -1,8 +1,58 @@
 {
- "generatedAt": "2026-12-24T10:20:32.659Z",
+ "generatedAt": "2026-12-24T18:45:44.732Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "lever:sofarsounds:E3MDVkOTliNmYwNg",
+   "title": "Contract Marketing Manager, London",
+   "company": "SOFAR SOUNDS",
+   "location": "London · London",
+   "url": "https://jobs.lever.co/sofarsounds/4cb8be29-a1ed-44df-8f10-a705d99b6f06",
+   "posted": "2026-12-24T16:01:52.049Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "SOFAR SOUNDS LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "lever",
+   "firstSeen": "2026-12-24T18:42:52.747Z"
+  },
+  {
+   "id": "smartrecruiters:PortsmouthHospitalsUniversityNHSTrust:wMDAxNjg4OTUzMzQ",
+   "title": "Estates Contract and Lifecycle Manager",
+   "company": "Portsmouth Hospitals University NHS Trust",
+   "location": "Portsmouth, England, United Kingdom",
+   "url": "https://jobs.smartrecruiters.com/PortsmouthHospitalsUniversityNHSTrust/744000168895334",
+   "posted": "2026-12-24T13:36:04.653Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Portsmouth Hospitals University NHS Trust",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "smartrecruiters",
+   "firstSeen": "2026-12-24T18:42:52.747Z"
+  },
   {
    "id": "adzuna:newforma:yY2U9NWE1NWQ4ZmY",
    "title": "Account Based Marketing Manager",
@@ -12202,31 +12252,6 @@
    "firstSeen": "2026-12-15T15:25:32.499Z"
   },
   {
-   "id": "smartrecruiters:PortsmouthHospitalsUniversityNHSTrust:wMDAxNjcyMTYyMzU",
-   "title": "Estates Contract and Lifecycle Manager",
-   "company": "Portsmouth Hospitals University NHS Trust",
-   "location": "Portsmouth, England, United Kingdom",
-   "url": "https://jobs.smartrecruiters.com/PortsmouthHospitalsUniversityNHSTrust/744000167216235",
-   "posted": "2026-12-15T13:31:07.313Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Portsmouth Hospitals University NHS Trust",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "smartrecruiters",
-   "firstSeen": "2026-12-22T06:41:17.722Z"
-  },
-  {
    "id": "adzuna:farrow-and-ball:yY2U9NWE1NWQ4ZmY",
    "title": "Global Growth & Acquisition Manager",
    "company": "Farrow & Ball",
@@ -20292,6 +20317,31 @@
    "firstSeen": "2026-12-02T10:26:43-05:00"
   },
   {
+   "id": "teamtailor:wildcosmetics:aWEtZXhlY3V0aXZl",
+   "title": "Senior Social Media Executive",
+   "company": "Wild Cosmetics",
+   "location": "London, United Kingdom",
+   "url": "https://careers.wearewild.com/jobs/8828535-senior-social-media-executive",
+   "posted": "2026-12-02T13:13:55.000Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Wild Cosmetics Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-24T18:42:52.747Z"
+  },
+  {
    "id": "greenhouse:tripadvisor:am9icy84NDM3MjU5",
    "title": "Lead Content Specialist Analytics & Automation",
    "company": "Tripadvisor",
@@ -20742,31 +20792,6 @@
    "firstSeen": "2026-12-10T18:02:30.572Z"
   },
   {
-   "id": "greenhouse:deliveroo:pvYnMvODQxMjAzOQ",
-   "title": "Senior Marketing Manager, Retail",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8412039",
-   "posted": "2026-11-24T07:01:01-05:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-11-24T07:01:01-05:00"
-  },
-  {
    "id": "pinpoint:eakinhealthcare:NTUyNmQzZTI2MzA0",
    "title": "Marketing Executive",
    "company": "Eakin Healthcare Group",
@@ -20817,31 +20842,6 @@
    "firstSeen": "2026-12-20T21:33:56.149Z"
   },
   {
-   "id": "pinpoint:zincwork:kZWVhNGY1NTEwODc",
-   "title": "Strategic Partnerships Lead, Professional Services",
-   "company": "Zinc Work",
-   "location": "Zinc - London  · London",
-   "url": "https://zincwork.pinpointhq.com/en/postings/e988f6a5-d53b-416d-8ea5-deea4f551087",
-   "posted": null,
-   "salaryMin": 75000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Zinc Work Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-20T21:33:56.149Z"
-  },
-  {
    "id": "pinpoint:zaizi:iODJjMTkxMTNjMmU",
    "title": "Head of Marketing",
    "company": "Zaizi",
@@ -20885,6 +20885,31 @@
    "verdict": "no_salary",
    "sponsor": {
     "name": "Zaizi Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-20T21:33:56.149Z"
+  },
+  {
+   "id": "pinpoint:zincwork:kZWVhNGY1NTEwODc",
+   "title": "Strategic Partnerships Lead, Professional Services",
+   "company": "Zinc Work",
+   "location": "Zinc - London  · London",
+   "url": "https://zincwork.pinpointhq.com/en/postings/e988f6a5-d53b-416d-8ea5-deea4f551087",
+   "posted": null,
+   "salaryMin": 75000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Zinc Work Limited",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
@@ -21192,31 +21217,6 @@
    "firstSeen": "2026-12-17T22:01:59.497Z"
   },
   {
-   "id": "pinpoint:livanova:kNjZkYWY4YTQzZGQ",
-   "title": "Marketing Manager",
-   "company": "LivaNova",
-   "location": "London",
-   "url": "https://livanova.pinpointhq.com/en/postings/e813da3f-4ef8-4762-a058-d66daf8a43dd",
-   "posted": null,
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "LivaNova PLC",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-17T22:01:59.497Z"
-  },
-  {
    "id": "pinpoint:leighton:zYjE1NWY5ZDFkNGI",
    "title": "Head of Marketing",
    "company": "Leighton Corporation",
@@ -21235,6 +21235,31 @@
    "verdict": "meets",
    "sponsor": {
     "name": "Leighton Corporation Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "pinpoint",
+   "firstSeen": "2026-12-17T22:01:59.497Z"
+  },
+  {
+   "id": "pinpoint:livanova:kNjZkYWY4YTQzZGQ",
+   "title": "Marketing Manager",
+   "company": "LivaNova",
+   "location": "London",
+   "url": "https://livanova.pinpointhq.com/en/postings/e813da3f-4ef8-4762-a058-d66daf8a43dd",
+   "posted": null,
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "LivaNova PLC",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
