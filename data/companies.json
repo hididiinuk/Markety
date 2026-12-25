@@ -11297,6 +11297,20 @@
       "ats": "ashby",
       "registerName": "Bastion Limited",
       "auto": true
+    },
+    {
+      "name": "Bromcom Computers Plc",
+      "slug": "bromcom",
+      "ats": "recruitee",
+      "registerName": "Bromcom Computers Plc",
+      "auto": true
+    },
+    {
+      "name": "Bulkhead",
+      "slug": "bulkhead",
+      "ats": "ashby",
+      "registerName": "Bulkhead Limited",
+      "auto": true
     }
   ]
 }
