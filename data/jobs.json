@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T18:45:44.732Z",
+ "generatedAt": "2026-12-25T01:21:13.280Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -8606,31 +8606,6 @@
    "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
-   "id": "oracle:sainsburys:b2IvNDAwMDk1MjQ4",
-   "title": "Digital Marketing Manager - Paid Search & Affiliates",
-   "company": "Sainsbury's",
-   "location": "London, London, United Kingdom",
-   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400095248",
-   "posted": "2026-12-18T00:00:00.000Z",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "J Sainsbury Plc",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "oracle",
-   "firstSeen": "2026-12-18T19:45:19.061Z"
-  },
-  {
    "id": "adzuna:dell:yY2U9NWE1NWQ4ZmY",
    "title": "Senior Paid Search Specialist",
    "company": "Dell",
@@ -9925,6 +9900,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-17T17:54:54.925Z"
+  },
+  {
+   "id": "teamtailor:ardenuniversity:xMi1tb250aC1mdGM",
+   "title": "Digital Accessibility Specialist (12 month FTC)",
+   "company": "Arden University",
+   "location": "Coventry, United Kingdom · Birmingham, United Kingdom",
+   "url": "https://careers.arden.ac.uk/jobs/8898987-digital-accessibility-specialist-12-month-ftc",
+   "posted": "2026-12-16T18:25:01.000Z",
+   "salaryMin": 45000,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Arden University",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-25T01:18:45.750Z"
   },
   {
    "id": "adzuna:rise-at-seven:yY2U9NWE1NWQ4ZmY",

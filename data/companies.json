@@ -11283,6 +11283,20 @@
       "ats": "teamtailor",
       "registerName": "Ardoq UK Limited",
       "auto": true
+    },
+    {
+      "name": "Avetta, LLC",
+      "slug": "avetta",
+      "ats": "greenhouse",
+      "registerName": "Avetta Limited",
+      "auto": true
+    },
+    {
+      "name": "Bastion",
+      "slug": "bastion",
+      "ats": "ashby",
+      "registerName": "Bastion Limited",
+      "auto": true
     }
   ]
 }
