@@ -11311,6 +11311,76 @@
       "ats": "ashby",
       "registerName": "Bulkhead Limited",
       "auto": true
+    },
+    {
+      "name": "Cadeler",
+      "slug": "cadeler",
+      "ats": "teamtailor",
+      "registerName": "Cadeler UK Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cainiao",
+      "slug": "cainiao",
+      "ats": "teamtailor",
+      "registerName": "CAINIAO (UK) LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Cambridge Cognition",
+      "slug": "cambridgecognition",
+      "ats": "teamtailor",
+      "registerName": "Cambridge Cognition Ltd",
+      "auto": true
+    },
+    {
+      "name": "Cambridge Intelligence",
+      "slug": "cambridge-intelligence",
+      "ats": "teamtailor",
+      "registerName": "Cambridge Intelligence LTD.",
+      "auto": true
+    },
+    {
+      "name": "Carbonfuture",
+      "slug": "carbonfuture",
+      "ats": "recruitee",
+      "registerName": "CARBON FUTURE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Charles Hurst",
+      "slug": "charleshurst",
+      "ats": "greenhouse",
+      "registerName": "Charles Hurst Limited",
+      "auto": true
+    },
+    {
+      "name": "Checkit",
+      "slug": "checkit",
+      "ats": "pinpoint",
+      "registerName": "Checkit plc",
+      "auto": true
+    },
+    {
+      "name": "ClientEarth",
+      "slug": "clientearth",
+      "ats": "pinpoint",
+      "registerName": "ClientEarth",
+      "auto": true
+    },
+    {
+      "name": "ClinChoice",
+      "slug": "clinchoice",
+      "ats": "greenhouse",
+      "registerName": "CLINCHOICE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Cogna",
+      "slug": "cogna",
+      "ats": "ashby",
+      "registerName": "Cogna Ltd",
+      "auto": true
     }
   ]
 }
