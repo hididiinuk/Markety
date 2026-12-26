@@ -11416,6 +11416,27 @@
       "ats": "pinpoint",
       "registerName": "DEFRA",
       "auto": true
+    },
+    {
+      "name": "DENYS NV",
+      "slug": "denysnv",
+      "ats": "teamtailor",
+      "registerName": "DENYS NV UK",
+      "auto": true
+    },
+    {
+      "name": "Ecorys",
+      "slug": "ecorys",
+      "ats": "pinpoint",
+      "registerName": "Ecorys",
+      "auto": true
+    },
+    {
+      "name": "Edge Health",
+      "slug": "edgehealth",
+      "ats": "pinpoint",
+      "registerName": "Edge Health",
+      "auto": true
     }
   ]
 }
