@@ -11437,6 +11437,41 @@
       "ats": "pinpoint",
       "registerName": "Edge Health",
       "auto": true
+    },
+    {
+      "name": "eminence",
+      "slug": "eminence",
+      "ats": "workable",
+      "registerName": "EMINENCE INC LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Emirates",
+      "slug": "emirates",
+      "ats": "workable",
+      "registerName": "Emirates",
+      "auto": true
+    },
+    {
+      "name": "Emirates NBD",
+      "slug": "emirates-nbd",
+      "ats": "workable",
+      "registerName": "Emirates NBD",
+      "auto": true
+    },
+    {
+      "name": "FlexTrade",
+      "slug": "flextradeuk",
+      "ats": "recruitee",
+      "registerName": "FlexTrade UK Limited",
+      "auto": true
+    },
+    {
+      "name": "Folio (UK)",
+      "slug": "folio",
+      "ats": "ashby",
+      "registerName": "Folio (UK) Ltd",
+      "auto": true
     }
   ]
 }
