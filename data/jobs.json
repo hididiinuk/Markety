@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T18:44:58.062Z",
+ "generatedAt": "2026-12-26T01:11:21.540Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -8658,6 +8658,31 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-20T21:33:56.149Z"
+  },
+  {
+   "id": "teamtailor:cadeler:aW5kLWluZHVzdHJ5",
+   "title": "Senior Marketing & Brand Manager – Offshore Wind Industry",
+   "company": "Cadeler",
+   "location": "København, Denmark · Norwich, United Kingdom",
+   "url": "https://career.cadeler.com/jobs/8912210-senior-marketing-brand-manager-offshore-wind-industry",
+   "posted": "2026-12-18T12:39:45.000Z",
+   "salaryMin": null,
+   "code": "3556",
+   "codeName": "Sales accounts and business development managers (includes brand managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 55200,
+    "newEntrant": 38600
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Cadeler UK Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-26T01:09:17.441Z"
   },
   {
    "id": "adzuna:accenture:yY2U9NWE1NWQ4ZmY",

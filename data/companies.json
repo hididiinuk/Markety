@@ -11381,6 +11381,41 @@
       "ats": "ashby",
       "registerName": "Cogna Ltd",
       "auto": true
+    },
+    {
+      "name": "Community Fibre",
+      "slug": "communityfibre",
+      "ats": "teamtailor",
+      "registerName": "Community Fibre Limited",
+      "auto": true
+    },
+    {
+      "name": "Crunchyroll, LLC",
+      "slug": "crunchyroll",
+      "ats": "greenhouse",
+      "registerName": "Crunchyroll Limited",
+      "auto": true
+    },
+    {
+      "name": "Cycle Pharmaceuticals",
+      "slug": "cyclepharmaceuticals",
+      "ats": "greenhouse",
+      "registerName": "Cycle Pharmaceuticals Limited",
+      "auto": true
+    },
+    {
+      "name": "Cytix",
+      "slug": "cytix",
+      "ats": "ashby",
+      "registerName": "Cytix Ltd",
+      "auto": true
+    },
+    {
+      "name": "DEFRA",
+      "slug": "defra",
+      "ats": "pinpoint",
+      "registerName": "DEFRA",
+      "auto": true
     }
   ]
 }
