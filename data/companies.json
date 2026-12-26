@@ -11472,6 +11472,55 @@
       "ats": "ashby",
       "registerName": "Folio (UK) Ltd",
       "auto": true
+    },
+    {
+      "name": "Forseven",
+      "slug": "forseven",
+      "ats": "workable",
+      "registerName": "FORSEVEN LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Forsyth Barnes",
+      "slug": "forsyth-barnes",
+      "ats": "workable",
+      "registerName": "Forsyth Barnes Limited",
+      "auto": true
+    },
+    {
+      "name": "fortil",
+      "slug": "fortil",
+      "ats": "teamtailor",
+      "registerName": "FORTIL UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Fortray Global Services Ltd",
+      "slug": "fortrayglobalservices",
+      "ats": "teamtailor",
+      "registerName": "Fortray Global Services Ltd.",
+      "auto": true
+    },
+    {
+      "name": "Gensyn",
+      "slug": "gensyn",
+      "ats": "greenhouse",
+      "registerName": "Gensyn Limited",
+      "auto": true
+    },
+    {
+      "name": "Global Switch",
+      "slug": "globalswitch",
+      "ats": "recruitee",
+      "registerName": "Global Switch Limited",
+      "auto": true
+    },
+    {
+      "name": "Cutover",
+      "slug": "cutover",
+      "ats": "greenhouse",
+      "registerName": "Godesic Limited T/A Cutover",
+      "auto": true
     }
   ]
 }
