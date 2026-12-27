@@ -11521,6 +11521,41 @@
       "ats": "greenhouse",
       "registerName": "Godesic Limited T/A Cutover",
       "auto": true
+    },
+    {
+      "name": "Strike",
+      "slug": "strike",
+      "ats": "greenhouse",
+      "registerName": "Housesimple Limited t/a Strike",
+      "auto": true
+    },
+    {
+      "name": "Hover",
+      "slug": "hover",
+      "ats": "greenhouse",
+      "registerName": "Hover, Inc Ltd",
+      "auto": true
+    },
+    {
+      "name": "Huel",
+      "slug": "huel",
+      "ats": "teamtailor",
+      "registerName": "Huel Limited",
+      "auto": true
+    },
+    {
+      "name": "Instagrid",
+      "slug": "instagrid",
+      "ats": "recruitee",
+      "registerName": "INSTAGRID UK LTD",
+      "auto": true
+    },
+    {
+      "name": "Jack Morton Worldwide",
+      "slug": "jackmortonworldwide",
+      "ats": "greenhouse",
+      "registerName": "Jack Morton Worldwide",
+      "auto": true
     }
   ]
 }

@@ -1,8 +1,424 @@
 {
- "generatedAt": "2026-12-27T05:43:19.555Z",
+ "generatedAt": "2026-12-27T13:14:53.588Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "adzuna:pfizer:yY2U9NWE1NWQ4ZmY",
+   "title": "Obesity Brand Marketing Lead (BML)",
+   "company": "Pfizer",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022630739?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T10:09:43Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Pfizer Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-18T19:45:19.061Z"
+  },
+  {
+   "id": "adzuna:pfizer:yY2U9NWE1NWQ4ZmY",
+   "title": "Growth Acceleration Lead (12 Months Secondment)",
+   "company": "Pfizer",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022629942?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T10:05:14Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Pfizer Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-18T19:45:19.061Z"
+  },
+  {
+   "id": "adzuna:vertex:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing Data Segmentation Manager",
+   "company": "Vertex Inc",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022389614?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T03:13:18Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Vertex Services Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:bamford-collection:yY2U9NWE1NWQ4ZmY",
+   "title": "CRM Executive",
+   "company": "Bamford Collection",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022030603?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T17:36:01Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Bamford Collection Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:ambitious-about-autism:yY2U9NWE1NWQ4ZmY",
+   "title": "Social Media Officer",
+   "company": "Ambitious about Autism",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022029851?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T17:35:57Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ambitious about Autism",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:beauhurst:yY2U9NWE1NWQ4ZmY",
+   "title": "Marketing Associate",
+   "company": "Beauhurst",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021940312?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T15:12:57Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Beauhurst",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:snap:yY2U9NWE1NWQ4ZmY",
+   "title": "Lead Product Marketing Manager",
+   "company": "Snap Inc.",
+   "location": "New York, Lincoln · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021940238?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T15:12:56Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Snap Group Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-24T10:16:54.508Z"
+  },
+  {
+   "id": "adzuna:cameramatics:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Graphic Designer",
+   "company": "CameraMatics",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021940021?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T15:12:55Z",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Provision Vehicle Cameras Ltd t/a CameraMatics UK",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:nudge:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Marketing Manager",
+   "company": "nudge",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021939984?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T15:12:54Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Nudge Global Limited",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:insulet:yY2U9NWE1NWQ4ZmY",
+   "title": "Payer Marketing Manager (Hybrid)",
+   "company": "Insulet Corporation",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021735426?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T10:44:27Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Insulet International Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:manypets:yY2U9NWE1NWQ4ZmY",
+   "title": "VetBox Marketing Lead",
+   "company": "ManyPets",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021733606?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T10:43:42Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "ManyPets Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:exclusive-networks:yY2U9NWE1NWQ4ZmY",
+   "title": "Regional Vendor Marketing Manager",
+   "company": "Exclusive Networks",
+   "location": "Alton, Hampshire · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021733388?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T10:43:35Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Exclusive Networks Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-16T19:26:22.759Z"
+  },
+  {
+   "id": "adzuna:gsf-car-parts:ENTU5REMzRjk4QTU",
+   "title": "Head of Marketing",
+   "company": "GSF Car Parts",
+   "location": "Wolverhampton, West Midlands · UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021726369?se=YMt6U_cB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=5a55d8ff&v=C6AC214502079BE23EB44847BB12D559DC3F98A5",
+   "posted": "2026-12-26T10:40:50Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "GSF Car Parts Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:attio:yY2U9NWE1NWQ4ZmY",
+   "title": "Communications Lead",
+   "company": "Attio",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021702547?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T10:13:11Z",
+   "salaryMin": 200000,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Attio Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:corti:yY2U9NWE1NWQ4ZmY",
+   "title": "Product Marketing Manager",
+   "company": "Corti",
+   "location": "London, UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021701399?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T10:04:33Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "CORTI AI UK LIMITED",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-27T13:11:10.910Z"
+  },
+  {
+   "id": "adzuna:bupa-occupational-health:yY2U9NWE1NWQ4ZmY",
+   "title": "B2B Marketing Manager",
+   "company": "Bupa Occupational Health",
+   "location": "Brighton, East Sussex · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6021700958?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-26T10:01:55Z",
+   "salaryMin": 56700,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Bupa Occupational Health Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-19T19:06:40.905Z"
+  },
   {
    "id": "adzuna:affirm:yY2U9NWE1NWQ4ZmY",
    "title": "Product Marketing Lead",
@@ -502,7 +918,7 @@
    "title": "Marketing and Communications Manager",
    "company": "James Fisher and Sons",
    "location": "Inchinnan, Renfrew · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6020656702?se=hDGUixIB8hG9T98GgRMdPQ&utm_medium=api&utm_source=5a55d8ff&v=6A0378C87AD2DAF2938EEF49B7FE01CBBA2A0C72",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6020656702?se=TKv8WvcB8hG9T98GgRMdPQ&utm_medium=api&utm_source=5a55d8ff&v=6A0378C87AD2DAF2938EEF49B7FE01CBBA2A0C72",
    "posted": "2026-12-25T10:04:39Z",
    "salaryMin": null,
    "code": "2493",
@@ -22122,31 +22538,6 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-16T08:31:06.572Z"
-  },
-  {
-   "id": "ashby:neudata:NmQ5Y2QxNTFjZmFh",
-   "title": "Founding AI GTM Lead",
-   "company": "Neudata",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/neudata/16fb0184-e50e-475f-a15a-6d9cd151cfaa",
-   "posted": "2026-11-27T12:06:39.927+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Neudata Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
    "id": "pinpoint:eakinhealthcare:NTUyNmQzZTI2MzA0",
