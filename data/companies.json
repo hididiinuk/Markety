@@ -11556,6 +11556,34 @@
       "ats": "greenhouse",
       "registerName": "Jack Morton Worldwide",
       "auto": true
+    },
+    {
+      "name": "Jameson Legal",
+      "slug": "jameson-legal",
+      "ats": "workable",
+      "registerName": "Jameson Legal Limited",
+      "auto": true
+    },
+    {
+      "name": "Jellycat",
+      "slug": "jellycat",
+      "ats": "teamtailor",
+      "registerName": "Jellycat Limited",
+      "auto": true
+    },
+    {
+      "name": "Karbone",
+      "slug": "karbone",
+      "ats": "greenhouse",
+      "registerName": "KARBONE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Kinship",
+      "slug": "kinship",
+      "ats": "ashby",
+      "registerName": "Kinship Ltd.",
+      "auto": true
     }
   ]
 }
