@@ -11605,6 +11605,41 @@
       "ats": "greenhouse",
       "registerName": "Littlepay Limited",
       "auto": true
+    },
+    {
+      "name": "Machenta",
+      "slug": "machenta",
+      "ats": "ashby",
+      "registerName": "Machenta Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mayflower",
+      "slug": "mayflower",
+      "ats": "recruitee",
+      "registerName": "Mayflower",
+      "auto": true
+    },
+    {
+      "name": "MEplace",
+      "slug": "meplace",
+      "ats": "teamtailor",
+      "registerName": "MEPlace",
+      "auto": true
+    },
+    {
+      "name": "Mews",
+      "slug": "mewssystems",
+      "ats": "greenhouse",
+      "registerName": "Mews Systems Limited",
+      "auto": true
+    },
+    {
+      "name": "MGAC",
+      "slug": "mgac",
+      "ats": "greenhouse",
+      "registerName": "MGAC LLP",
+      "auto": true
     }
   ]
 }

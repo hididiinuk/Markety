@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T01:05:25.639Z",
+ "generatedAt": "2026-12-28T11:27:22.762Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -52,6 +52,162 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-28T01:03:18.022Z"
+  },
+  {
+   "id": "adzuna:university-of-oxford:yY2U9NWE1NWQ4ZmY",
+   "title": "Communications Manager",
+   "company": "University of Oxford",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022907778?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T17:36:10Z",
+   "salaryMin": 40178,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "new_entrant",
+   "sponsor": {
+    "name": "University of Oxford",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-28T11:23:25.604Z"
+  },
+  {
+   "id": "adzuna:perfume-shop:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Digital Product Executive",
+   "company": "The Perfume Shop",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022906840?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T17:36:06Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "The Perfume Shop Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-28T11:23:25.604Z"
+  },
+  {
+   "id": "adzuna:rbc:yY2U9NWE1NWQ4ZmY",
+   "title": "Digital Marketing Coordinator Student",
+   "company": "RBC",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022839176?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T15:13:27Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "RBC Group",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-19T19:06:40.905Z"
+  },
+  {
+   "id": "adzuna:wpp-media:yY2U9NWE1NWQ4ZmY",
+   "title": "Social & Influencer Associate Director",
+   "company": "WPP Media",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022839115?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T15:13:26Z",
+   "salaryMin": null,
+   "code": "3554",
+   "codeName": "Advertising and marketing associate professionals",
+   "codeStatus": "tsl",
+   "tslUntil": "2026-12-31",
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "WPP Media UK Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-12T02:30:04.040Z"
+  },
+  {
+   "id": "adzuna:expedia:yY2U9NWE1NWQ4ZmY",
+   "title": "Senior Product Marketing Manager",
+   "company": "Expedia",
+   "location": "UK · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022838966?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T15:13:25Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Expedia.com Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-10T18:21:03.489Z"
+  },
+  {
+   "id": "adzuna:broadridge:yY2U9NWE1NWQ4ZmY",
+   "title": "VP, Marketing Activation, Wealth",
+   "company": "Broadridge",
+   "location": "New York, Lincoln · UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6022838947?utm_medium=api&utm_source=5a55d8ff",
+   "posted": "2026-12-27T15:13:24Z",
+   "salaryMin": null,
+   "code": "1132",
+   "codeName": "Marketing, sales and advertising directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 87300,
+    "newEntrant": 61100
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Broadridge Financial Solutions Ltd",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "adzuna",
+   "via": "adzuna",
+   "firstSeen": "2026-12-20T17:18:47.594Z"
   },
   {
    "id": "adzuna:pfizer:yY2U9NWE1NWQ4ZmY",
@@ -370,7 +526,7 @@
    "title": "Head of Marketing",
    "company": "GSF Car Parts",
    "location": "Wolverhampton, West Midlands · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021726369?se=YMt6U_cB8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=5a55d8ff&v=C6AC214502079BE23EB44847BB12D559DC3F98A5",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6021726369?se=gBWafbEC8hGR4NuaVSGJcA&utm_medium=api&utm_source=5a55d8ff&v=C6AC214502079BE23EB44847BB12D559DC3F98A5",
    "posted": "2026-12-26T10:40:50Z",
    "salaryMin": null,
    "code": "2432",
@@ -968,7 +1124,7 @@
    "title": "Marketing and Communications Manager",
    "company": "James Fisher and Sons",
    "location": "Inchinnan, Renfrew · UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6020656702?se=TKv8WvcB8hG9T98GgRMdPQ&utm_medium=api&utm_source=5a55d8ff&v=6A0378C87AD2DAF2938EEF49B7FE01CBBA2A0C72",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6020656702?se=7uUchbEC8hGchotmB6bn-Q&utm_medium=api&utm_source=5a55d8ff&v=6A0378C87AD2DAF2938EEF49B7FE01CBBA2A0C72",
    "posted": "2026-12-25T10:04:39Z",
    "salaryMin": null,
    "code": "2493",
@@ -10394,6 +10550,31 @@
    "source": "adzuna",
    "via": "adzuna",
    "firstSeen": "2026-12-16T19:26:22.759Z"
+  },
+  {
+   "id": "greenhouse:tide:zLzgyMzc2MzgwMDM",
+   "title": "Head of Product, Payroll",
+   "company": "Tide",
+   "location": "United Kingdom",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8237638003",
+   "posted": "2026-12-18T00:26:33-05:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Tide Platform Ltd",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-18T12:40:48.039Z"
   },
   {
    "id": "adzuna:sandisk:yY2U9NWE1NWQ4ZmY",
