@@ -11584,6 +11584,27 @@
       "ats": "ashby",
       "registerName": "Kinship Ltd.",
       "auto": true
+    },
+    {
+      "name": "Kvadrat",
+      "slug": "kvadrat",
+      "ats": "teamtailor",
+      "registerName": "Kvadrat Ltd",
+      "auto": true
+    },
+    {
+      "name": "Lincoln International",
+      "slug": "lincolninternational",
+      "ats": "greenhouse",
+      "registerName": "Lincoln International LLP",
+      "auto": true
+    },
+    {
+      "name": "Littlepay",
+      "slug": "littlepay",
+      "ats": "greenhouse",
+      "registerName": "Littlepay Limited",
+      "auto": true
     }
   ]
 }

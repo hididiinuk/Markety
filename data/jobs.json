@@ -1,8 +1,58 @@
 {
- "generatedAt": "2026-12-27T19:46:10.249Z",
+ "generatedAt": "2026-12-28T01:05:25.639Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "ashby:omnea:E3YzM5YzEyNmJkMg",
+   "title": "Partner Marketing Manager",
+   "company": "Omnea",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/Omnea/6989194f-a1f4-4d87-bdd1-17c39c126bd2",
+   "posted": "2026-12-27T20:30:59.625+00:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Omnea Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-28T01:03:18.022Z"
+  },
+  {
+   "id": "ashby:omnea:Y3ZDk2NmY3OGI0NQ",
+   "title": "Comms Manager",
+   "company": "Omnea",
+   "location": "London · United Kingdom",
+   "url": "https://jobs.ashbyhq.com/Omnea/65d01cf2-a299-4609-b583-67d966f78b45",
+   "posted": "2026-12-27T20:28:57.971+00:00",
+   "salaryMin": null,
+   "code": "2493",
+   "codeName": "Public relations professionals (includes social media managers)",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Omnea Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-28T01:03:18.022Z"
+  },
   {
    "id": "adzuna:pfizer:yY2U9NWE1NWQ4ZmY",
    "title": "Obesity Brand Marketing Lead (BML)",
@@ -21710,31 +21760,6 @@
    },
    "source": "greenhouse",
    "firstSeen": "2026-12-10T18:02:30.572Z"
-  },
-  {
-   "id": "ashby:omnea:M0YWZmMzNmYTkzMg",
-   "title": "Content Marketing Manager",
-   "company": "Omnea",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/Omnea/21ce103f-f83a-472c-ac11-34aff33fa932",
-   "posted": "2026-12-08T11:14:44.000+00:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Omnea Limited",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-18T19:45:19.061Z"
   },
   {
    "id": "ashby:tonies:4ZDNlMDZjZTM5ZWU",
