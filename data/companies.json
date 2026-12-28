@@ -11640,6 +11640,55 @@
       "ats": "greenhouse",
       "registerName": "MGAC LLP",
       "auto": true
+    },
+    {
+      "name": "Microsoft",
+      "slug": "microsoft",
+      "ats": "workable",
+      "registerName": "Microsoft Limited",
+      "auto": true
+    },
+    {
+      "name": "MicroStrategy",
+      "slug": "microstrategy",
+      "ats": "workable",
+      "registerName": "MicroStrategy Ltd",
+      "auto": true
+    },
+    {
+      "name": "Mind Foundry",
+      "slug": "mindfoundry",
+      "ats": "greenhouse",
+      "registerName": "Mind Foundry Limited",
+      "auto": true
+    },
+    {
+      "name": "Mintago",
+      "slug": "mintago",
+      "ats": "teamtailor",
+      "registerName": "Mintago Limited",
+      "auto": true
+    },
+    {
+      "name": "Missoma",
+      "slug": "missoma",
+      "ats": "teamtailor",
+      "registerName": "Missoma",
+      "auto": true
+    },
+    {
+      "name": "Modo Energy",
+      "slug": "modoenergy",
+      "ats": "greenhouse",
+      "registerName": "Modo Energy",
+      "auto": true
+    },
+    {
+      "name": "Mount Anvil",
+      "slug": "mountanvil",
+      "ats": "greenhouse",
+      "registerName": "Mount Anvil",
+      "auto": true
     }
   ]
 }

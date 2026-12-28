@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-28T11:27:22.762Z",
+ "generatedAt": "2026-12-28T22:26:45.921Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "greenhouse:ripple:famlkPTg1MTE1NjI",
+   "title": "Organic Growth Marketing Manager/ SEO & AEO Manager",
+   "company": "Ripple",
+   "location": "London, UK",
+   "url": "https://ripple.com/careers/all-jobs/job/8511562?gh_jid=8511562",
+   "posted": "2026-12-28T13:12:43-05:00",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Ripple+ Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-28T22:24:33.341Z"
+  },
   {
    "id": "ashby:omnea:E3YzM5YzEyNmJkMg",
    "title": "Partner Marketing Manager",
@@ -15593,6 +15618,31 @@
    "firstSeen": "2026-12-14T19:07:10.176Z"
   },
   {
+   "id": "greenhouse:mewssystems:kPTUwNzI2MjUxMDE",
+   "title": "Growth Operations Lead",
+   "company": "Mews",
+   "location": "France; Germany; Ireland; Spain; United Kingdom",
+   "url": "https://www.mews.com/en/careers/jobs/5072625101?gh_jid=5072625101",
+   "posted": "2026-12-14T04:38:15-05:00",
+   "salaryMin": 60000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Mews Systems Limited",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-28T22:24:33.341Z"
+  },
+  {
    "id": "greenhouse:binance:zLzUwNzYzMDExMDE",
    "title": "Global Head of Brand Marketing",
    "company": "Binance",
@@ -22593,31 +22643,6 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-14T00:52:49.804Z"
-  },
-  {
-   "id": "ashby:optro:Q0N2U2YmY4OWE3Zg",
-   "title": "Partnerships Manager (Hybrid London)",
-   "company": "Optro UK",
-   "location": "London · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/optro/3e3b653f-7299-4be2-87d6-d47e6bf89a7f",
-   "posted": "2026-11-30T15:52:05.340+00:00",
-   "salaryMin": 75000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Optro UK Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-19T00:28:10.803Z"
   },
   {
    "id": "ashby:fundingcircle:Nzk4MWI3OWQyM2Y5",
