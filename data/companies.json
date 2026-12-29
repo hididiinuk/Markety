@@ -11773,6 +11773,27 @@
       "ats": "recruitee",
       "registerName": "Oxygen House",
       "auto": true
+    },
+    {
+      "name": "Parallel Wireless UK",
+      "slug": "parallelwireless",
+      "ats": "lever",
+      "registerName": "Parallel Wireless UK limited",
+      "auto": true
+    },
+    {
+      "name": "Podean",
+      "slug": "podean",
+      "ats": "greenhouse",
+      "registerName": "Podean LTD",
+      "auto": true
+    },
+    {
+      "name": "Presidents Summit",
+      "slug": "presidentssummit",
+      "ats": "greenhouse",
+      "registerName": "Presidents Summit Limited",
+      "auto": true
     }
   ]
 }
