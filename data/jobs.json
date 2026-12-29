@@ -1,8 +1,33 @@
 {
- "generatedAt": "2026-12-29T17:18:12.333Z",
+ "generatedAt": "2026-12-29T23:36:25.664Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "greenhouse:ifrsfoundation:cy81MDgzMDkzMTAx",
+   "title": "Interim Communications Director, ISSB (Parental Cover)",
+   "company": "IFRS Foundation",
+   "location": "London",
+   "url": "https://job-boards.eu.greenhouse.io/ifrsfoundation/jobs/5083093101",
+   "posted": "2026-12-29T15:00:38-05:00",
+   "salaryMin": null,
+   "code": "1133",
+   "codeName": "Public relations and communications directors",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 77200,
+    "newEntrant": 54000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "The IFRS Foundation",
+    "rating": "Temporary Worker (A rating), Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "greenhouse",
+   "firstSeen": "2026-12-29T23:34:06.350Z"
+  },
   {
    "id": "adzuna:next:yY2U9NWE1NWQ4ZmY",
    "title": "Brand & Trend Design Lead - Laura Ashley Collaboration (Leicester & London)",

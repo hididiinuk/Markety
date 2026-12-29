@@ -11794,6 +11794,34 @@
       "ats": "greenhouse",
       "registerName": "Presidents Summit Limited",
       "auto": true
+    },
+    {
+      "name": "Primech Building Services",
+      "slug": "primechbuildingservices",
+      "ats": "teamtailor",
+      "registerName": "Primech Building Services",
+      "auto": true
+    },
+    {
+      "name": "Procentia",
+      "slug": "procentia",
+      "ats": "teamtailor",
+      "registerName": "Procentia Limited",
+      "auto": true
+    },
+    {
+      "name": "Protiviti",
+      "slug": "protiviti",
+      "ats": "recruitee",
+      "registerName": "Protiviti Limited",
+      "auto": true
+    },
+    {
+      "name": "Quooker",
+      "slug": "quooker",
+      "ats": "recruitee",
+      "registerName": "QUOOKER UK LTD",
+      "auto": true
     }
   ]
 }
