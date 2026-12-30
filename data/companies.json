@@ -11822,6 +11822,20 @@
       "ats": "recruitee",
       "registerName": "QUOOKER UK LTD",
       "auto": true
+    },
+    {
+      "name": "RES",
+      "slug": "res",
+      "ats": "workable",
+      "registerName": "RES Ltd",
+      "auto": true
+    },
+    {
+      "name": "Brandwatch",
+      "slug": "brandwatch",
+      "ats": "greenhouse",
+      "registerName": "Runtime Collective Limited t/a Brandwatch",
+      "auto": true
     }
   ]
 }
