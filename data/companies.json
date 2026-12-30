@@ -11857,6 +11857,20 @@
       "ats": "greenhouse",
       "registerName": "Sotheby's",
       "auto": true
+    },
+    {
+      "name": "Lepaya",
+      "slug": "lepaya",
+      "ats": "workable",
+      "registerName": "Speakfirst Limited T/A Lepaya",
+      "auto": true
+    },
+    {
+      "name": "Spiko",
+      "slug": "spiko",
+      "ats": "teamtailor",
+      "registerName": "Spiko UK LTD",
+      "auto": true
     }
   ]
 }
