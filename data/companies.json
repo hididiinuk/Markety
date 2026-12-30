@@ -11836,6 +11836,27 @@
       "ats": "greenhouse",
       "registerName": "Runtime Collective Limited t/a Brandwatch",
       "auto": true
+    },
+    {
+      "name": "SheMed",
+      "slug": "shemed",
+      "ats": "greenhouse",
+      "registerName": "SheMed Limited",
+      "auto": true
+    },
+    {
+      "name": "Social Finance",
+      "slug": "socialfinance",
+      "ats": "greenhouse",
+      "registerName": "SOCIAL FINANCE LIMITED",
+      "auto": true
+    },
+    {
+      "name": "Sotheby's",
+      "slug": "sothebys",
+      "ats": "greenhouse",
+      "registerName": "Sotheby's",
+      "auto": true
     }
   ]
 }
