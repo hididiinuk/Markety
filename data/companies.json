@@ -11934,6 +11934,48 @@
       "ats": "greenhouse",
       "registerName": "VAYNERMEDIA LIMITED",
       "auto": true
+    },
+    {
+      "name": "Victrex",
+      "slug": "victrex",
+      "ats": "teamtailor",
+      "registerName": "Victrex plc",
+      "auto": true
+    },
+    {
+      "name": "Wireless Logic",
+      "slug": "wirelesslogic",
+      "ats": "greenhouse",
+      "registerName": "Wireless Logic Ltd",
+      "auto": true
+    },
+    {
+      "name": "Wize Services",
+      "slug": "wizeservices",
+      "ats": "greenhouse",
+      "registerName": "Wize Services Limited",
+      "auto": true
+    },
+    {
+      "name": "WPP Production",
+      "slug": "wppproduction",
+      "ats": "greenhouse",
+      "registerName": "WPP Production Limited",
+      "auto": true
+    },
+    {
+      "name": "Yext",
+      "slug": "yext",
+      "ats": "greenhouse",
+      "registerName": "Yext Limited",
+      "auto": true
+    },
+    {
+      "name": "Youwe",
+      "slug": "youwe",
+      "ats": "recruitee",
+      "registerName": "Youwe UK Ltd",
+      "auto": true
     }
   ]
 }
