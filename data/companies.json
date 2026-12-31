@@ -11871,6 +11871,27 @@
       "ats": "teamtailor",
       "registerName": "Spiko UK LTD",
       "auto": true
+    },
+    {
+      "name": "Takram",
+      "slug": "takram",
+      "ats": "workable",
+      "registerName": "Takram Ltd",
+      "auto": true
+    },
+    {
+      "name": "THS",
+      "slug": "ths",
+      "ats": "greenhouse",
+      "registerName": "THS+",
+      "auto": true
+    },
+    {
+      "name": "Tiberius Services (UK)",
+      "slug": "tiberius",
+      "ats": "lever",
+      "registerName": "Tiberius Services (UK) Ltd",
+      "auto": true
     }
   ]
 }
