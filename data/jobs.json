@@ -1,8 +1,58 @@
 {
- "generatedAt": "2026-12-31T06:17:03.344Z",
+ "generatedAt": "2026-12-31T14:36:13.869Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "ashby:pleo:MjQ3ZTU0MWI3MjFh",
+   "title": "Marketing Operations Manager",
+   "company": "Pleo",
+   "location": "London · Berlin",
+   "url": "https://jobs.ashbyhq.com/pleo/c79cde07-aace-4b77-a704-247e541b721a",
+   "posted": "2026-12-31T11:41:33.633+00:00",
+   "salaryMin": 69000,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "meets",
+   "sponsor": {
+    "name": "Pleo Technologies Ltd",
+    "rating": "Worker (A rating)",
+    "match": "partial"
+   },
+   "source": "ashby",
+   "firstSeen": "2026-12-31T14:33:57.015Z"
+  },
+  {
+   "id": "teamtailor:jellycat:tbWFuYWdlci11c2E",
+   "title": "Regional Campaign Manager - USA",
+   "company": "Jellycat",
+   "location": "London, United Kingdom",
+   "url": "https://careers.jellycat.com/jobs/8957208-regional-campaign-manager-usa",
+   "posted": "2026-12-31T09:46:21.000Z",
+   "salaryMin": null,
+   "code": "2432",
+   "codeName": "Marketing and commercial managers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 50100,
+    "newEntrant": 35000
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "Jellycat Limited",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "teamtailor",
+   "firstSeen": "2026-12-31T14:33:57.015Z"
+  },
   {
    "id": "adzuna:henry-schein:yY2U9NWE1NWQ4ZmY",
    "title": "Marketing Specialist, Corporate Brand",
