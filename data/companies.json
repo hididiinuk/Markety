@@ -12018,6 +12018,13 @@
       "ats": "workable",
       "registerName": "CARE CIRCLE LTD",
       "auto": true
+    },
+    {
+      "name": "Guardian Angel Carers",
+      "slug": "guardianangelcarers",
+      "ats": "teamtailor",
+      "registerName": "Guardian Angel Carers",
+      "auto": true
     }
   ]
 }
