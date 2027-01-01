@@ -11976,6 +11976,41 @@
       "ats": "recruitee",
       "registerName": "Youwe UK Ltd",
       "auto": true
+    },
+    {
+      "name": "YuLife",
+      "slug": "yulife",
+      "ats": "teamtailor",
+      "registerName": "YU LIFE LTD",
+      "auto": true
+    },
+    {
+      "name": "Zanders",
+      "slug": "zanders",
+      "ats": "teamtailor",
+      "registerName": "Zanders (UK) Ltd",
+      "auto": true
+    },
+    {
+      "name": "Zero Point Motion",
+      "slug": "zeropointmotion",
+      "ats": "teamtailor",
+      "registerName": "Zero Point Motion Ltd",
+      "auto": true
+    },
+    {
+      "name": "Zeta Global",
+      "slug": "zetaglobal",
+      "ats": "greenhouse",
+      "registerName": "Zeta Global Ltd",
+      "auto": true
+    },
+    {
+      "name": "British Asian Trust",
+      "slug": "britishasiantrust",
+      "ats": "greenhouse",
+      "registerName": "British Asian Trust",
+      "auto": true
     }
   ]
 }
