@@ -12011,6 +12011,13 @@
       "ats": "greenhouse",
       "registerName": "British Asian Trust",
       "auto": true
+    },
+    {
+      "name": "CareCircle",
+      "slug": "carecircle",
+      "ats": "workable",
+      "registerName": "CARE CIRCLE LTD",
+      "auto": true
     }
   ]
 }

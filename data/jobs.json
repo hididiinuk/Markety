@@ -1,8 +1,33 @@
 {
- "generatedAt": "2027-01-01T06:51:29.595Z",
+ "generatedAt": "2027-01-01T17:24:32.959Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
+  {
+   "id": "oracle:sainsburys:b2IvNDAwMTA0MzEz",
+   "title": "B2B Marketing Designer",
+   "company": "Sainsbury's",
+   "location": "London, London, United Kingdom",
+   "url": "https://hdhe.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/400104313",
+   "posted": "2027-01-01T00:00:00.000Z",
+   "salaryMin": null,
+   "code": "2142",
+   "codeName": "Graphic and multimedia designers",
+   "codeStatus": "eligible",
+   "tslUntil": null,
+   "bars": {
+    "standard": 41700,
+    "newEntrant": 33400
+   },
+   "verdict": "no_salary",
+   "sponsor": {
+    "name": "J Sainsbury Plc",
+    "rating": "Worker (A rating)",
+    "match": "exact"
+   },
+   "source": "oracle",
+   "firstSeen": "2027-01-01T17:21:53.755Z"
+  },
   {
    "id": "ashby:snyk:YjcxODUwNGZhZjI3",
    "title": "Account Director",
@@ -18547,56 +18572,6 @@
    },
    "source": "ashby",
    "firstSeen": "2026-12-10T03:00:05.718Z"
-  },
-  {
-   "id": "greenhouse:riskledger:zLzUwNTczNDIxMDE",
-   "title": "Senior Demand Campaign Manager",
-   "company": "Risk Ledger",
-   "location": "London",
-   "url": "https://job-boards.eu.greenhouse.io/riskledger/jobs/5057342101",
-   "posted": "2026-12-02T10:45:11-05:00",
-   "salaryMin": 75000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Risk Ledger Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-19T14:58:22.032Z"
-  },
-  {
-   "id": "greenhouse:deliveroo:pvYnMvODQzNzEyNw",
-   "title": "Growth Strategy & Operations Manager, New Verticals",
-   "company": "Deliveroo",
-   "location": "London, United Kingdom - Deliveroo",
-   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8437127",
-   "posted": "2026-12-02T10:26:43-05:00",
-   "salaryMin": null,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "no_salary",
-   "sponsor": {
-    "name": "Roofoods Ltd t/a Deliveroo",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "greenhouse",
-   "firstSeen": "2026-12-02T10:26:43-05:00"
   },
   {
    "id": "pinpoint:cfcunderwriting:YzlkYjZhY2RjNDY4",
