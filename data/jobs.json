@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:38:16.845Z",
+ "generatedAt": "2027-01-02T06:07:13.629Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -19624,31 +19624,6 @@
    "verdict": "no_salary",
    "sponsor": {
     "name": "LivaNova PLC",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "pinpoint",
-   "firstSeen": "2026-12-17T22:01:59.497Z"
-  },
-  {
-   "id": "pinpoint:londonandpartners:QxYzk3MDU5ZmVkMQ",
-   "title": "Senior Growth Manager – Fintech & Cyber",
-   "company": "London & Partners",
-   "location": "London · London",
-   "url": "https://talent.londonandpartners.com/en/postings/f5ad2e9a-18ac-4a35-b981-41c97059fed1",
-   "posted": null,
-   "salaryMin": 60000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "London & Partners Limited",
     "rating": "Worker (A rating)",
     "match": "exact"
    },
