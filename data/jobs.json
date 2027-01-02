@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:07:13.629Z",
+ "generatedAt": "2027-01-02T13:43:31.802Z",
  "rulesChecked": "2026-12-10",
  "demo": false,
  "jobs": [
@@ -19304,31 +19304,6 @@
    },
    "source": "smartrecruiters",
    "firstSeen": "2026-12-10T18:02:30.572Z"
-  },
-  {
-   "id": "ashby:deducta:M2NiM2Y2MjU5ZjFi",
-   "title": "Head of Growth",
-   "company": "Deducta",
-   "location": "London (London Bridge) · United Kingdom",
-   "url": "https://jobs.ashbyhq.com/deducta/d23cecd7-7ecd-48cf-a124-3cb3f6259f1b",
-   "posted": "2026-12-03T11:22:02.733+00:00",
-   "salaryMin": 130000,
-   "code": "2432",
-   "codeName": "Marketing and commercial managers",
-   "codeStatus": "eligible",
-   "tslUntil": null,
-   "bars": {
-    "standard": 50100,
-    "newEntrant": 35000
-   },
-   "verdict": "meets",
-   "sponsor": {
-    "name": "Deducta Ltd",
-    "rating": "Worker (A rating)",
-    "match": "exact"
-   },
-   "source": "ashby",
-   "firstSeen": "2026-12-14T19:07:10.176Z"
   },
   {
    "id": "pinpoint:cfcunderwriting:YzlkYjZhY2RjNDY4",
